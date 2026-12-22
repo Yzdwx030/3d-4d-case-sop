@@ -534,5 +534,125 @@
   "cat": "后端/网络",
   "role": "2–4 人联机对战的中继",
   "refs": "1"
+ },
+ {
+  "id": "klrCdb1FtgQ4DuF0mI870n",
+  "key": "openai.com/index/next-generation-game-development",
+  "tool": "GPT-Ada",
+  "cat": "AI 模型",
+  "role": "角色建模与动画、地形、shader、物理、任务生成",
+  "refs": "1"
+ },
+ {
+  "id": "LUBhVBhIdP1lMtwLny2ZKP",
+  "key": "openai.com/index/next-generation-game-development",
+  "tool": "Codex",
+  "cat": "AI 编程环境",
+  "role": "运行 GPT-Ada，并用来做出两件定制工具",
+  "refs": "1"
+ },
+ {
+  "id": "mddW4ulG0UkjOmkbcR5Pb5",
+  "key": "openai.com/index/next-generation-game-development",
+  "tool": "Unreal Engine",
+  "cat": "引擎/框架",
+  "role": "游戏运行与渲染",
+  "refs": "1"
+ },
+ {
+  "id": "SGWneOBxWXKTLvGSekNZMB",
+  "key": "openai.com/index/next-generation-game-development",
+  "tool": "Character Studio",
+  "cat": "自建工具",
+  "role": "美术分别调眉毛、眼睑、嘴，对比表情版本",
+  "refs": "1"
+ },
+ {
+  "id": "pimXuNzQbXZOwQGmooEkPc",
+  "key": "openai.com/index/next-generation-game-development",
+  "tool": "3D 地图任务工具",
+  "cat": "自建工具",
+  "role": "在 3D 地图上规划路线、摆角色、写对白，生成任务",
+  "refs": "1"
+ },
+ {
+  "id": "35zacMpsft9544eVO5PJXd",
+  "key": "openai.com/index/voyager",
+  "tool": "GPT-Ada",
+  "cat": "AI 模型",
+  "role": "建场景、材质、灯光，写物理与音频代码（官方称候选模型）",
+  "refs": "1"
+ },
+ {
+  "id": "kWoPdZUbRnrfODsRNXr5gW",
+  "key": "openai.com/index/voyager",
+  "tool": "Blender",
+  "cat": "三维软件",
+  "role": "场景搭建和渲染",
+  "refs": "1"
+ },
+ {
+  "id": "KNDFppcpbifnz1EOWnJ1hr",
+  "key": "openai.com/index/voyager",
+  "tool": "物理仿真脚本",
+  "cat": "编程语言",
+  "role": "轮胎路况检测、悬挂、相机抖动",
+  "refs": "1"
+ },
+ {
+  "id": "nAeoSVpx5PAviUasfHSgh4",
+  "key": "openai.com/index/voyager",
+  "tool": "代码生成音频",
+  "cat": "编程语言",
+  "role": "生成 12 条与画面同源的音轨",
+  "refs": "1"
+ },
+ {
+  "id": "UU09N4ovz9Wfmox5ihzrZR",
+  "key": "openai.com/zh-Hans-CN/index/next-generation-game-development",
+  "tool": "GPT-Ada",
+  "cat": "AI 模型",
+  "role": "物体建模、碎裂设计、贴图材质、物理资产与动画",
+  "refs": "1"
+ },
+ {
+  "id": "RkWSdldO684MvgzUhTtM3v",
+  "key": "openai.com/zh-Hans-CN/index/next-generation-game-development",
+  "tool": "Codex",
+  "cat": "AI 编程环境",
+  "role": "运行 GPT-Ada 的工作环境",
+  "refs": "1"
+ },
+ {
+  "id": "7qIOju3NwtCNca2ujfXy24",
+  "key": "openai.com/zh-Hans-CN/index/next-generation-game-development",
+  "tool": "Unreal Engine 5.9",
+  "cat": "引擎/框架",
+  "role": "游戏引擎",
+  "refs": "1"
+ },
+ {
+  "id": "knFiRmO9F1wC1RbFTj1aVq",
+  "key": "openai.com/zh-Hans-CN/index/next-generation-game-development",
+  "tool": "Chaos Physics",
+  "cat": "引擎/框架",
+  "role": "模拟物体碎裂",
+  "refs": "1"
+ },
+ {
+  "id": "uf5vXruxLb812C9cSJLvkp",
+  "key": "openai.com/zh-Hans-CN/index/next-generation-game-development",
+  "tool": "Geometry Collection",
+  "cat": "引擎/框架",
+  "role": "把碎片组织成嵌套集合供物理模拟",
+  "refs": "1"
+ },
+ {
+  "id": "DHdhQkz9Xl4F5heMLzLHQv",
+  "key": "openai.com/zh-Hans-CN/index/next-generation-game-development",
+  "tool": "ChatGPT Images 2.6",
+  "cat": "AI 生图",
+  "role": "第一周做早期概念图",
+  "refs": "1"
  }
 ]

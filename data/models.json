@@ -22,5 +22,13 @@
   "note": "",
   "status": "已收录",
   "day": "2026-12-22"
+ },
+ {
+  "id": "04GSu7Y8obJFZjvx0KIS9c",
+  "name": "GPT-Ada",
+  "vendor": "OpenAI",
+  "note": "Voyager 计划首发模型；擅长可编辑 3D 世界、游戏开发、Blender 场景（2026-12-21 发布）",
+  "status": "已收录",
+  "day": "2026-12-22"
  }
 ]
