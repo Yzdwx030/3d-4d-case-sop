@@ -135,7 +135,8 @@ const WHO={'人':['作者','h'],'AI':['AI 模型','a'],'人+AI':['作者 + AI','
 const BASIS_CLS={'工程可查':'good','作者自述':'amber','厂商教程':'blue','作者建议':'amber'};
 
 let lib={cases:[],stages:[],tools:[],sources:[],models:[]},byKey=new Map(),stBy=new Map(),tlBy=new Map(),srcBy=new Map();
-let mode='案例',kind='全部',model='全部',keyword='',selected='',ready=false,loading=false,asOf='';
+const DEFAULT_MODEL='GPT-Ada';
+let mode='案例',kind='全部',model=DEFAULT_MODEL,keyword='',selected='',ready=false,loading=false,asOf='';
 
 async function call(name,payload){
  const wb=window.__SMART_PAGE__&&window.__SMART_PAGE__.workbench;
@@ -160,6 +161,7 @@ async function refresh(pick){
   ready=true;for(const id of ['#export','#discover','#newClue'])$(id).disabled=false;
   const done=all.cases.filter(c=>(stBy.get(c.key)||[]).length).length;
   $('#meta').textContent=all.cases.length+' 个案例 · '+done+' 个已拆解 · '+toolGroups().length+' 种工具';
+  if(model!=='全部'&&!all.cases.some(c=>c.model===model))model='全部';
   if(pick){mode=pick.mode||'案例';selected=pick.id||'';kind='全部';model='全部';keyword='';$('#q').value=''}
   draw(true);
  }catch(e){showError(e.message+(ready?' 先显示上次读取的内容。':''));$('#meta').textContent=ready?'未刷新':'未连接';if(!ready)stage.replaceChildren(box('empty',el('h3','','暂时读不到资料'),el('p','',e.message)))}
