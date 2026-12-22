@@ -432,38 +432,6 @@
   "refs": "1"
  },
  {
-  "id": "z4FKqA4dupupitDDJXidS6",
-  "key": "gh:jasonliu-0/xinghan-weather-poster",
-  "tool": "Gemini 3.0 Pro",
-  "cat": "AI 模型",
-  "role": "一次生成全部代码",
-  "refs": "1"
- },
- {
-  "id": "yVecis7A8iQqR5x3Sg35Fk",
-  "key": "gh:jasonliu-0/xinghan-weather-poster",
-  "tool": "Three.js",
-  "cat": "引擎/框架",
-  "role": "场景与渲染管理",
-  "refs": "1"
- },
- {
-  "id": "bOnRJzT8nxSSufRDBpgrKW",
-  "key": "gh:jasonliu-0/xinghan-weather-poster",
-  "tool": "GLSL",
-  "cat": "编程语言",
-  "role": "四种天气的粒子与物理模拟",
-  "refs": "1"
- },
- {
-  "id": "GsY3Y3tTGgLs348CNHDfIJ",
-  "key": "gh:jasonliu-0/xinghan-weather-poster",
-  "tool": "Tailwind CSS",
-  "cat": "前端样式",
-  "role": "界面布局和样式",
-  "refs": "1"
- },
- {
   "id": "9tZofkgIO2S6Gwds1vMtKy",
   "key": "whatpeoplemade.com/i/a-non-coder-s-3d-world-with-weather-built-in-12-hours-af-127750.html",
   "tool": "Claude Opus 5.5",

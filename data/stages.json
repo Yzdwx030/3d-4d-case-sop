@@ -637,58 +637,6 @@
   "imgs": ""
  },
  {
-  "id": "Flv6au4mAECk4k3Y0ZcrHo",
-  "key": "gh:jasonliu-0/xinghan-weather-poster",
-  "seq": "1",
-  "name": "写成规格书的提示词",
-  "who": "人",
-  "tools": "文字需求",
-  "what": "作者写了一份详细提示词：技术栈、双引擎粒子架构、四种天气各自的物理规则、新中式界面要求，并随仓库公开。",
-  "why": "需求写得像规格书，模型才一次就写到点上。",
-  "basis": "工程可查",
-  "refs": "1",
-  "imgs": ""
- },
- {
-  "id": "Ms3DMhpLK8HQUIBiqmZKS6",
-  "key": "gh:jasonliu-0/xinghan-weather-poster",
-  "seq": "2",
-  "name": "Gemini 3.0 Pro 一次生成",
-  "who": "AI",
-  "tools": "Gemini 3.0 Pro、Three.js、GLSL、Tailwind CSS",
-  "what": "生成约 1200 行的单文件 index.html：着色器负责星星闪烁、斜雨、雪花飘和风洞湍流，Three.js 管场景，界面是磨砂玻璃加书法排版。",
-  "why": "单文件、无构建，浏览器打开就能看。",
-  "basis": "作者自述",
-  "refs": "1",
-  "imgs": ""
- },
- {
-  "id": "QAdev5PN2XbgXbVgdroW8e",
-  "key": "gh:jasonliu-0/xinghan-weather-poster",
-  "seq": "3",
-  "name": "内容用数据驱动",
-  "who": "AI",
-  "tools": "",
-  "what": "12 首古诗 × 5 座古都共 60 种组合，切换地区只换数据；桌面和手机自动换布局。",
-  "why": "加内容不用改逻辑。",
-  "basis": "工程可查",
-  "refs": "1",
-  "imgs": ""
- },
- {
-  "id": "Hw1KUlgnF3blINPhwMZMr3",
-  "key": "gh:jasonliu-0/xinghan-weather-poster",
-  "seq": "4",
-  "name": "想加效果就改提示词",
-  "who": "人",
-  "tools": "",
-  "what": "作者给出的扩展方式：在提示词里加“云”一节（体积云、鼠标拨开云朵），再重新调用模型生成。",
-  "why": "把提示词当配方，可以不断加料。",
-  "basis": "作者自述",
-  "refs": "1",
-  "imgs": ""
- },
- {
   "id": "5IV0SUodn8I4A6ujd3jEIQ",
   "key": "whatpeoplemade.com/i/a-non-coder-s-3d-world-with-weather-built-in-12-hours-af-127750.html",
   "seq": "1",

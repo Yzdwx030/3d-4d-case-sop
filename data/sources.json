@@ -416,19 +416,6 @@
   "day": "2026-12-22"
  },
  {
-  "id": "5zWVMGtwfPZUOYCpOBIZwP",
-  "key": "gh:jasonliu-0/xinghan-weather-poster",
-  "seq": "1",
-  "name": "仓库说明（README）",
-  "type": "工程文档",
-  "url": "https://github.com/Jasonliu-0/xinghan-weather-poster",
-  "loc": "AI 生成说明、技术栈、项目结构",
-  "says": "写明全部代码（1000+ 行 GLSL、Three.js 场景管理、UI/UX）由 Gemini 3.0 Pro 一次性生成；列出技术栈和提示词文件。",
-  "notSays": "是作者自述，没有第三方复验，也没说重新生成过几次。",
-  "named": "是",
-  "day": "2026-12-22"
- },
- {
   "id": "Vt7EIwKGInOyDzVRmgNLFn",
   "key": "whatpeoplemade.com/i/a-non-coder-s-3d-world-with-weather-built-in-12-hours-af-127750.html",
   "seq": "1",
