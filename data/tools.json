@@ -622,5 +622,861 @@
   "cat": "AI 生图",
   "role": "第一周做早期概念图",
   "refs": "1"
+ },
+ {
+  "id": "fer-tool-1",
+  "key": "sop2:fer",
+  "tool": "GPT-Ada",
+  "role": "官方把角色、动作、特效分开测试，后段拿到前段的资产。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "fer-tool-2",
+  "key": "sop2:fer",
+  "tool": "GLB",
+  "role": "角色传递与网页三维预览。本页另列两份可下载的建模预览文件。",
+  "cat": "资产格式",
+  "refs": "1,2,3"
+ },
+ {
+  "id": "fer-tool-3",
+  "key": "sop2:fer",
+  "tool": "@Sound",
+  "role": "特效提示里指定的音效生成入口；是否逐条采用没有独立记录。",
+  "cat": "音效工具",
+  "refs": "1"
+ },
+ {
+  "id": "fox-tool-1",
+  "key": "sop2:fox",
+  "tool": "GPT-Ada",
+  "role": "官方把角色、动作、特效分开测试，后段拿到前段的资产。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "fox-tool-2",
+  "key": "sop2:fox",
+  "tool": "GLB",
+  "role": "角色传递与网页三维预览。本页另列两份可下载的建模预览文件。",
+  "cat": "资产格式",
+  "refs": "1,2,3"
+ },
+ {
+  "id": "fox-tool-3",
+  "key": "sop2:fox",
+  "tool": "@Sound",
+  "role": "特效提示里指定的音效生成入口；是否逐条采用没有独立记录。",
+  "cat": "音效工具",
+  "refs": "1"
+ },
+ {
+  "id": "bubble-tool-1",
+  "key": "sop2:bubble",
+  "tool": "GPT-Ada",
+  "role": "官方把角色、动作、特效分开测试，后段拿到前段的资产。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "bubble-tool-2",
+  "key": "sop2:bubble",
+  "tool": "GLB",
+  "role": "角色传递与网页三维预览。本页另列两份可下载的建模预览文件。",
+  "cat": "资产格式",
+  "refs": "1,2,3"
+ },
+ {
+  "id": "air-tool-1",
+  "key": "sop2:air",
+  "tool": "GPT-Ada",
+  "role": "官方把角色、动作、特效分开测试，后段拿到前段的资产。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "air-tool-2",
+  "key": "sop2:air",
+  "tool": "GLB",
+  "role": "角色传递与网页三维预览。本页另列两份可下载的建模预览文件。",
+  "cat": "资产格式",
+  "refs": "1,2,3"
+ },
+ {
+  "id": "storm-tool-1",
+  "key": "sop2:storm",
+  "tool": "Claude Opus 5.6",
+  "role": "按反馈改代码和场景，首版后重做船塔。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "storm-tool-2",
+  "key": "sop2:storm",
+  "tool": "Three.js",
+  "role": "组织多级海面、采样缓冲及船的变换。",
+  "cat": "引擎/框架",
+  "refs": "2,3"
+ },
+ {
+  "id": "storm-tool-3",
+  "key": "sop2:storm",
+  "tool": "GLSL",
+  "role": "做波浪变换、泡沫更新和喷溅粒子的并行计算。",
+  "cat": "着色语言",
+  "refs": "2,4"
+ },
+ {
+  "id": "storm-tool-4",
+  "key": "sop2:storm",
+  "tool": "Poly Haven",
+  "role": "提供礁石扫描及纹理，不是全套灯塔资产。",
+  "cat": "素材",
+  "refs": "1"
+ },
+ {
+  "id": "storm-tool-5",
+  "key": "sop2:storm",
+  "tool": "WebGL 2",
+  "role": "承载浏览器实时渲染。",
+  "cat": "图形接口",
+  "refs": "1"
+ },
+ {
+  "id": "flight-tool-1",
+  "key": "sop2:flight",
+  "tool": "Claude Opus 5.6",
+  "role": "研究、生成、评审和修复。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "flight-tool-2",
+  "key": "sop2:flight",
+  "tool": "Claude Code",
+  "role": "承载规格驱动的多轮工作。",
+  "cat": "AI 编程环境",
+  "refs": "1"
+ },
+ {
+  "id": "flight-tool-3",
+  "key": "sop2:flight",
+  "tool": "Three.js",
+  "role": "浏览器里的地图、飞机、材质和画面合成。",
+  "cat": "引擎/框架",
+  "refs": "1,2"
+ },
+ {
+  "id": "flight-tool-4",
+  "key": "sop2:flight",
+  "tool": "TypeScript",
+  "role": "把规则、世界与渲染模块分开。",
+  "cat": "编程语言",
+  "refs": "2,3"
+ },
+ {
+  "id": "flight-tool-5",
+  "key": "sop2:flight",
+  "tool": "Blender",
+  "role": "脚本生成飞机几何。",
+  "cat": "三维软件",
+  "refs": "1"
+ },
+ {
+  "id": "flight-tool-6",
+  "key": "sop2:flight",
+  "tool": "浏览器测试",
+  "role": "各模式与截屏复核。",
+  "cat": "测试",
+  "refs": "1,2"
+ },
+ {
+  "id": "eye-tool-1",
+  "key": "sop2:eye",
+  "tool": "Claude Opus 5.6",
+  "role": "作者标明的代码生成模型。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "eye-tool-2",
+  "key": "sop2:eye",
+  "tool": "Python",
+  "role": "控制预计算、网格和动画参数。",
+  "cat": "编程语言",
+  "refs": "2,3"
+ },
+ {
+  "id": "eye-tool-3",
+  "key": "sop2:eye",
+  "tool": "SciPy",
+  "role": "近邻距离查询和噪声场采样。",
+  "cat": "数值计算",
+  "refs": "2"
+ },
+ {
+  "id": "eye-tool-4",
+  "key": "sop2:eye",
+  "tool": "NumPy",
+  "role": "生成位置、颜色及浮雕数组。",
+  "cat": "数值计算",
+  "refs": "2"
+ },
+ {
+  "id": "eye-tool-5",
+  "key": "sop2:eye",
+  "tool": "Blender",
+  "role": "建眼球、眼睑、材质与灯光。",
+  "cat": "三维软件",
+  "refs": "3"
+ },
+ {
+  "id": "eye-tool-6",
+  "key": "sop2:eye",
+  "tool": "Cycles",
+  "role": "输出检查帧。",
+  "cat": "渲染器",
+  "refs": "1,4"
+ },
+ {
+  "id": "rain-tool-1",
+  "key": "sop2:rain",
+  "tool": "Claude Opus 5.6",
+  "role": "负责游戏、开发与说明脚本。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "rain-tool-2",
+  "key": "sop2:rain",
+  "tool": "Claude Code",
+  "role": "开发入口。",
+  "cat": "AI 编程环境",
+  "refs": "1"
+ },
+ {
+  "id": "rain-tool-3",
+  "key": "sop2:rain",
+  "tool": "Three.js",
+  "role": "世界、驾驶舱和渲染目标。",
+  "cat": "引擎/框架",
+  "refs": "1,3"
+ },
+ {
+  "id": "rain-tool-4",
+  "key": "sop2:rain",
+  "tool": "GLSL",
+  "role": "湿路反射、玻璃折射和合成。",
+  "cat": "着色语言",
+  "refs": "3,4"
+ },
+ {
+  "id": "hunt-tool-1",
+  "key": "sop2:hunt",
+  "tool": "Claude Opus 5.6",
+  "role": "作者明确归属的代码生成模型。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "hunt-tool-2",
+  "key": "sop2:hunt",
+  "tool": "Three.js",
+  "role": "承载网格、骨骼、相机和渲染。",
+  "cat": "引擎/框架",
+  "refs": "1,2,3"
+ },
+ {
+  "id": "hunt-tool-3",
+  "key": "sop2:hunt",
+  "tool": "Node.js",
+  "role": "采集声画事件并运行离线制作脚本。",
+  "cat": "运行环境",
+  "refs": "1,4"
+ },
+ {
+  "id": "hunt-tool-4",
+  "key": "sop2:hunt",
+  "tool": "FFmpeg",
+  "role": "合成最终影片。",
+  "cat": "后期/音视频",
+  "refs": "1"
+ },
+ {
+  "id": "paper-tool-1",
+  "key": "sop2:paper",
+  "tool": "Claude Opus 5.6",
+  "role": "协助做镜头计划、预演和素材编排。",
+  "cat": "AI 模型",
+  "refs": "1,3"
+ },
+ {
+  "id": "paper-tool-2",
+  "key": "sop2:paper",
+  "tool": "Claude Code",
+  "role": "组织文件、提示词和后续生成请求。",
+  "cat": "AI 编程环境",
+  "refs": "2"
+ },
+ {
+  "id": "paper-tool-3",
+  "key": "sop2:paper",
+  "tool": "Blender",
+  "role": "搭简模和相机路线。",
+  "cat": "三维软件",
+  "refs": "3"
+ },
+ {
+  "id": "paper-tool-4",
+  "key": "sop2:paper",
+  "tool": "Workbench",
+  "role": "输出低成本灰模预演。",
+  "cat": "渲染器",
+  "refs": "3"
+ },
+ {
+  "id": "paper-tool-5",
+  "key": "sop2:paper",
+  "tool": "Higgsfield MCP",
+  "role": "连接作者使用的创作服务。",
+  "cat": "资产工具",
+  "refs": "1"
+ },
+ {
+  "id": "paper-tool-6",
+  "key": "sop2:paper",
+  "tool": "Muse Video 2",
+  "role": "按参考视频和图片生成最终镜头。",
+  "cat": "视频模型",
+  "refs": "1,2,5"
+ },
+ {
+  "id": "male-tool-1",
+  "key": "sop2:male",
+  "tool": "GPT-Ada",
+  "role": "生成和批量修改环境代码。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "male-tool-2",
+  "key": "sop2:male",
+  "tool": "Unreal Engine",
+  "role": "5.9 中加载环境，呈现不同尺度。",
+  "cat": "引擎/框架",
+  "refs": "1"
+ },
+ {
+  "id": "male-tool-3",
+  "key": "sop2:male",
+  "tool": "MetaHuman",
+  "role": "人物线；不计入环境代码体积。",
+  "cat": "角色工具",
+  "refs": "1"
+ },
+ {
+  "id": "mada-tool-1",
+  "key": "sop2:mada",
+  "tool": "GPT-Ada",
+  "role": "作者点名的模型，负责范围未分项披露。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "mada-tool-2",
+  "key": "sop2:mada",
+  "tool": "Higgsfield",
+  "role": "生成工程所用素材。",
+  "cat": "资产工具",
+  "refs": "1"
+ },
+ {
+  "id": "mada-tool-3",
+  "key": "sop2:mada",
+  "tool": "Blender",
+  "role": "参与三维建模。",
+  "cat": "三维软件",
+  "refs": "1"
+ },
+ {
+  "id": "mada-tool-4",
+  "key": "sop2:mada",
+  "tool": "Houdini",
+  "role": "参与三维建模。",
+  "cat": "三维软件",
+  "refs": "1"
+ },
+ {
+  "id": "mada-tool-5",
+  "key": "sop2:mada",
+  "tool": "Unreal Engine",
+  "role": "最终场景组装。",
+  "cat": "引擎/框架",
+  "refs": "1"
+ },
+ {
+  "id": "mada-tool-6",
+  "key": "sop2:mada",
+  "tool": "Higgsfield GPU",
+  "role": "渲染输出。",
+  "cat": "渲染服务",
+  "refs": "1"
+ },
+ {
+  "id": "anime-tool-1",
+  "key": "sop2:anime",
+  "tool": "GPT-Ada",
+  "role": "接收动画并在引擎中构建可玩世界。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "anime-tool-2",
+  "key": "sop2:anime",
+  "tool": "Higgsfield Anime Studio",
+  "role": "产出输入动画。",
+  "cat": "动画工具",
+  "refs": "1"
+ },
+ {
+  "id": "anime-tool-3",
+  "key": "sop2:anime",
+  "tool": "Unreal Engine",
+  "role": "承载三维游戏世界。",
+  "cat": "引擎/框架",
+  "refs": "1"
+ },
+ {
+  "id": "bridge-tool-1",
+  "key": "sop2:bridge",
+  "tool": "Claude Opus 5.6",
+  "role": "操控 Blender 制作三维场景和动画。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "bridge-tool-2",
+  "key": "sop2:bridge",
+  "tool": "Blender",
+  "role": "建模、编辑节点和输出昼夜镜头。",
+  "cat": "三维软件",
+  "refs": "1,2"
+ },
+ {
+  "id": "bridge-tool-3",
+  "key": "sop2:bridge",
+  "tool": "Blender 界面操作",
+  "role": "仅用鼠标键盘，不开放编码工具。",
+  "cat": "交互方式",
+  "refs": "1"
+ },
+ {
+  "id": "pelican-tool-1",
+  "key": "sop2:pelican",
+  "tool": "Claude Opus 5.6",
+  "role": "生成第二版短片、故事和配乐。",
+  "cat": "AI 模型",
+  "refs": "1,2"
+ },
+ {
+  "id": "pelican-tool-2",
+  "key": "sop2:pelican",
+  "tool": "Blender",
+  "role": "作者提及可用工具；报道描述为三维制作环境。",
+  "cat": "三维软件",
+  "refs": "2,3"
+ },
+ {
+  "id": "pelican-tool-3",
+  "key": "sop2:pelican",
+  "tool": "Python",
+  "role": "据报道承担建模控制和声音合成。",
+  "cat": "编程语言",
+  "refs": "3"
+ },
+ {
+  "id": "pelican-tool-4",
+  "key": "sop2:pelican",
+  "tool": "CPU",
+  "role": "作者说明可用计算资源，报道描述使用 CPU 渲染。",
+  "cat": "计算设备",
+  "refs": "2,3"
+ },
+ {
+  "id": "world-tool-1",
+  "key": "sop2:world",
+  "tool": "Claude Opus 5.6",
+  "role": "协调素材请求，在 Blender 中重建模型。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "world-tool-2",
+  "key": "sop2:world",
+  "tool": "Higgsfield MCP",
+  "role": "连接生成角色、载具和环境素材的服务。",
+  "cat": "资产工具",
+  "refs": "1"
+ },
+ {
+  "id": "world-tool-3",
+  "key": "sop2:world",
+  "tool": "Blender",
+  "role": "将素材做成三维模型。",
+  "cat": "三维软件",
+  "refs": "1"
+ },
+ {
+  "id": "world-tool-4",
+  "key": "sop2:world",
+  "tool": "Unreal Engine",
+  "role": "集成场景、NPC 和载具逻辑。",
+  "cat": "引擎/框架",
+  "refs": "1"
+ },
+ {
+  "id": "city-tool-1",
+  "key": "sop2:city",
+  "tool": "Claude Opus 5.6",
+  "role": "写代码和协调任务。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "city-tool-2",
+  "key": "sop2:city",
+  "tool": "Higgsfield MCP",
+  "role": "生成资产。",
+  "cat": "资产工具",
+  "refs": "1"
+ },
+ {
+  "id": "city-tool-3",
+  "key": "sop2:city",
+  "tool": "Blender",
+  "role": "单一城市场景的建模与动画。",
+  "cat": "三维软件",
+  "refs": "1"
+ },
+ {
+  "id": "city-tool-4",
+  "key": "sop2:city",
+  "tool": "Python",
+  "role": "承担物理相关脚本。",
+  "cat": "编程语言",
+  "refs": "1"
+ },
+ {
+  "id": "city-tool-5",
+  "key": "sop2:city",
+  "tool": "Higgsfield GPU",
+  "role": "据作者用于 4K 渲染。",
+  "cat": "渲染服务",
+  "refs": "1"
+ },
+ {
+  "id": "sea-tool-1",
+  "key": "sop2:sea",
+  "tool": "Claude Opus 5.6",
+  "role": "与 MCP 配合制作，角色边界未细分。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "sea-tool-2",
+  "key": "sop2:sea",
+  "tool": "Higgsfield MCP",
+  "role": "外部创作工具连接。",
+  "cat": "资产工具",
+  "refs": "1"
+ },
+ {
+  "id": "sea-tool-3",
+  "key": "sop2:sea",
+  "tool": "Blender",
+  "role": "帆船等三维建模。",
+  "cat": "三维软件",
+  "refs": "1"
+ },
+ {
+  "id": "sea-tool-4",
+  "key": "sop2:sea",
+  "tool": "Unreal Engine",
+  "role": "据发布者用于实时模拟。",
+  "cat": "引擎/框架",
+  "refs": "1"
+ },
+ {
+  "id": "sea-tool-5",
+  "key": "sop2:sea",
+  "tool": "Higgsfield GPU",
+  "role": "画面渲染。",
+  "cat": "渲染服务",
+  "refs": "1"
+ },
+ {
+  "id": "syrup-tool-1",
+  "key": "sop2:syrup",
+  "tool": "Claude Opus 5.6",
+  "role": "编写制作程序。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "syrup-tool-2",
+  "key": "sop2:syrup",
+  "tool": "流体模拟器",
+  "role": "官方明确说明自建，用于糖浆运动。",
+  "cat": "自建工具",
+  "refs": "1"
+ },
+ {
+  "id": "syrup-tool-3",
+  "key": "sop2:syrup",
+  "tool": "光照渲染器",
+  "role": "官方明确说明自建，用于成像。",
+  "cat": "自建工具",
+  "refs": "1"
+ },
+ {
+  "id": "shoe-tool-1",
+  "key": "sop2:shoe",
+  "tool": "GPT-Ada",
+  "role": "原帖标为上半幅，作者注明取自 Higgsfield Arena。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "shoe-tool-2",
+  "key": "sop2:shoe",
+  "tool": "Claude Opus 5.6",
+  "role": "原帖标为下半幅，同一创意要求。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "shoe-tool-3",
+  "key": "sop2:shoe",
+  "tool": "Higgsfield Arena",
+  "role": "发布者注明的 Ada 片源，不用它推断另一版的运行环境。",
+  "cat": "对照平台",
+  "refs": "1"
+ },
+ {
+  "id": "laptop-tool-1",
+  "key": "sop2:laptop",
+  "tool": "GPT-Ada",
+  "role": "官方写明承担整机三维设计；未指明该例的 CAD 软件。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "wheel-tool-1",
+  "key": "sop2:wheel",
+  "tool": "GPT-Ada",
+  "role": "团队点名使用，未细分各阶段。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "wheel-tool-2",
+  "key": "sop2:wheel",
+  "tool": "Higgsfield Plugin",
+  "role": "团队列出的工具之一，具体任务未披露。",
+  "cat": "资产工具",
+  "refs": "1"
+ },
+ {
+  "id": "wheel-tool-3",
+  "key": "sop2:wheel",
+  "tool": "Blender",
+  "role": "原帖列出，未说明与 Houdini 的分工。",
+  "cat": "三维软件",
+  "refs": "1"
+ },
+ {
+  "id": "wheel-tool-4",
+  "key": "sop2:wheel",
+  "tool": "Houdini",
+  "role": "原帖列出，未提供仿真节点。",
+  "cat": "三维软件",
+  "refs": "1"
+ },
+ {
+  "id": "wheel-tool-5",
+  "key": "sop2:wheel",
+  "tool": "Unreal Engine",
+  "role": "原帖列出，未提供关卡或序列。",
+  "cat": "引擎/框架",
+  "refs": "1"
+ },
+ {
+  "id": "wheel-tool-6",
+  "key": "sop2:wheel",
+  "tool": "Higgsfield GPU",
+  "role": "列为制作资源，没有算时明细。",
+  "cat": "渲染服务",
+  "refs": "1"
+ },
+ {
+  "id": "hair-tool-1",
+  "key": "sop2:hair",
+  "tool": "GPT-Ada",
+  "role": "作者称用于毛发实验。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "hair-tool-2",
+  "key": "sop2:hair",
+  "tool": "Higgsfield Plugin",
+  "role": "原帖列出，未披露毛发求解方案。",
+  "cat": "资产工具",
+  "refs": "1"
+ },
+ {
+  "id": "fx-tool-1",
+  "key": "sop2:fx",
+  "tool": "GPT-Ada",
+  "role": "发布方点名的创作模型。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "fx-tool-2",
+  "key": "sop2:fx",
+  "tool": "Higgsfield Plugin",
+  "role": "原帖列出，具体功能未披露。",
+  "cat": "资产工具",
+  "refs": "1"
+ },
+ {
+  "id": "fx-tool-3",
+  "key": "sop2:fx",
+  "tool": "Three.js",
+  "role": "团队列出的制作环境，不等于最终播放端。",
+  "cat": "引擎/框架",
+  "refs": "1"
+ },
+ {
+  "id": "fx-tool-4",
+  "key": "sop2:fx",
+  "tool": "Unreal Engine",
+  "role": "团队列出的制作环境，未附关卡。",
+  "cat": "引擎/框架",
+  "refs": "1"
+ },
+ {
+  "id": "blocks-tool-1",
+  "key": "sop2:blocks",
+  "tool": "GPT-Ada",
+  "role": "原帖列为项目模型。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "blocks-tool-2",
+  "key": "sop2:blocks",
+  "tool": "Higgsfield Plugin",
+  "role": "原帖列出，资产来源未逐项说明。",
+  "cat": "资产工具",
+  "refs": "1"
+ },
+ {
+  "id": "blocks-tool-3",
+  "key": "sop2:blocks",
+  "tool": "Unreal Engine",
+  "role": "团队提到的游戏引擎，未提供工程。",
+  "cat": "引擎/框架",
+  "refs": "1"
+ },
+ {
+  "id": "forest-tool-1",
+  "key": "sop2:forest",
+  "tool": "Claude Opus 5.6",
+  "role": "官方点名编写渲染代码。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "slow-tool-1",
+  "key": "sop2:slow",
+  "tool": "Claude Opus 5.6",
+  "role": "官方归属的编程与三维制作模型。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "slow-tool-2",
+  "key": "sop2:slow",
+  "tool": "程序仿真",
+  "role": "厂商仅指明模拟与三维软件，未指名实现。",
+  "cat": "仿真",
+  "refs": "1"
+ },
+ {
+  "id": "letters-tool-1",
+  "key": "sop2:letters",
+  "tool": "Claude Opus 5.6",
+  "role": "原帖对该条作品明确点名 Opus 5.6。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "letters-tool-2",
+  "key": "sop2:letters",
+  "tool": "程序仿真",
+  "role": "官方称为物理模拟，具体引擎未公布。",
+  "cat": "仿真",
+  "refs": "1"
+ },
+ {
+  "id": "dragons-tool-1",
+  "key": "sop2:dragons",
+  "tool": "Claude Opus 5.6",
+  "role": "作者称由模型写引擎并完成渲染。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "dragons-tool-2",
+  "key": "sop2:dragons",
+  "tool": "自建三维引擎",
+  "role": "作者自述，未提供工程。",
+  "cat": "自建工具",
+  "refs": "1"
+ },
+ {
+  "id": "castle-tool-1",
+  "key": "sop2:castle",
+  "tool": "Claude Opus 5.6",
+  "role": "作者称用于这次同题创作。",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "castle-tool-2",
+  "key": "sop2:castle",
+  "tool": "HTML",
+  "role": "作者提到的网页载体。",
+  "cat": "网页技术",
+  "refs": "1"
+ },
+ {
+  "id": "castle-tool-3",
+  "key": "sop2:castle",
+  "tool": "Three.js",
+  "role": "作者提到的三维库。",
+  "cat": "引擎/框架",
+  "refs": "1"
+ },
+ {
+  "id": "formula-tool-1",
+  "key": "sop2:formula",
+  "tool": "Claude Opus 5.6",
+  "role": "原帖归属为代码生成，使用的引擎未披露。",
+  "cat": "AI 模型",
+  "refs": "1"
  }
 ]
