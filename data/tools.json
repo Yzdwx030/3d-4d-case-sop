@@ -1,0 +1,538 @@
+[
+ {
+  "id": "LnOlh8fYx7y60Z3JB5F4RM",
+  "key": "gh:w1379/edinburgh-through-the-lens",
+  "tool": "GPT-6.3 Astra",
+  "cat": "AI 模型",
+  "role": "写全部 Blender Python 脚本：建街区、放相机、配材质、做运镜和最后的检查",
+  "refs": "1"
+ },
+ {
+  "id": "EHuG7efvyXqSAF8WpJF43G",
+  "key": "gh:w1379/edinburgh-through-the-lens",
+  "tool": "Codex",
+  "cat": "AI 编程环境",
+  "role": "Astra 在这里运行，直接读写工程文件、执行脚本",
+  "refs": "1"
+ },
+ {
+  "id": "N6duBatDfDraFGOHi9lrc6",
+  "key": "gh:w1379/edinburgh-through-the-lens",
+  "tool": "Blender",
+  "cat": "三维软件",
+  "role": "场景搭建和运镜的实际执行环境，全部通过脚本操作",
+  "refs": "1"
+ },
+ {
+  "id": "OB02wCRk9MWcCH4dVniAYE",
+  "key": "gh:w1379/edinburgh-through-the-lens",
+  "tool": "Python",
+  "cat": "编程语言",
+  "role": "建模、反推相机、打包检查的脚本",
+  "refs": "3,5"
+ },
+ {
+  "id": "PzKIEbvGnCWHs0xnSPZDjq",
+  "key": "gh:w1379/edinburgh-through-the-lens",
+  "tool": "Cycles",
+  "cat": "渲染器",
+  "role": "出静帧和运镜成片",
+  "refs": "1,6"
+ },
+ {
+  "id": "4LAuG3ySdZeJoXPYk7u075",
+  "key": "gh:w1379/edinburgh-through-the-lens",
+  "tool": "OpenStreetMap",
+  "cat": "数据",
+  "role": "街道走向和建筑位置",
+  "refs": "1"
+ },
+ {
+  "id": "dV0NCC0Rcj7qO3qjaGPGVV",
+  "key": "gh:w1379/edinburgh-through-the-lens",
+  "tool": "LiDAR 高程",
+  "cat": "数据",
+  "role": "苏格兰公开的地形高低差数据",
+  "refs": "1"
+ },
+ {
+  "id": "SzUCM0dVWENs25LqEDoTKn",
+  "key": "gh:w1379/edinburgh-through-the-lens",
+  "tool": "Poly Haven",
+  "cat": "素材",
+  "role": "部分材质和天空贴图",
+  "refs": "1"
+ },
+ {
+  "id": "NhNXTe4gPeacg6shSRSLi0",
+  "key": "x:2131676819099361417",
+  "tool": "GPT-6.3 Astra",
+  "cat": "AI 模型",
+  "role": "写场景、光照烘焙器和着色器；根据截图排查问题并写回归测试",
+  "refs": "1,2"
+ },
+ {
+  "id": "iJmBhfMmqg7AizkJzpracn",
+  "key": "x:2131676819099361417",
+  "tool": "Codex",
+  "cat": "AI 编程环境",
+  "role": "作者和 Astra 协作开发的环境",
+  "refs": "2"
+ },
+ {
+  "id": "onHZzDU399YrjbuQ7auJvN",
+  "key": "x:2131676819099361417",
+  "tool": "ChatGPT Images",
+  "cat": "AI 生图",
+  "role": "出构图参考图，定下拱窗、台阶和光线方向",
+  "refs": "2"
+ },
+ {
+  "id": "zDJQzilQkgybzzycuzCrsx",
+  "key": "x:2131676819099361417",
+  "tool": "Three.js",
+  "cat": "引擎/框架",
+  "role": "浏览器里的实时渲染和走动",
+  "refs": "5"
+ },
+ {
+  "id": "er1gxIKiirhWfqqDvbJc1i",
+  "key": "x:2131676819099361417",
+  "tool": "C++",
+  "cat": "编程语言",
+  "role": "离线路径追踪器，把间接光烘焙进光照贴图",
+  "refs": "3"
+ },
+ {
+  "id": "fEZaZzcbl8TfqBERvDn5Eu",
+  "key": "x:2131676819099361417",
+  "tool": "GLSL",
+  "cat": "编程语言",
+  "role": "着色器：瓷砖、砖缝、粗糙度、反射",
+  "refs": "3"
+ },
+ {
+  "id": "zRRuxeFqsYmO3Jo9Y9xxqU",
+  "key": "x:2131676819099361417",
+  "tool": "浏览器测试",
+  "cat": "测试",
+  "role": "把复现路径存成测试，防止问题再出现",
+  "refs": "4"
+ },
+ {
+  "id": "XzZmudFBGeaJ9MA34BogIS",
+  "key": "gh:simonw/zero-likes",
+  "tool": "GPT-6.3 Astra",
+  "cat": "AI 模型",
+  "role": "规划镜头，写全部画面、音频和字幕代码（作者用的是 Ultra）",
+  "refs": "1"
+ },
+ {
+  "id": "gMlylX1KgbBTVz2CTQxi13",
+  "key": "gh:simonw/zero-likes",
+  "tool": "ChatGPT",
+  "cat": "AI 对话",
+  "role": "作者发起需求的入口，调用了图像工具",
+  "refs": "1"
+ },
+ {
+  "id": "i7mySI3znrxl2GqReQO7XU",
+  "key": "gh:simonw/zero-likes",
+  "tool": "生图工具",
+  "cat": "AI 生图",
+  "role": "生成 6 张三联画（具体模型未公开）",
+  "refs": "1"
+ },
+ {
+  "id": "9sdc4fquE5QZnGMW1f76eP",
+  "key": "gh:simonw/zero-likes",
+  "tool": "C++",
+  "cat": "编程语言",
+  "role": "逐帧画面：分层、腿部变形、特效",
+  "refs": "1,3"
+ },
+ {
+  "id": "JKaN1Jyq7ixSP2OVZfPLUr",
+  "key": "gh:simonw/zero-likes",
+  "tool": "Python",
+  "cat": "编程语言",
+  "role": "配乐和语音",
+  "refs": "2"
+ },
+ {
+  "id": "OyNNDJrnJA7bIipj18m1NI",
+  "key": "gh:simonw/zero-likes",
+  "tool": "Node.js",
+  "cat": "编程语言",
+  "role": "按每个词的时间点绘制字幕",
+  "refs": "2"
+ },
+ {
+  "id": "pmpfsVIs808IiWF4zhwzMW",
+  "key": "gh:simonw/zero-likes",
+  "tool": "FFmpeg",
+  "cat": "后期/音视频",
+  "role": "把画面帧和音轨合成视频",
+  "refs": "4"
+ },
+ {
+  "id": "rJ4RTCF7S8oaTVGgubdYvO",
+  "key": "gh:danyiimp/astra-worlds-2026-feline-navidad",
+  "tool": "GPT-6.3 Astra",
+  "cat": "AI 模型",
+  "role": "实现玩法、建模、动画、声音和测试",
+  "refs": "1"
+ },
+ {
+  "id": "jac2J9Eldf6G8D3lx03m2L",
+  "key": "gh:danyiimp/astra-worlds-2026-feline-navidad",
+  "tool": "Codex",
+  "cat": "AI 编程环境",
+  "role": "持续模式下长时间自主开发",
+  "refs": "1"
+ },
+ {
+  "id": "jHlCB7fgb9tyZUoxpKKOV1",
+  "key": "gh:danyiimp/astra-worlds-2026-feline-navidad",
+  "tool": "Three.js",
+  "cat": "引擎/框架",
+  "role": "3D 画面",
+  "refs": "1"
+ },
+ {
+  "id": "ZSw6LxhZwxrdEQRb8NbWLk",
+  "key": "gh:danyiimp/astra-worlds-2026-feline-navidad",
+  "tool": "TypeScript",
+  "cat": "编程语言",
+  "role": "玩法规则、难度参数和游戏状态",
+  "refs": "2"
+ },
+ {
+  "id": "x21LbaL6FWTWYWbwkDdcpm",
+  "key": "gh:danyiimp/astra-worlds-2026-feline-navidad",
+  "tool": "Web Audio",
+  "cat": "后期/音视频",
+  "role": "游戏音效",
+  "refs": "1"
+ },
+ {
+  "id": "LhHxe65TaeBOfQQ1p7533f",
+  "key": "gh:danyiimp/astra-worlds-2026-feline-navidad",
+  "tool": "浏览器测试",
+  "cat": "测试",
+  "role": "按脚本回放输入，检查该赢的赢、该输的输",
+  "refs": "1,4"
+ },
+ {
+  "id": "t7avaIoZzMsI213elGoocA",
+  "key": "huxiu.com/article/4914470.html",
+  "tool": "GPT-6.3 Astra",
+  "cat": "AI 模型",
+  "role": "写 Blender 脚本建模，渲染、回看、修改",
+  "refs": "1"
+ },
+ {
+  "id": "1ytjyDYFxphAEUUvDEcSU5",
+  "key": "huxiu.com/article/4914470.html",
+  "tool": "Codex",
+  "cat": "AI 编程环境",
+  "role": "驱动 Blender 的工作环境",
+  "refs": "2"
+ },
+ {
+  "id": "zW4JAs6TbbIC9XXjdSgVmk",
+  "key": "huxiu.com/article/4914470.html",
+  "tool": "Blender",
+  "cat": "三维软件",
+  "role": "建模、树林实例化和动画",
+  "refs": "1,2"
+ },
+ {
+  "id": "6m3XKDo1tAqS9fzPxH1cHN",
+  "key": "huxiu.com/article/4914470.html",
+  "tool": "Workbench",
+  "cat": "渲染器",
+  "role": "最便宜的预览，用来看运镜和节奏",
+  "refs": "3"
+ },
+ {
+  "id": "gzQY1qvIzeMAtooUU5kztv",
+  "key": "huxiu.com/article/4914470.html",
+  "tool": "EEVEE",
+  "cat": "渲染器",
+  "role": "快速试光影",
+  "refs": "3"
+ },
+ {
+  "id": "rwBYGUsTgv2SytM9G92DL6",
+  "key": "huxiu.com/article/4914470.html",
+  "tool": "Cycles",
+  "cat": "渲染器",
+  "role": "正式渲染",
+  "refs": "3"
+ },
+ {
+  "id": "OluOQIjgUBh3pcINKxfbQe",
+  "key": "huxiu.com/article/4914470.html",
+  "tool": "历史资料",
+  "cat": "数据",
+  "role": "图纸、地图、绘画、考古研究，是复原的依据",
+  "refs": "2"
+ },
+ {
+  "id": "O5EbE2A3jAllurbL2gS6W7",
+  "key": "tripo3d.ai/zh/tutorials/game-character-workflow-tripo-h3-5-gpt-6-3-astra",
+  "tool": "Tripo H3.5",
+  "cat": "AI 3D 生成",
+  "role": "生成角色各部件，后来也提供场景资产",
+  "refs": "1,3"
+ },
+ {
+  "id": "tZwf5PQEFSCuYtMWtZELNC",
+  "key": "tripo3d.ai/zh/tutorials/game-character-workflow-tripo-h3-5-gpt-6-3-astra",
+  "tool": "Smart Mesh",
+  "cat": "AI 3D 工具",
+  "role": "重拓扑和自动展 UV",
+  "refs": "1"
+ },
+ {
+  "id": "Ankz2zuYGz3PzKH4ttBqhY",
+  "key": "tripo3d.ai/zh/tutorials/game-character-workflow-tripo-h3-5-gpt-6-3-astra",
+  "tool": "Blender",
+  "cat": "三维软件",
+  "role": "组装、检查和渲染开场",
+  "refs": "2,3"
+ },
+ {
+  "id": "tS6ehBoQqsdnWtLss4zNcu",
+  "key": "tripo3d.ai/zh/tutorials/game-character-workflow-tripo-h3-5-gpt-6-3-astra",
+  "tool": "Substance Painter",
+  "cat": "贴图软件",
+  "role": "人工分层精修贴图",
+  "refs": "2"
+ },
+ {
+  "id": "zwZmIS0wsJ3fKwwcHBAPW4",
+  "key": "tripo3d.ai/zh/tutorials/game-character-workflow-tripo-h3-5-gpt-6-3-astra",
+  "tool": "GPT-6.3 Astra",
+  "cat": "AI 模型",
+  "role": "组装场景、安排镜头和动作、打包",
+  "refs": "3"
+ },
+ {
+  "id": "ZQxWJWXcnEmJWFPJOH7rjY",
+  "key": "tripo3d.ai/zh/tutorials/game-character-workflow-tripo-h3-5-gpt-6-3-astra",
+  "tool": "Blender MCP",
+  "cat": "AI 连接工具",
+  "role": "让 Astra 直接操作 Blender",
+  "refs": "3"
+ },
+ {
+  "id": "Nvgi4bAcw2hcbgHWb8mOdY",
+  "key": "tripo3d.ai/zh/tutorials/game-character-workflow-tripo-h3-5-gpt-6-3-astra",
+  "tool": "Unreal Engine",
+  "cat": "引擎/框架",
+  "role": "最终导入目标（教程未展示运行验证）",
+  "refs": "3"
+ },
+ {
+  "id": "JndKSOvobuJxk6N3c63m4V",
+  "key": "simonwillison.net/2026/Dec/13/astra-is-a-beast#does-it-blend-",
+  "tool": "GPT-6.3 Astra",
+  "cat": "AI 模型",
+  "role": "搜参考、建模、做动画、渲染",
+  "refs": "1"
+ },
+ {
+  "id": "5FPCCw5sligBHQGhdTakDH",
+  "key": "simonwillison.net/2026/Dec/13/astra-is-a-beast#does-it-blend-",
+  "tool": "Codex",
+  "cat": "AI 编程环境",
+  "role": "调用本机 Blender",
+  "refs": "1"
+ },
+ {
+  "id": "VpsD3OR5Qgwnrvj6FKnzWW",
+  "key": "simonwillison.net/2026/Dec/13/astra-is-a-beast#does-it-blend-",
+  "tool": "Blender",
+  "cat": "三维软件",
+  "role": "建模、动画和渲染",
+  "refs": "1"
+ },
+ {
+  "id": "2fx2uwyIdz5AZnuq4RQlWy",
+  "key": "tools.simonwillison.net/tree-appreciator",
+  "tool": "Claude Opus 5.5",
+  "cat": "AI 模型",
+  "role": "一次生成整款游戏",
+  "refs": "2"
+ },
+ {
+  "id": "vLPQ12USftzCJ5UriNp2Ab",
+  "key": "tools.simonwillison.net/tree-appreciator",
+  "tool": "Claude 聊天界面",
+  "cat": "AI 对话",
+  "role": "普通聊天窗口，不用编程 Agent",
+  "refs": "2"
+ },
+ {
+  "id": "JNFDkkI8UsG9A9ftpAGWew",
+  "key": "tools.simonwillison.net/tree-appreciator",
+  "tool": "three.js",
+  "cat": "引擎/框架",
+  "role": "3D 画面",
+  "refs": "2"
+ },
+ {
+  "id": "Fl4s38vsZW68id2xmKvacR",
+  "key": "simonw.github.io/emberwick/v11/emberwick.html",
+  "tool": "Claude Opus 5.5",
+  "cat": "AI 模型",
+  "role": "全部画面、剧情、角色、音乐、对话和代码",
+  "refs": "2"
+ },
+ {
+  "id": "0BMBnh6m4jESYgnZ10Ru4i",
+  "key": "simonw.github.io/emberwick/v11/emberwick.html",
+  "tool": "Claude 聊天界面",
+  "cat": "AI 对话",
+  "role": "作者对话开发的入口",
+  "refs": "2"
+ },
+ {
+  "id": "duDiEgzzpCcI8HUQR3HR87",
+  "key": "simonw.github.io/emberwick/v11/emberwick.html",
+  "tool": "three.js",
+  "cat": "引擎/框架",
+  "role": "3D/2.5D 画面",
+  "refs": "2"
+ },
+ {
+  "id": "gm0u0NXiO1PFoKF3miEewJ",
+  "key": "simonw.github.io/emberwick/v11/emberwick.html",
+  "tool": "GPT-6 Pro",
+  "cat": "AI 模型",
+  "role": "做同一提示词的对照版本",
+  "refs": "3"
+ },
+ {
+  "id": "TbmyKinQV8TUvurjaFJffk",
+  "key": "tech.ifeng.com/c/8xccgRKujPF",
+  "tool": "Claude Opus 5.5",
+  "cat": "AI 模型",
+  "role": "自主迭代开发整款 3D 城市游戏",
+  "refs": "1"
+ },
+ {
+  "id": "qgFQiWndUaFpEMPOR3XTeD",
+  "key": "tech.ifeng.com/c/8xccgRKujPF",
+  "tool": "多 Agent 并行",
+  "cat": "开发方式",
+  "role": "最多 6 个 Agent 同时工作",
+  "refs": "1"
+ },
+ {
+  "id": "z4FKqA4dupupitDDJXidS6",
+  "key": "gh:jasonliu-0/xinghan-weather-poster",
+  "tool": "Gemini 3.0 Pro",
+  "cat": "AI 模型",
+  "role": "一次生成全部代码",
+  "refs": "1"
+ },
+ {
+  "id": "yVecis7A8iQqR5x3Sg35Fk",
+  "key": "gh:jasonliu-0/xinghan-weather-poster",
+  "tool": "Three.js",
+  "cat": "引擎/框架",
+  "role": "场景与渲染管理",
+  "refs": "1"
+ },
+ {
+  "id": "bOnRJzT8nxSSufRDBpgrKW",
+  "key": "gh:jasonliu-0/xinghan-weather-poster",
+  "tool": "GLSL",
+  "cat": "编程语言",
+  "role": "四种天气的粒子与物理模拟",
+  "refs": "1"
+ },
+ {
+  "id": "GsY3Y3tTGgLs348CNHDfIJ",
+  "key": "gh:jasonliu-0/xinghan-weather-poster",
+  "tool": "Tailwind CSS",
+  "cat": "前端样式",
+  "role": "界面布局和样式",
+  "refs": "1"
+ },
+ {
+  "id": "9tZofkgIO2S6Gwds1vMtKy",
+  "key": "whatpeoplemade.com/i/a-non-coder-s-3d-world-with-weather-built-in-12-hours-af-127750.html",
+  "tool": "Claude Opus 5.5",
+  "cat": "AI 模型",
+  "role": "游戏机制、环境效果、天气昼夜，全部调试与整合",
+  "refs": "1"
+ },
+ {
+  "id": "hukDvufaHOhOg67axoT2Of",
+  "key": "whatpeoplemade.com/i/a-non-coder-s-3d-world-with-weather-built-in-12-hours-af-127750.html",
+  "tool": "Claude Sonnet 5.5",
+  "cat": "AI 模型",
+  "role": "用代码写汽车和篝火",
+  "refs": "1"
+ },
+ {
+  "id": "OhPFhA2MgNciNH5ugZHQNR",
+  "key": "whatpeoplemade.com/i/a-non-coder-s-3d-world-with-weather-built-in-12-hours-af-127750.html",
+  "tool": "Meshy",
+  "cat": "AI 3D 生成",
+  "role": "生成枪、船、床、刀、手等道具模型（免费版）",
+  "refs": "1"
+ },
+ {
+  "id": "MGSnmJHQE6neDngRkCCJ2Y",
+  "key": "whatpeoplemade.com/i/a-non-coder-s-3d-world-with-weather-built-in-12-hours-af-127750.html",
+  "tool": "three.js",
+  "cat": "引擎/框架",
+  "role": "浏览器原生运行",
+  "refs": "1"
+ },
+ {
+  "id": "RcKfQMKGDH8wB57NDQmgwM",
+  "key": "simonwillison.net/2026/Oct/20/battledrones",
+  "tool": "Claude Opus 5.5",
+  "cat": "AI 模型",
+  "role": "写 3D 版本全部代码和单位三维模型，重做玩法",
+  "refs": "1"
+ },
+ {
+  "id": "kjYPosoR2ygqGMoHyT481a",
+  "key": "simonwillison.net/2026/Oct/20/battledrones",
+  "tool": "Claude Fable 5",
+  "cat": "AI 模型",
+  "role": "做出最初的 2D 即时战略原型",
+  "refs": "1"
+ },
+ {
+  "id": "Up0FAoU0xWx6Qur50IRxw4",
+  "key": "simonwillison.net/2026/Oct/20/battledrones",
+  "tool": "Claude 聊天界面",
+  "cat": "AI 对话",
+  "role": "作者对话开发的入口",
+  "refs": "1"
+ },
+ {
+  "id": "nBGsXcrWAlpkJrTDNwgH87",
+  "key": "simonwillison.net/2026/Oct/20/battledrones",
+  "tool": "three.js",
+  "cat": "引擎/框架",
+  "role": "浏览器里的 3D 渲染",
+  "refs": "1"
+ },
+ {
+  "id": "21JNvv1fsB7lCf6T5DIjwT",
+  "key": "simonwillison.net/2026/Oct/20/battledrones",
+  "tool": "WebSockets",
+  "cat": "后端/网络",
+  "role": "2–4 人联机对战的中继",
+  "refs": "1"
+ }
+]
