@@ -1478,5 +1478,133 @@
   "role": "原帖归属为代码生成，使用的引擎未披露。",
   "cat": "AI 模型",
   "refs": "1"
+ },
+ {
+  "id": "sfo-tool-1",
+  "key": "sop2:sfo",
+  "tool": "Claude Opus 5.6",
+  "cat": "AI 模型",
+  "role": "查资料、写模拟和渲染代码、数值自检、截图修 bug，Medium 档一次完成",
+  "refs": "1,2"
+ },
+ {
+  "id": "sfo-tool-2",
+  "key": "sop2:sfo",
+  "tool": "Claude iPhone App",
+  "cat": "AI 对话",
+  "role": "作者在机场用手机发起和查看整个任务",
+  "refs": "1"
+ },
+ {
+  "id": "sfo-tool-3",
+  "key": "sop2:sfo",
+  "tool": "three.js r160",
+  "cat": "引擎/框架",
+  "role": "浏览器里渲染 3D 场景：阴影、ACES 色调、雾、天空",
+  "refs": "3"
+ },
+ {
+  "id": "sfo-tool-4",
+  "key": "sop2:sfo",
+  "tool": "SFO Museum 开放数据",
+  "cat": "数据",
+  "role": "提供每栋航站楼、登机区的真实轮廓，决定机甲每个部件的形状",
+  "refs": "2,4"
+ },
+ {
+  "id": "sfo-tool-5",
+  "key": "sop2:sfo",
+  "tool": "OurAirports 数据",
+  "cat": "数据",
+  "role": "提供跑道坐标，让机甲踩的位置对得上真实机场",
+  "refs": "2"
+ },
+ {
+  "id": "drift-tool-1",
+  "key": "sop2:drift",
+  "tool": "Claude Opus 5.6",
+  "cat": "AI 模型",
+  "role": "多数提交的共同作者：写渲染、模拟、生成器、人物、声音和检查工具",
+  "refs": "4,5"
+ },
+ {
+  "id": "drift-tool-2",
+  "key": "sop2:drift",
+  "tool": "three.js（TSL）",
+  "cat": "引擎/框架",
+  "role": "渲染框架；着色器用 three 的着色语言写一次，WebGPU 和 WebGL 2 都能跑",
+  "refs": "1"
+ },
+ {
+  "id": "drift-tool-3",
+  "key": "sop2:drift",
+  "tool": "TypeScript + Vite",
+  "cat": "引擎/框架",
+  "role": "工程语言与构建；Vite 插件把生成器源码哈希当缓存键",
+  "refs": "1,3"
+ },
+ {
+  "id": "drift-tool-4",
+  "key": "sop2:drift",
+  "tool": "Web Workers / IndexedDB",
+  "cat": "浏览器能力",
+  "role": "后台算地形、岩石、树、人物和声音，结果缓存，二次打开约 10 秒",
+  "refs": "3"
+ },
+ {
+  "id": "drift-tool-5",
+  "key": "sop2:drift",
+  "tool": "Playwright",
+  "cat": "测试",
+  "role": "自动截图、测帧率、随机行走找洞、测响度、离线拍片",
+  "refs": "1"
+ },
+ {
+  "id": "drift-tool-6",
+  "key": "sop2:drift",
+  "tool": "FFmpeg",
+  "cat": "后期/音视频",
+  "role": "把逐帧渲染和合成音轨剪成展示片",
+  "refs": "1"
+ },
+ {
+  "id": "rinse-tool-1",
+  "key": "sop2:rinse",
+  "tool": "Claude Opus 5.6",
+  "cat": "AI 模型",
+  "role": "每次提交的共同作者：玩法、角色、城市、外墙、天空、后处理、音效和测试工具的代码",
+  "refs": "4,5"
+ },
+ {
+  "id": "rinse-tool-2",
+  "key": "sop2:rinse",
+  "tool": "three.js + Vite",
+  "cat": "引擎/框架",
+  "role": "浏览器 3D 渲染与构建，纯 JavaScript 模块",
+  "refs": "1,2"
+ },
+ {
+  "id": "rinse-tool-3",
+  "key": "sop2:rinse",
+  "tool": "N8AO + 深度描边 + Bloom",
+  "cat": "后期/音视频",
+  "role": "环境光遮蔽、按深度画墨线、泛光和调色，出“动画电影一帧”的质感",
+  "refs": "2"
+ },
+ {
+  "id": "rinse-tool-4",
+  "key": "sop2:rinse",
+  "tool": "Playwright（e2e / 截图 / 性能）",
+  "cat": "测试",
+  "role": "机器人用真实输入玩两关并破坏绳索；拍美术图；测性能",
+  "refs": "2"
+ },
+ {
+  "id": "rinse-tool-5",
+  "key": "sop2:rinse",
+  "tool": "ART.md / CLAUDE.md",
+  "cat": "项目文档",
+  "role": "美术评判标准与给 AI 的代码地图，保证多轮修改不跑偏",
+  "refs": "2,3"
  }
 ]
