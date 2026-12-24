@@ -1606,5 +1606,245 @@
   "cat": "项目文档",
   "role": "美术评判标准与给 AI 的代码地图，保证多轮修改不跑偏",
   "refs": "2,3"
+ },
+ {
+  "id": "rally-tool-1",
+  "key": "sop2:rally",
+  "tool": "Claude Opus 5.6（Max）",
+  "role": "写全部建模、模拟、渲染、游戏引擎和工具代码，自看测试渲染",
+  "cat": "AI 模型",
+  "refs": "1,3"
+ },
+ {
+  "id": "rally-tool-2",
+  "key": "sop2:rally",
+  "tool": "Claude Code",
+  "role": "开发入口，作者称同时用了 13 个子代理",
+  "cat": "AI 编程环境",
+  "refs": "1"
+ },
+ {
+  "id": "rally-tool-3",
+  "key": "sop2:rally",
+  "tool": "Blender 5.2 + Cycles",
+  "role": "无头运行脚本建全部场景，渲染电影，并为游戏烘焙光照",
+  "cat": "三维软件",
+  "refs": "3,4"
+ },
+ {
+  "id": "rally-tool-4",
+  "key": "sop2:rally",
+  "tool": "C 求解器",
+  "role": "挡风玻璃雨滴、车手布料等专门模拟",
+  "cat": "仿真",
+  "refs": "1,3"
+ },
+ {
+  "id": "rally-tool-5",
+  "key": "sop2:rally",
+  "tool": "TypeScript + WebGPU/WGSL",
+  "role": "自写浏览器渲染器、物理与合成音频",
+  "cat": "图形接口",
+  "refs": "2,4"
+ },
+ {
+  "id": "rally-tool-6",
+  "key": "sop2:rally",
+  "tool": "Poly Haven",
+  "role": "提供树皮、石头、林地的扫描贴图和天空（CC0），其余几何与贴图由脚本生成",
+  "cat": "素材",
+  "refs": "3"
+ },
+ {
+  "id": "rally-tool-7",
+  "key": "sop2:rally",
+  "tool": "tools/compare.py",
+  "role": "电影帧与游戏帧并排比较并给出差值，是画质的对照标准",
+  "cat": "测试",
+  "refs": "4,6"
+ },
+ {
+  "id": "squirrel-tool-1",
+  "key": "sop2:squirrel",
+  "tool": "Claude Opus 5.6（Max）",
+  "role": "写全部资产生成、表演、渲染、后期和声音脚本",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "squirrel-tool-2",
+  "key": "sop2:squirrel",
+  "tool": "Blender 5.1 + Cycles",
+  "role": "场景装配、刚体摆橡子、鱼眼路径追踪渲染",
+  "cat": "三维软件",
+  "refs": "2,4"
+ },
+ {
+  "id": "squirrel-tool-3",
+  "key": "sop2:squirrel",
+  "tool": "Python + NumPy/SciPy/Numba",
+  "role": "生成贴图与网格、计算表演轨迹、跑后期",
+  "cat": "编程语言",
+  "refs": "2,3"
+ },
+ {
+  "id": "squirrel-tool-4",
+  "key": "sop2:squirrel",
+  "tool": "OpenCV + OpenEXR",
+  "role": "读线性 EXR、做时间去噪和光效后期",
+  "cat": "后期/音视频",
+  "refs": "4"
+ },
+ {
+  "id": "squirrel-tool-5",
+  "key": "sop2:squirrel",
+  "tool": "FFmpeg",
+  "role": "画面与合成声音合成成片",
+  "cat": "后期/音视频",
+  "refs": "3"
+ },
+ {
+  "id": "globe-tool-1",
+  "key": "sop2:globe",
+  "tool": "Claude Opus 5.6",
+  "role": "按说明书独立完成全部代码、自查与渲染调度",
+  "cat": "AI 模型",
+  "refs": "2,4"
+ },
+ {
+  "id": "globe-tool-2",
+  "key": "sop2:globe",
+  "tool": "Claude Code",
+  "role": "运行入口，支持多个代理分文件并行",
+  "cat": "AI 编程环境",
+  "refs": "2,3"
+ },
+ {
+  "id": "globe-tool-3",
+  "key": "sop2:globe",
+  "tool": "Blender 5.2 + Cycles",
+  "role": "建模装配、灯光链接、按镜头渲染",
+  "cat": "三维软件",
+  "refs": "1,3"
+ },
+ {
+  "id": "globe-tool-4",
+  "key": "sop2:globe",
+  "tool": "Python + NumPy",
+  "role": "时间线、毛发与表演、雪粒点云、声音合成",
+  "cat": "编程语言",
+  "refs": "3"
+ },
+ {
+  "id": "globe-tool-5",
+  "key": "sop2:globe",
+  "tool": "检查脚本（sheet/scan/audio_check/ballcheck）",
+  "role": "联系表、跳帧闪光检查、响度与音画同步检查、滚球碰撞检查",
+  "cat": "测试",
+  "refs": "3"
+ },
+ {
+  "id": "globe-tool-6",
+  "key": "sop2:globe",
+  "tool": "FFmpeg",
+  "role": "收尾合成 MP4",
+  "cat": "后期/音视频",
+  "refs": "3"
+ },
+ {
+  "id": "watch-tool-1",
+  "key": "sop2:watch",
+  "tool": "Claude Opus 5.6",
+  "role": "机芯设计、建模、材质、灯光、影片、配乐、网页和测试的全部代码",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "watch-tool-2",
+  "key": "sop2:watch",
+  "tool": "Blender 5.3 + Cycles",
+  "role": "生成零件实体、布光与渲染成片",
+  "cat": "三维软件",
+  "refs": "1"
+ },
+ {
+  "id": "watch-tool-3",
+  "key": "sop2:watch",
+  "tool": "Python + shapely",
+  "role": "机芯数学与齿形重叠面积测试",
+  "cat": "编程语言",
+  "refs": "2,3"
+ },
+ {
+  "id": "watch-tool-4",
+  "key": "sop2:watch",
+  "tool": "three.js + 自写着色器",
+  "role": "网页实时版机芯",
+  "cat": "引擎/框架",
+  "refs": "1"
+ },
+ {
+  "id": "watch-tool-5",
+  "key": "sop2:watch",
+  "tool": "Node.js",
+  "role": "网页版与 Python 参考答案比对",
+  "cat": "测试",
+  "refs": "3"
+ },
+ {
+  "id": "watch-tool-6",
+  "key": "sop2:watch",
+  "tool": "FFmpeg",
+  "role": "后期编码出片",
+  "cat": "后期/音视频",
+  "refs": "1"
+ },
+ {
+  "id": "radial-tool-1",
+  "key": "sop2:radial",
+  "tool": "Claude Opus 5.6",
+  "role": "写运动学、建模、动画、验证和导出的全部 Python",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "radial-tool-2",
+  "key": "sop2:radial",
+  "tool": "Blender 5.3（bpy/bmesh）",
+  "role": "用代码生成全部零件、装配、动画和 .blend",
+  "cat": "三维软件",
+  "refs": "1"
+ },
+ {
+  "id": "radial-tool-3",
+  "key": "sop2:radial",
+  "tool": "Blender BVH 树",
+  "role": "网格级碰撞与关节间隙检测",
+  "cat": "测试",
+  "refs": "3"
+ },
+ {
+  "id": "radial-tool-4",
+  "key": "sop2:radial",
+  "tool": "Cycles（GPU）",
+  "role": "渲染 21 秒短片",
+  "cat": "渲染器",
+  "refs": "1"
+ },
+ {
+  "id": "radial-tool-5",
+  "key": "sop2:radial",
+  "tool": "Blyth AI（MCP）",
+  "role": "生成短片配乐与引擎声（README 自述）",
+  "cat": "音效工具",
+  "refs": "1"
+ },
+ {
+  "id": "radial-tool-6",
+  "key": "sop2:radial",
+  "tool": "公开技术资料",
+  "role": "缸径行程、压缩比、连杆结构、点火顺序等依据",
+  "cat": "数据",
+  "refs": "1"
  }
 ]
