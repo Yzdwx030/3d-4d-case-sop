@@ -1846,5 +1846,253 @@
   "role": "缸径行程、压缩比、连杆结构、点火顺序等依据",
   "cat": "数据",
   "refs": "1"
+ },
+ {
+  "id": "animworlds-tool-1",
+  "key": "sop2:animworlds",
+  "tool": "GPT-Ada",
+  "role": "写代码搭角色、环境和镜头，编排模拟，配音效，按指令改稿",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "animworlds-tool-2",
+  "key": "sop2:animworlds",
+  "tool": "Codex",
+  "role": "官方游戏案例里与 GPT-Ada 协作的入口；动画文章未说明用的是否同一环境",
+  "cat": "AI 编程环境",
+  "refs": "2"
+ },
+ {
+  "id": "animworlds-tool-3",
+  "key": "sop2:animworlds",
+  "tool": "Python / C++",
+  "role": "文章代码片段显示：布料、相机、露珠用 Python，冰下城市的扶手、站台、冰墙用 C++",
+  "cat": "编程语言",
+  "refs": "1"
+ },
+ {
+  "id": "animworlds-tool-4",
+  "key": "sop2:animworlds",
+  "tool": "物理模拟（布料、流体、纤维）",
+  "role": "算围巾、气泡、露珠、鸟巢纤维和帆的运动；文章没说是现成解算器还是模型自写",
+  "cat": "自建工具",
+  "refs": "1"
+ },
+ {
+  "id": "animworlds-tool-5",
+  "key": "sop2:animworlds",
+  "tool": "光线追踪渲染",
+  "role": "算光在玻璃两面的折射反射、闪电照云的光路；具体渲染器未点名",
+  "cat": "渲染器",
+  "refs": "1"
+ },
+ {
+  "id": "laceglove-tool-1",
+  "key": "sop2:laceglove",
+  "tool": "Claude Opus 5.6（High）",
+  "role": "写全部建模、布料、蕾丝、烘焙和着色器代码；也作为评审子代理",
+  "cat": "AI 模型",
+  "refs": "1,2"
+ },
+ {
+  "id": "laceglove-tool-2",
+  "key": "sop2:laceglove",
+  "tool": "Claude Code",
+  "role": "开发入口；每轮新开只读评审子代理",
+  "cat": "AI 编程环境",
+  "refs": "1,2"
+ },
+ {
+  "id": "laceglove-tool-3",
+  "key": "sop2:laceglove",
+  "tool": "Python（NumPy/SciPy/Numba/OpenCV）",
+  "role": "距离场手模、轮廓拟合、版片展开、蕾丝生成、布料解算",
+  "cat": "编程语言",
+  "refs": "1"
+ },
+ {
+  "id": "laceglove-tool-4",
+  "key": "sop2:laceglove",
+  "tool": "Blender 5.2 + Cycles",
+  "role": "无头烘焙窗光与次表面散射，结果打包给网页",
+  "cat": "渲染器",
+  "refs": "1,4"
+ },
+ {
+  "id": "laceglove-tool-5",
+  "key": "sop2:laceglove",
+  "tool": "three.js 0.188 WebGPURenderer + WGSL",
+  "role": "浏览器实时渲染、自写材质着色器、景深",
+  "cat": "引擎/框架",
+  "refs": "1,4"
+ },
+ {
+  "id": "laceglove-tool-6",
+  "key": "sop2:laceglove",
+  "tool": "Playwright",
+  "role": "在真实浏览器里截图和测帧率，不进最终页面",
+  "cat": "测试",
+  "refs": "4"
+ },
+ {
+  "id": "laceglove-tool-7",
+  "key": "sop2:laceglove",
+  "tool": "git 标签 best",
+  "role": "每轮 A/B 的基准，输了就回滚",
+  "cat": "测试",
+  "refs": "3"
+ },
+ {
+  "id": "alleycat-tool-1",
+  "key": "sop2:alleycat",
+  "tool": "Claude Opus 5.6（xhigh）",
+  "role": "写全部表演、建模、渲染、后期和声音代码，逐轮看图修改",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "alleycat-tool-2",
+  "key": "sop2:alleycat",
+  "tool": "Claude Code 无头模式",
+  "role": "分多轮接续工作，约 40 分钟一轮",
+  "cat": "AI 编程环境",
+  "refs": "1,2"
+ },
+ {
+  "id": "alleycat-tool-3",
+  "key": "sop2:alleycat",
+  "tool": "Blender 5.2 + Cycles（OptiX）",
+  "role": "鱼眼全景相机渲染，景深与动态模糊",
+  "cat": "渲染器",
+  "refs": "1,2"
+ },
+ {
+  "id": "alleycat-tool-4",
+  "key": "sop2:alleycat",
+  "tool": "Python 3.13（NumPy/SciPy/Numba/OpenCV）",
+  "role": "生成网格、毛发、程序化材质、表演数据、后期与声音",
+  "cat": "编程语言",
+  "refs": "1,2"
+ },
+ {
+  "id": "alleycat-tool-5",
+  "key": "sop2:alleycat",
+  "tool": "ffmpeg",
+  "role": "合成画面与立体声音轨",
+  "cat": "后期/音视频",
+  "refs": "1,2"
+ },
+ {
+  "id": "alleycat-tool-6",
+  "key": "sop2:alleycat",
+  "tool": "accept.sh",
+  "role": "成品验收：规格、解码、闪烁、响度、黑格、抽格总表",
+  "cat": "测试",
+  "refs": "1"
+ },
+ {
+  "id": "renaultft-tool-1",
+  "key": "sop2:renaultft",
+  "tool": "Claude Opus 5.6",
+  "role": "选对象和照片、反推机位、写全部形状、涂装、动画和检查工具",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "renaultft-tool-2",
+  "key": "sop2:renaultft",
+  "tool": "Blender 5.2.2（无头）",
+  "role": "运行 build.py 生成几何、烘贴图、导出 GLB、渲染转台",
+  "cat": "三维软件",
+  "refs": "1"
+ },
+ {
+  "id": "renaultft-tool-3",
+  "key": "sop2:renaultft",
+  "tool": "Python",
+  "role": "形状、铆钉位置、涂装、标记、动画与全部工具脚本",
+  "cat": "编程语言",
+  "refs": "1"
+ },
+ {
+  "id": "renaultft-tool-4",
+  "key": "sop2:renaultft",
+  "tool": "Wikimedia Commons 照片",
+  "role": "只用于对照和轮廓测量，像素不进贴图",
+  "cat": "素材",
+  "refs": "2"
+ },
+ {
+  "id": "renaultft-tool-5",
+  "key": "sop2:renaultft",
+  "tool": "tools/outline.py、compare.py",
+  "role": "同机位并排对比，计算轮廓重叠度",
+  "cat": "测试",
+  "refs": "1"
+ },
+ {
+  "id": "renaultft-tool-6",
+  "key": "sop2:renaultft",
+  "tool": "tools/compare_glb.py、check.py",
+  "role": "比较两个 GLB 的差异；按游戏方式检查动画与面数",
+  "cat": "测试",
+  "refs": "1"
+ },
+ {
+  "id": "hamster-tool-1",
+  "key": "sop2:hamster",
+  "tool": "Claude Sonnet 5.6（Low）",
+  "role": "仓鼠建模、骨骼和全部角色动画",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "hamster-tool-2",
+  "key": "sop2:hamster",
+  "tool": "Claude Sonnet 5.6（Medium）",
+  "role": "健身房、拳台、玩法逻辑和周边",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "hamster-tool-3",
+  "key": "sop2:hamster",
+  "tool": "Nano Banana 3",
+  "role": "概念图、透视图、材质图、海报、封面，以及详细建模提示词",
+  "cat": "AI 生图",
+  "refs": "1,2"
+ },
+ {
+  "id": "hamster-tool-4",
+  "key": "sop2:hamster",
+  "tool": "three.js 0.170",
+  "role": "用基本体和分组构建全部模型并渲染",
+  "cat": "引擎/框架",
+  "refs": "1,2"
+ },
+ {
+  "id": "hamster-tool-5",
+  "key": "sop2:hamster",
+  "tool": "Web Audio API",
+  "role": "代码实时生成音效",
+  "cat": "后期/音视频",
+  "refs": "1"
+ },
+ {
+  "id": "hamster-tool-6",
+  "key": "sop2:hamster",
+  "tool": "edge-tts + ffmpeg",
+  "role": "生成旁白和角色配音并变调滤波",
+  "cat": "后期/音视频",
+  "refs": "1"
+ },
+ {
+  "id": "hamster-tool-7",
+  "key": "sop2:hamster",
+  "tool": "Treblo AI",
+  "role": "生成背景音乐",
+  "cat": "后期/音视频",
+  "refs": "1"
  }
 ]
