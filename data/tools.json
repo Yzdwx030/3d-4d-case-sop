@@ -2094,5 +2094,261 @@
   "role": "生成背景音乐",
   "cat": "后期/音视频",
   "refs": "1"
+ },
+ {
+  "id": "jiangnan-tool-1",
+  "key": "sop2:jiangnan",
+  "tool": "Claude Opus 5.6",
+  "role": "写全部场景、镜头、后期、声音和云渲染代码，分子代理并行搭模块、找照片测光",
+  "cat": "AI 模型",
+  "refs": "1,3"
+ },
+ {
+  "id": "jiangnan-tool-2",
+  "key": "sop2:jiangnan",
+  "tool": "Blender 5.2 LTS（Cycles）",
+  "role": "运行建模脚本、布料模拟，渲染 1380 帧",
+  "cat": "三维软件",
+  "refs": "1"
+ },
+ {
+  "id": "jiangnan-tool-3",
+  "key": "sop2:jiangnan",
+  "tool": "Python",
+  "role": "mod_*.py 场景模块、camera_path.py 镜头、post/phone.py 手机后期、audio/ 声音",
+  "cat": "编程语言",
+  "refs": "1"
+ },
+ {
+  "id": "jiangnan-tool-4",
+  "key": "sop2:jiangnan",
+  "tool": "Poly Haven（CC0）",
+  "role": "部分贴图、模型和天空，约 480 MB",
+  "cat": "素材",
+  "refs": "1,3"
+ },
+ {
+  "id": "jiangnan-tool-5",
+  "key": "sop2:jiangnan",
+  "tool": "云端 T4 GPU ×9",
+  "role": "抢占式机器分帧渲成片，约 3 小时",
+  "cat": "渲染器",
+  "refs": "2"
+ },
+ {
+  "id": "jiangnan-tool-6",
+  "key": "sop2:jiangnan",
+  "tool": "Gemini 等 AI 评审",
+  "role": "盲看帧和整条视频，判断像不像实拍",
+  "cat": "测试",
+  "refs": "2"
+ },
+ {
+  "id": "lisboa-tool-1",
+  "key": "sop2:lisboa",
+  "tool": "Claude Opus 5.6",
+  "role": "主导、规划、建地标、做评审",
+  "cat": "AI 模型",
+  "refs": "2"
+ },
+ {
+  "id": "lisboa-tool-2",
+  "key": "sop2:lisboa",
+  "tool": "Claude Sonnet 5.6",
+  "role": "按精确简报施工",
+  "cat": "AI 模型",
+  "refs": "2"
+ },
+ {
+  "id": "lisboa-tool-3",
+  "key": "sop2:lisboa",
+  "tool": "Claude Fable 5.2",
+  "role": "做最难的形状，如 Rossio 的雕像",
+  "cat": "AI 模型",
+  "refs": "2"
+ },
+ {
+  "id": "lisboa-tool-4",
+  "key": "sop2:lisboa",
+  "tool": "Blender + Python",
+  "role": "脚本建形、画表面、算柔和阴影；不手工拖鼠标",
+  "cat": "三维软件",
+  "refs": "1,2"
+ },
+ {
+  "id": "lisboa-tool-5",
+  "key": "sop2:lisboa",
+  "tool": "three.js",
+  "role": "浏览器里渲染全城，走近才加载精细地点",
+  "cat": "引擎/框架",
+  "refs": "1"
+ },
+ {
+  "id": "lisboa-tool-6",
+  "key": "sop2:lisboa",
+  "tool": "激光扫描与开放地图",
+  "role": "房屋位置、街道坡度、屋顶高度",
+  "cat": "数据",
+  "refs": "1,2"
+ },
+ {
+  "id": "lisboa-tool-7",
+  "key": "sop2:lisboa",
+  "tool": "tools/waysout.mjs 等测试",
+  "role": "找会卡住的地方、台阶和断路",
+  "cat": "测试",
+  "refs": "1"
+ },
+ {
+  "id": "rainknows-tool-1",
+  "key": "sop2:rainknows",
+  "tool": "Claude Opus 5.6",
+  "role": "选题、写全部代码、物理与求解器、声音、幕后片和 README",
+  "cat": "AI 模型",
+  "refs": "1,3"
+ },
+ {
+  "id": "rainknows-tool-2",
+  "key": "sop2:rainknows",
+  "tool": "Claude Sonnet",
+  "role": "接手三个原型中的两个（版本未写明）",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "rainknows-tool-3",
+  "key": "sop2:rainknows",
+  "tool": "WebGPU / WGSL",
+  "role": "波模态计算、雨滴求解器、光穿过水面的渲染",
+  "cat": "引擎/框架",
+  "refs": "1,4"
+ },
+ {
+  "id": "rainknows-tool-4",
+  "key": "sop2:rainknows",
+  "tool": "Vite + TypeScript",
+  "role": "用户指定的工程栈，无运行时依赖库",
+  "cat": "编程语言",
+  "refs": "1,2"
+ },
+ {
+  "id": "rainknows-tool-5",
+  "key": "sop2:rainknows",
+  "tool": "音频分类器",
+  "role": "代替耳朵评判雨声像不像水滴",
+  "cat": "测试",
+  "refs": "1,4"
+ },
+ {
+  "id": "rainknows-tool-6",
+  "key": "sop2:rainknows",
+  "tool": "Kokoro-82M（kokoro-onnx）",
+  "role": "幕后片旁白配音",
+  "cat": "后期/音视频",
+  "refs": "1"
+ },
+ {
+  "id": "rainknows-tool-7",
+  "key": "sop2:rainknows",
+  "tool": "GitHub Pages",
+  "role": "每次推送 main 自动构建发布",
+  "cat": "引擎/框架",
+  "refs": "1"
+ },
+ {
+  "id": "trexskel-tool-1",
+  "key": "sop2:trexskel",
+  "tool": "Claude Opus 5.6（xhigh）",
+  "role": "规划、评审、把编辑分派给其他代理",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "trexskel-tool-2",
+  "key": "sop2:trexskel",
+  "tool": "Claude Sonnet 5.5 / Opus 5.5 / Haiku 5.5",
+  "role": "执行大部分代码编辑",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "trexskel-tool-3",
+  "key": "sop2:trexskel",
+  "tool": "有符号距离场 + surface nets",
+  "role": "骨头几何定义与网格化",
+  "cat": "自建工具",
+  "refs": "1,2"
+ },
+ {
+  "id": "trexskel-tool-4",
+  "key": "sop2:trexskel",
+  "tool": "meshoptimizer",
+  "role": "烘焙时简化网格",
+  "cat": "引擎/框架",
+  "refs": "1"
+ },
+ {
+  "id": "trexskel-tool-5",
+  "key": "sop2:trexskel",
+  "tool": "three.js",
+  "role": "加载 GLB、合成蒙皮网格、渲染场景",
+  "cat": "引擎/框架",
+  "refs": "1"
+ },
+ {
+  "id": "trexskel-tool-6",
+  "key": "sop2:trexskel",
+  "tool": "GitHub Pages",
+  "role": "发布在线页面",
+  "cat": "引擎/框架",
+  "refs": "2"
+ },
+ {
+  "id": "rickshaw-tool-1",
+  "key": "sop2:rickshaw",
+  "tool": "Claude Opus 5.6",
+  "role": "写两版全部代码和测试",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "rickshaw-tool-2",
+  "key": "sop2:rickshaw",
+  "tool": "Blender 5.3 + Python",
+  "role": "脚本搭四个世界、相机、渲染帧",
+  "cat": "三维软件",
+  "refs": "1,2"
+ },
+ {
+  "id": "rickshaw-tool-3",
+  "key": "sop2:rickshaw",
+  "tool": "Runpod 租用 GPU",
+  "role": "渲完整成片，约 1 小时、2.04 美元",
+  "cat": "渲染器",
+  "refs": "1"
+ },
+ {
+  "id": "rickshaw-tool-4",
+  "key": "sop2:rickshaw",
+  "tool": "ffmpeg",
+  "role": "把帧和配乐合成视频",
+  "cat": "后期/音视频",
+  "refs": "1"
+ },
+ {
+  "id": "rickshaw-tool-5",
+  "key": "sop2:rickshaw",
+  "tool": "three.js",
+  "role": "浏览器实时版与驾驶交互",
+  "cat": "引擎/框架",
+  "refs": "1"
+ },
+ {
+  "id": "rickshaw-tool-6",
+  "key": "sop2:rickshaw",
+  "tool": "drive.mjs（Chrome）",
+  "role": "真按键检查四个世界都能开",
+  "cat": "测试",
+  "refs": "1"
  }
 ]
