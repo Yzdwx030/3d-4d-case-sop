@@ -2350,5 +2350,237 @@
   "role": "真按键检查四个世界都能开",
   "cat": "测试",
   "refs": "1"
+ },
+ {
+  "id": "haewon-tool-1",
+  "key": "sop2:haewon",
+  "tool": "Claude Opus 5.6（Claude Code）",
+  "role": "写全部代码，开 15 个子代理并行，自己截图评审并修复",
+  "cat": "AI 模型",
+  "refs": "1,2"
+ },
+ {
+  "id": "haewon-tool-2",
+  "key": "sop2:haewon",
+  "tool": "three.js",
+  "role": "浏览器实时渲染整座小镇",
+  "cat": "引擎/库",
+  "refs": "1"
+ },
+ {
+  "id": "haewon-tool-3",
+  "key": "sop2:haewon",
+  "tool": "自写着色器（gi.js、post.js）",
+  "role": "体素光线步进间接光、GTAO、TAA、自动曝光、ACES、镜头水滴与颗粒",
+  "cat": "渲染",
+  "refs": "1"
+ },
+ {
+  "id": "haewon-tool-4",
+  "key": "sop2:haewon",
+  "tool": "Web Audio + Freesound 录音",
+  "role": "按位置变化的雨声、排水、招牌吱呀、雷声和脚步声，45 段 CC0/CC BY 录音",
+  "cat": "音频",
+  "refs": "1"
+ },
+ {
+  "id": "haewon-tool-5",
+  "key": "sop2:haewon",
+  "tool": "tools/quality.py（Python + Playwright）",
+  "role": "扫描悬空、埋地、空心等问题，提交前拦截",
+  "cat": "测试",
+  "refs": "1,3"
+ },
+ {
+  "id": "haewon-tool-6",
+  "key": "sop2:haewon",
+  "tool": "tools/region/bake.py",
+  "role": "生成地形、土地覆盖、道路数据和规划图",
+  "cat": "程序化生成",
+  "refs": "4"
+ },
+ {
+  "id": "island-tool-1",
+  "key": "sop2:island",
+  "tool": "Claude Opus 5.6",
+  "role": "按 8 步写全部模块",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "island-tool-2",
+  "key": "sop2:island",
+  "tool": "three.js 0.170 + WebGL2",
+  "role": "实时渲染海、天、海龟、灯塔和雨",
+  "cat": "渲染",
+  "refs": "1"
+ },
+ {
+  "id": "island-tool-3",
+  "key": "sop2:island",
+  "tool": "Web Audio",
+  "role": "代码合成风雨浪、轰鸣和黎明旋律",
+  "cat": "音频",
+  "refs": "1"
+ },
+ {
+  "id": "island-tool-4",
+  "key": "sop2:island",
+  "tool": "Mediabunny + WebCodecs",
+  "role": "在浏览器里把成片存成带运动模糊的 MP4",
+  "cat": "导出",
+  "refs": "1"
+ },
+ {
+  "id": "island-tool-5",
+  "key": "sop2:island",
+  "tool": "story.js / camera.js",
+  "role": "时间→画面的总控，和模拟扛机位的手持镜头",
+  "cat": "工程结构",
+  "refs": "2,3"
+ },
+ {
+  "id": "firstsnow-tool-1",
+  "key": "sop2:firstsnow",
+  "tool": "GPT-6.3 Astra（OpenAI Codex）",
+  "role": "按导演指令写生成器、UE 材质、镜头、合帧和混音代码，并估算测试成本",
+  "cat": "AI 模型",
+  "refs": "1,2,3"
+ },
+ {
+  "id": "firstsnow-tool-2",
+  "key": "sop2:firstsnow",
+  "tool": "Blender",
+  "role": "自家房屋模型与冷杉建模（脚本原本嵌在 .blend 里）",
+  "cat": "三维软件",
+  "refs": "1,4"
+ },
+ {
+  "id": "firstsnow-tool-3",
+  "key": "sop2:firstsnow",
+  "tool": "Unreal Engine 5.9",
+  "role": "渲染成片；枝条与丝绸材质写在 Material Custom 节点里",
+  "cat": "渲染器",
+  "refs": "1"
+ },
+ {
+  "id": "firstsnow-tool-4",
+  "key": "sop2:firstsnow",
+  "tool": "Python + NumPy",
+  "role": "冷杉、装饰、植物、雪花生成器，可脱离 Blender 运行并导出 GLB",
+  "cat": "编程语言",
+  "refs": "1"
+ },
+ {
+  "id": "firstsnow-tool-5",
+  "key": "sop2:firstsnow",
+  "tool": "OpenCV + FFmpeg",
+  "role": "合帧、快门采样合成与编码",
+  "cat": "后期",
+  "refs": "1"
+ },
+ {
+  "id": "firstsnow-tool-6",
+  "key": "sop2:firstsnow",
+  "tool": "score.py（Python 混音）",
+  "role": "三段录音加合成风声、铃声、撞击和房间反射，生成 48 kHz 立体声",
+  "cat": "音频",
+  "refs": "1,2"
+ },
+ {
+  "id": "kinderremake-tool-1",
+  "key": "sop2:kinderremake",
+  "tool": "Claude Opus 5.6（xhigh，T3 Code）",
+  "role": "主力：写 Blender 脚本，多个副本分工做房间、角色和声音",
+  "cat": "AI 模型",
+  "refs": "1,2"
+ },
+ {
+  "id": "kinderremake-tool-2",
+  "key": "sop2:kinderremake",
+  "tool": "GPT-6.3 Astra",
+  "role": "组织工作、和原片对比、盲评两版男孩的脸",
+  "cat": "AI 模型",
+  "refs": "1,4"
+ },
+ {
+  "id": "kinderremake-tool-3",
+  "key": "sop2:kinderremake",
+  "tool": "Blender（Cycles）",
+  "role": "场景、角色、灯光、动画与渲染",
+  "cat": "三维软件",
+  "refs": "1,2"
+ },
+ {
+  "id": "kinderremake-tool-4",
+  "key": "sop2:kinderremake",
+  "tool": "JavaScript",
+  "role": "配乐、音效和房间声",
+  "cat": "编程语言",
+  "refs": "2"
+ },
+ {
+  "id": "kinderremake-tool-5",
+  "key": "sop2:kinderremake",
+  "tool": "Qwen3 VoiceDesign（CrispASR 本地运行）",
+  "role": "按描述生成虚构人声的意大利语台词与反应",
+  "cat": "配音",
+  "refs": "2"
+ },
+ {
+  "id": "kinderremake-tool-6",
+  "key": "sop2:kinderremake",
+  "tool": "overlay.mjs 审计脚本",
+  "role": "把脚本里存的点画回原片帧，检查是否描摹",
+  "cat": "测试",
+  "refs": "3"
+ },
+ {
+  "id": "minamo-tool-1",
+  "key": "sop2:minamo",
+  "tool": "GPT-6.3 Astra（OpenAI Codex）",
+  "role": "主建：平面图开场、路线、全部房间、材质、水、性能，累计约 83 小时",
+  "cat": "AI 模型",
+  "refs": "1,2"
+ },
+ {
+  "id": "minamo-tool-2",
+  "key": "sop2:minamo",
+  "tool": "Claude Opus 5.6",
+  "role": "在精修副本上接手约 14 小时，改植物、石头、木头和光",
+  "cat": "AI 模型",
+  "refs": "1,3"
+ },
+ {
+  "id": "minamo-tool-3",
+  "key": "sop2:minamo",
+  "tool": "three.js r160",
+  "role": "浏览器里实时渲染和滚动漫游",
+  "cat": "渲染",
+  "refs": "1"
+ },
+ {
+  "id": "minamo-tool-4",
+  "key": "sop2:minamo",
+  "tool": "Meng To Skills",
+  "role": "17 个技能：平面图开场、虚拟漫游、扫描波、木/布/纸/金属材质、写实水面、森林地表等",
+  "cat": "技能库",
+  "refs": "2"
+ },
+ {
+  "id": "minamo-tool-5",
+  "key": "sop2:minamo",
+  "tool": "图像模型（未写明）",
+  "role": "从机位截图出 5 个布置方案，只作目标，不进工程",
+  "cat": "概念图",
+  "refs": "2"
+ },
+ {
+  "id": "minamo-tool-6",
+  "key": "sop2:minamo",
+  "tool": "Web Worker",
+  "role": "开场时在后台构建漫游部分，页面不卡",
+  "cat": "性能",
+  "refs": "2"
  }
 ]
