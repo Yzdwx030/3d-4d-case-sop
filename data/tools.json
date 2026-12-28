@@ -2582,5 +2582,237 @@
   "role": "开场时在后台构建漫游部分，页面不卡",
   "cat": "性能",
   "refs": "2"
+ },
+ {
+  "id": "backyard-tool-1",
+  "key": "sop2:backyard",
+  "tool": "Claude Opus 5.6（xhigh）",
+  "role": "按作者说法几乎独立完成：写 C++ 游戏代码、场景生成脚本、导入打包与测试脚本",
+  "cat": "AI 模型",
+  "refs": "1,2"
+ },
+ {
+  "id": "backyard-tool-2",
+  "key": "sop2:backyard",
+  "tool": "Unreal Engine 5.8",
+  "role": "游戏运行、渲染和打包；配置在 Backyard.uproject 和 Config 里",
+  "cat": "引擎/框架",
+  "refs": "1"
+ },
+ {
+  "id": "backyard-tool-3",
+  "key": "sop2:backyard",
+  "tool": "Python 区域生成脚本（world/）",
+  "role": "地图 plan.py 和各区域的房屋、植物、街道、灯光、声音生成",
+  "cat": "自建工具",
+  "refs": "1,4"
+ },
+ {
+  "id": "backyard-tool-4",
+  "key": "sop2:backyard",
+  "tool": "unreal/tools 导入与测试脚本",
+  "role": "把场景导入 UE、打包、自动测试行走/卡死/卡顿/切场景",
+  "cat": "测试",
+  "refs": "4"
+ },
+ {
+  "id": "backyard-tool-5",
+  "key": "sop2:backyard",
+  "tool": "Sketchfab / Poly Haven / ambientCG / Megascans",
+  "role": "道具模型、扫描、贴图和天空，按许可改造后放进游戏",
+  "cat": "素材",
+  "refs": "5"
+ },
+ {
+  "id": "backyard-tool-6",
+  "key": "sop2:backyard",
+  "tool": "Blender + 前作短片《Backyard POV》",
+  "role": "前作短片的制作工具，也是游戏版的画面对照目标",
+  "cat": "三维软件",
+  "refs": "3"
+ },
+ {
+  "id": "castleeditor-tool-1",
+  "key": "sop2:castleeditor",
+  "tool": "Claude Opus 5.6",
+  "role": "作者原帖称编辑器是和它一起做的：部件规则、渲染、画风与测试脚本",
+  "cat": "AI 模型",
+  "refs": "2"
+ },
+ {
+  "id": "castleeditor-tool-2",
+  "key": "sop2:castleeditor",
+  "tool": "shader-skills / glsl-studies",
+  "role": "作者的 GLSL 技能库和材质研究，提供哈希、噪声和材质配方",
+  "cat": "自建工具",
+  "refs": "1,2,3"
+ },
+ {
+  "id": "castleeditor-tool-3",
+  "key": "sop2:castleeditor",
+  "tool": "three.js r188 + 自写 WebGL2 管线",
+  "role": "实时渲染城堡、阴影、反射、AO、描边、泛光和绘画滤镜",
+  "cat": "引擎/框架",
+  "refs": "1,4"
+ },
+ {
+  "id": "castleeditor-tool-4",
+  "key": "sop2:castleeditor",
+  "tool": "Web Worker（stage.js）",
+  "role": "在两个后台线程里增量重建变化的部件",
+  "cat": "浏览器能力",
+  "refs": "1"
+ },
+ {
+  "id": "castleeditor-tool-5",
+  "key": "sop2:castleeditor",
+  "tool": "Playwright + Chrome 检查脚本",
+  "role": "随机编辑、逐风格截图、帧时间、闪烁和触控测试",
+  "cat": "测试",
+  "refs": "1,4"
+ },
+ {
+  "id": "castleeditor-tool-6",
+  "key": "sop2:castleeditor",
+  "tool": "GitHub Actions + Pages、esbuild",
+  "role": "PR 检查、构建单文件应用并自动部署",
+  "cat": "后端/脚本",
+  "refs": "1"
+ },
+ {
+  "id": "mechevo-tool-1",
+  "key": "sop2:mechevo",
+  "tool": "Claude Opus 5.6（含子代理）",
+  "role": "写全部 Python 和 Slang 代码；大任务交给子代理",
+  "cat": "AI 模型",
+  "refs": "2,4"
+ },
+ {
+  "id": "mechevo-tool-2",
+  "key": "sop2:mechevo",
+  "tool": "Python 3.12",
+  "role": "场景、机械零件、镜头、渲染调度、剪辑表和配乐合成",
+  "cat": "编程语言",
+  "refs": "1"
+ },
+ {
+  "id": "mechevo-tool-3",
+  "key": "sop2:mechevo",
+  "tool": "Slang + Vulkan 硬件光追",
+  "role": "自写路径追踪器，逐帧渲染写实材质和光照",
+  "cat": "渲染器",
+  "refs": "1"
+ },
+ {
+  "id": "mechevo-tool-4",
+  "key": "sop2:mechevo",
+  "tool": "Open Image Denoise",
+  "role": "路径追踪结果降噪",
+  "cat": "渲染",
+  "refs": "1"
+ },
+ {
+  "id": "mechevo-tool-5",
+  "key": "sop2:mechevo",
+  "tool": "FFmpeg（join.sh）",
+  "role": "把剪好的画面和合成配乐拼成成片",
+  "cat": "后期/音视频",
+  "refs": "1"
+ },
+ {
+  "id": "anythinganywhere-tool-1",
+  "key": "sop2:anythinganywhere",
+  "tool": "Claude Opus 5.6",
+  "role": "写全部画面代码：时钟、20 个场景、折纸、人物、特效、渲染器和导出工具",
+  "cat": "AI 模型",
+  "refs": "1,2"
+ },
+ {
+  "id": "anythinganywhere-tool-2",
+  "key": "sop2:anythinganywhere",
+  "tool": "自写 WebGL2 渲染器",
+  "role": "投影、水粉、墨线、印刷颗粒的纸艺画风，不用图形库",
+  "cat": "渲染器",
+  "refs": "1"
+ },
+ {
+  "id": "anythinganywhere-tool-3",
+  "key": "sop2:anythinganywhere",
+  "tool": "Node 22 + Chrome + FFmpeg（render.mjs）",
+  "role": "逐帧抓图并编码成 1080p/4K 视频，可断点续跑",
+  "cat": "后期/音视频",
+  "refs": "1,4"
+ },
+ {
+  "id": "anythinganywhere-tool-4",
+  "key": "sop2:anythinganywhere",
+  "tool": "Blender Studio Human Base Meshes（CC0）",
+  "role": "人物形体的起点",
+  "cat": "素材",
+  "refs": "1,3"
+ },
+ {
+  "id": "anythinganywhere-tool-5",
+  "key": "sop2:anythinganywhere",
+  "tool": "ElevenLabs",
+  "role": "克隆作者声音做旁白，生成其他配音、音乐和多数音效",
+  "cat": "音频",
+  "refs": "1,2"
+ },
+ {
+  "id": "anythinganywhere-tool-6",
+  "key": "sop2:anythinganywhere",
+  "tool": "cinecode（作者的代码成片工具）",
+  "role": "提供抓帧工具 capture.mjs",
+  "cat": "自建工具",
+  "refs": "3,5"
+ },
+ {
+  "id": "op56-tool-1",
+  "key": "sop2:op56",
+  "tool": "Claude Opus 5.6（子代理群）",
+  "role": "写全部代码、研究拍法、做女主、排卡点分镜、自审打分",
+  "cat": "AI 模型",
+  "refs": "1,5"
+ },
+ {
+  "id": "op56-tool-2",
+  "key": "sop2:op56",
+  "tool": "Claude Mythos 5.2",
+  "role": "事先制定本项目的代码规范，未直接生成画面",
+  "cat": "AI 模型",
+  "refs": "1,4"
+ },
+ {
+  "id": "op56-tool-3",
+  "key": "sop2:op56",
+  "tool": "Blender 5.3 Cycles + OptiX",
+  "role": "场景与人物渲染，输出多层 EXR；女主模型带 17 种表情",
+  "cat": "三维软件",
+  "refs": "1,2"
+ },
+ {
+  "id": "op56-tool-4",
+  "key": "sop2:op56",
+  "tool": "NVIDIA Warp",
+  "role": "水花、飞沫、雾和金雨特效层",
+  "cat": "渲染",
+  "refs": "2"
+ },
+ {
+  "id": "op56-tool-5",
+  "key": "sop2:op56",
+  "tool": "ModernGL + Skia",
+  "role": "合成、调色、字幕、残影和防闪，直接编码成片",
+  "cat": "后期/音视频",
+  "refs": "2"
+ },
+ {
+  "id": "op56-tool-6",
+  "key": "sop2:op56",
+  "tool": "uv + ruff + basedpyright + 128 项检验",
+  "role": "代码规范检查和成片检验",
+  "cat": "测试",
+  "refs": "1,4"
  }
 ]
