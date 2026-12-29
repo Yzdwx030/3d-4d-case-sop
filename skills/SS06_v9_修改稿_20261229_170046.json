@@ -1,0 +1,5807 @@
+{
+  "schema": "ss06.shot-edits/1",
+  "source": {
+    "name": "SS06 / Larch Pass",
+    "version": "v9",
+    "finalVersion": "V39",
+    "file": "SS06_LarchPass_Upgrade_v9_V39_SOP.mp4",
+    "sha256": "edd8ae8dd4efb25299b68f22a0af73934d3ffb4ecdf120243032b10fbe1fb9d7",
+    "fps": 30,
+    "width": 1920,
+    "height": 1080,
+    "frames": 5400,
+    "seconds": 180,
+    "shotCount": 30,
+    "partCount": 36,
+    "textCount": 471
+  },
+  "exportedAt": "2026-12-29T09:00:46.993Z",
+  "instructions": "按 shots 数组顺序剪辑；时间按 30 fps、从 0 计、含起帧不含结束帧。parts.keep=false 不使用。文字以 value 为准，空字符串表示去掉该行。note 是剪辑意见，不上屏。extraSubtitle 是新增字幕。",
+  "summary": {
+    "frames": 4020,
+    "kept": 22,
+    "dropped": 8,
+    "edited": 26,
+    "partial": 0,
+    "lines": 24,
+    "notes": 0,
+    "omittedParts": 11
+  },
+  "keptOrder": [
+    "firstlast",
+    "open",
+    "dim1",
+    "veg_before",
+    "veg_ref",
+    "veg_specimen",
+    "veg_scene",
+    "dim2",
+    "road_ref",
+    "road_stages",
+    "road_v39",
+    "basin",
+    "dim3",
+    "glass_stages",
+    "drop",
+    "dim4",
+    "suit_split",
+    "suit_fix",
+    "suit",
+    "suit_cab",
+    "summary",
+    "end"
+  ],
+  "shots": [
+    {
+      "id": "firstlast",
+      "originalIndex": 1,
+      "position": 1,
+      "name": "K73 与 V39 全程对比",
+      "chapter": "第一版和第二版 · K73 / V39",
+      "fromFrame": 0,
+      "toFrame": 600,
+      "keep": true,
+      "decision": "keep",
+      "outputIn": 0,
+      "outputOut": 600,
+      "parts": [
+        {
+          "id": "firstlast:1",
+          "name": "全镜",
+          "fromFrame": 0,
+          "toFrame": 600,
+          "keep": true,
+          "outputIn": 0,
+          "outputOut": 600
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [],
+      "fields": [
+        {
+          "id": "firstlast.01",
+          "label": "上方 · 版本标签",
+          "locator": "pair:0:0",
+          "parts": [
+            "firstlast:1"
+          ],
+          "original": "K73   第一版",
+          "value": "K73   第一版"
+        },
+        {
+          "id": "firstlast.03",
+          "label": "下方 · 版本标签",
+          "locator": "pair:1:0",
+          "parts": [
+            "firstlast:1"
+          ],
+          "original": "V39   最新版",
+          "value": "V39   最新版"
+        },
+        {
+          "id": "firstlast.02",
+          "label": "上方 · 动态帧号",
+          "locator": "pair:0:1",
+          "parts": [
+            "firstlast:1"
+          ],
+          "original": "F{帧号}",
+          "value": "F{帧号}"
+        },
+        {
+          "id": "firstlast.04",
+          "label": "下方 · 动态帧号",
+          "locator": "pair:1:1",
+          "parts": [
+            "firstlast:1"
+          ],
+          "original": "F{帧号}",
+          "value": "F{帧号}"
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "originalIndex": 2,
+      "position": 2,
+      "name": "片名 · Larch Pass",
+      "chapter": "这段雨中拉力赛是怎么改的",
+      "fromFrame": 600,
+      "toFrame": 690,
+      "keep": true,
+      "decision": "keep",
+      "outputIn": 600,
+      "outputOut": 690,
+      "parts": [
+        {
+          "id": "open:1",
+          "name": "全镜",
+          "fromFrame": 600,
+          "toFrame": 690,
+          "keep": true,
+          "outputIn": 600,
+          "outputOut": 690
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [
+        "open.03"
+      ],
+      "fields": [
+        {
+          "id": "open.03",
+          "label": "中文标题",
+          "locator": "intro:91:1",
+          "parts": [
+            "open:1"
+          ],
+          "original": "这段雨中拉力赛是怎么改的",
+          "value": "Ada雨中拉力赛 SOP复刻"
+        },
+        {
+          "id": "open.02",
+          "label": "片名",
+          "locator": "intro:90:1",
+          "parts": [
+            "open:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "open.04",
+          "label": "副标题",
+          "locator": "intro:93:1",
+          "parts": [
+            "open:1"
+          ],
+          "original": "制作记录     K73  →  V39",
+          "value": "制作记录     K73  →  V39"
+        },
+        {
+          "id": "open.01",
+          "label": "页眉",
+          "locator": "intro:89:1",
+          "parts": [
+            "open:1"
+          ],
+          "original": "SS06   /   BLENDER",
+          "value": "SS06   /   BLENDER"
+        }
+      ]
+    },
+    {
+      "id": "overview",
+      "originalIndex": 3,
+      "position": 3,
+      "name": "怎么提修改意见",
+      "chapter": "只说“再湿一点”，还不够",
+      "fromFrame": 690,
+      "toFrame": 840,
+      "keep": false,
+      "decision": "cut",
+      "outputIn": null,
+      "outputOut": null,
+      "parts": [
+        {
+          "id": "overview:1",
+          "name": "全镜",
+          "fromFrame": 690,
+          "toFrame": 840,
+          "keep": false,
+          "outputIn": null,
+          "outputOut": null
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [],
+      "fields": [
+        {
+          "id": "overview.04",
+          "label": "标题",
+          "locator": "head:82:1",
+          "parts": [
+            "overview:1"
+          ],
+          "original": "只说“再湿一点”，还不够",
+          "value": "只说“再湿一点”，还不够"
+        },
+        {
+          "id": "overview.03",
+          "label": "右上说明",
+          "locator": "head:81:1",
+          "parts": [
+            "overview:1"
+          ],
+          "original": "V39   /   林间弯道",
+          "value": "V39   /   林间弯道"
+        },
+        {
+          "id": "overview.05",
+          "label": "开场句",
+          "locator": "overview:99:1",
+          "parts": [
+            "overview:1"
+          ],
+          "original": "就拿刚才这个弯来说。",
+          "value": "就拿刚才这个弯来说。"
+        },
+        {
+          "id": "overview.06",
+          "label": "说明 1",
+          "locator": "overview:103:1",
+          "parts": [
+            "overview:1"
+          ],
+          "original": "水坑里，得看得见树影。",
+          "value": "水坑里，得看得见树影。"
+        },
+        {
+          "id": "overview.07",
+          "label": "说明 2",
+          "locator": "overview:103:2",
+          "parts": [
+            "overview:1"
+          ],
+          "original": "水坑边上，沥青的颗粒还得在。",
+          "value": "水坑边上，沥青的颗粒还得在。"
+        },
+        {
+          "id": "overview.08",
+          "label": "下方说明",
+          "locator": "overview:104:1",
+          "parts": [
+            "overview:1"
+          ],
+          "original": "这两处，我会分开跟 AI 说。",
+          "value": "这两处，我会分开跟 AI 说。"
+        },
+        {
+          "id": "overview.01",
+          "label": "章节序号",
+          "locator": "head:80:1",
+          "parts": [
+            "overview:1"
+          ],
+          "original": "SOP",
+          "value": "SOP"
+        },
+        {
+          "id": "overview.02",
+          "label": "章节名",
+          "locator": "head:80:2",
+          "parts": [
+            "overview:1"
+          ],
+          "original": "怎么提修改意见",
+          "value": "怎么提修改意见"
+        },
+        {
+          "id": "overview.09",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "overview:1"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "overview.10",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "overview:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "overview.11",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "overview:1"
+          ],
+          "original": "V39 · F375",
+          "value": "V39 · F375"
+        }
+      ]
+    },
+    {
+      "id": "dim1",
+      "originalIndex": 4,
+      "position": 4,
+      "name": "路边的树和草",
+      "chapter": "车一靠近，草叶就露馅了",
+      "fromFrame": 840,
+      "toFrame": 930,
+      "keep": true,
+      "decision": "keep",
+      "outputIn": 690,
+      "outputOut": 780,
+      "parts": [
+        {
+          "id": "dim1:1",
+          "name": "全镜",
+          "fromFrame": 840,
+          "toFrame": 930,
+          "keep": true,
+          "outputIn": 690,
+          "outputOut": 780
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [
+        "dim1.04",
+        "dim1.05",
+        "dim1.06"
+      ],
+      "fields": [
+        {
+          "id": "dim1.04",
+          "label": "标题",
+          "locator": "chapter:116:1",
+          "parts": [
+            "dim1:1"
+          ],
+          "original": "车一靠近，草叶就露馅了",
+          "value": "植被缺少真实细节"
+        },
+        {
+          "id": "dim1.03",
+          "label": "章节名",
+          "locator": "chapter:115:2",
+          "parts": [
+            "dim1:1"
+          ],
+          "original": "路边的树和草",
+          "value": "路边的树和草"
+        },
+        {
+          "id": "dim1.05",
+          "label": "说明 1",
+          "locator": "chapter:119:1",
+          "parts": [
+            "dim1:1"
+          ],
+          "original": "每一片都直挺挺的。",
+          "value": "过于lowpoly"
+        },
+        {
+          "id": "dim1.06",
+          "label": "说明 2",
+          "locator": "chapter:119:2",
+          "parts": [
+            "dim1:1"
+          ],
+          "original": "照着照片，先改叶子怎么长。",
+          "value": "根据图像输入，迭代植被效果"
+        },
+        {
+          "id": "dim1.11",
+          "label": "上图标签",
+          "locator": "chapter:125:1",
+          "parts": [
+            "dim1:1"
+          ],
+          "original": "Y27  /  路边的草",
+          "value": "Y27  /  路边的草"
+        },
+        {
+          "id": "dim1.12",
+          "label": "下图标签",
+          "locator": "chapter:125:2",
+          "parts": [
+            "dim1:1"
+          ],
+          "original": "V28  /  路边的草",
+          "value": "V28  /  路边的草"
+        },
+        {
+          "id": "dim1.01",
+          "label": "页眉",
+          "locator": "chapter:114:1",
+          "parts": [
+            "dim1:1"
+          ],
+          "original": "SS06   /   LARCH PASS",
+          "value": "SS06   /   LARCH PASS"
+        },
+        {
+          "id": "dim1.02",
+          "label": "章节序号",
+          "locator": "chapter:115:1",
+          "parts": [
+            "dim1:1"
+          ],
+          "original": "01",
+          "value": "01"
+        },
+        {
+          "id": "dim1.07",
+          "label": "导航 1",
+          "locator": "chapter:120:1",
+          "parts": [
+            "dim1:1"
+          ],
+          "original": "01   植被",
+          "value": "01   植被"
+        },
+        {
+          "id": "dim1.08",
+          "label": "导航 2",
+          "locator": "chapter:120:2",
+          "parts": [
+            "dim1:1"
+          ],
+          "original": "02   路面",
+          "value": "02   路面"
+        },
+        {
+          "id": "dim1.09",
+          "label": "导航 3",
+          "locator": "chapter:120:3",
+          "parts": [
+            "dim1:1"
+          ],
+          "original": "03   水滴",
+          "value": "03   水滴"
+        },
+        {
+          "id": "dim1.10",
+          "label": "导航 4",
+          "locator": "chapter:120:4",
+          "parts": [
+            "dim1:1"
+          ],
+          "original": "04   车手",
+          "value": "04   车手"
+        },
+        {
+          "id": "dim1.13",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "dim1:1"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "dim1.14",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "dim1:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "dim1.15",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "dim1:1"
+          ],
+          "original": "Y27 / V28",
+          "value": "Y27 / V28"
+        }
+      ]
+    },
+    {
+      "id": "veg_before",
+      "originalIndex": 5,
+      "position": 5,
+      "name": "旧版的植物模型",
+      "chapter": "近看就几张薄片",
+      "fromFrame": 930,
+      "toFrame": 1050,
+      "keep": true,
+      "decision": "keep",
+      "outputIn": 780,
+      "outputOut": 900,
+      "parts": [
+        {
+          "id": "veg_before:1",
+          "name": "全镜",
+          "fromFrame": 930,
+          "toFrame": 1050,
+          "keep": true,
+          "outputIn": 780,
+          "outputOut": 900
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [
+        "veg_before.04",
+        "veg_before.13"
+      ],
+      "fields": [
+        {
+          "id": "veg_before.04",
+          "label": "标题",
+          "locator": "head:82:1",
+          "parts": [
+            "veg_before:1"
+          ],
+          "original": "近看就几张薄片",
+          "value": "缺少真实细节"
+        },
+        {
+          "id": "veg_before.03",
+          "label": "右上说明",
+          "locator": "head:81:1",
+          "parts": [
+            "veg_before:1"
+          ],
+          "original": "Y27   /   路边常见的四种植物",
+          "value": "Y27   /   路边常见的四种植物"
+        },
+        {
+          "id": "veg_before.06",
+          "label": "松树 · 图注",
+          "locator": "veg_before:134:1",
+          "parts": [
+            "veg_before:1"
+          ],
+          "original": "松枝太稀，树干全露了",
+          "value": "松枝太稀，树干全露了"
+        },
+        {
+          "id": "veg_before.08",
+          "label": "灌木 · 图注",
+          "locator": "veg_before:134:2",
+          "parts": [
+            "veg_before:1"
+          ],
+          "original": "叶子是平的三角片",
+          "value": "叶子是平的三角片"
+        },
+        {
+          "id": "veg_before.10",
+          "label": "蕨丛 · 图注",
+          "locator": "veg_before:134:3",
+          "parts": [
+            "veg_before:1"
+          ],
+          "original": "叶片挤成一团",
+          "value": "叶片挤成一团"
+        },
+        {
+          "id": "veg_before.12",
+          "label": "莎草 · 图注",
+          "locator": "veg_before:134:4",
+          "parts": [
+            "veg_before:1"
+          ],
+          "original": "草叶根根都直着",
+          "value": "草叶根根都直着"
+        },
+        {
+          "id": "veg_before.13",
+          "label": "下方说明",
+          "locator": "veg_before:135:1",
+          "parts": [
+            "veg_before:1"
+          ],
+          "original": "一丛草还不显眼，沿着路边摆上一排，就能看出每丛都长一个样。",
+          "value": "一丛草不显眼，沿着路边摆上一排，重复感会过强。"
+        },
+        {
+          "id": "veg_before.05",
+          "label": "松树 · 名称",
+          "locator": "veg_before:133:1",
+          "parts": [
+            "veg_before:1"
+          ],
+          "original": "松树",
+          "value": "松树"
+        },
+        {
+          "id": "veg_before.07",
+          "label": "灌木 · 名称",
+          "locator": "veg_before:133:2",
+          "parts": [
+            "veg_before:1"
+          ],
+          "original": "灌木",
+          "value": "灌木"
+        },
+        {
+          "id": "veg_before.09",
+          "label": "蕨丛 · 名称",
+          "locator": "veg_before:133:3",
+          "parts": [
+            "veg_before:1"
+          ],
+          "original": "蕨丛",
+          "value": "蕨丛"
+        },
+        {
+          "id": "veg_before.11",
+          "label": "莎草 · 名称",
+          "locator": "veg_before:133:4",
+          "parts": [
+            "veg_before:1"
+          ],
+          "original": "莎草",
+          "value": "莎草"
+        },
+        {
+          "id": "veg_before.01",
+          "label": "章节序号",
+          "locator": "head:80:1",
+          "parts": [
+            "veg_before:1"
+          ],
+          "original": "01.01",
+          "value": "01.01"
+        },
+        {
+          "id": "veg_before.02",
+          "label": "章节名",
+          "locator": "head:80:2",
+          "parts": [
+            "veg_before:1"
+          ],
+          "original": "路边的树和草",
+          "value": "路边的树和草"
+        },
+        {
+          "id": "veg_before.14",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "veg_before:1"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "veg_before.15",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "veg_before:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "veg_before.16",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "veg_before:1"
+          ],
+          "original": "Y27 · 原来的模型",
+          "value": "Y27 · 原来的模型"
+        }
+      ]
+    },
+    {
+      "id": "veg_ref",
+      "originalIndex": 6,
+      "position": 6,
+      "name": "四张植物参考图",
+      "chapter": "这四张图各看一处",
+      "fromFrame": 1050,
+      "toFrame": 1200,
+      "keep": true,
+      "decision": "keep",
+      "outputIn": 900,
+      "outputOut": 1050,
+      "parts": [
+        {
+          "id": "veg_ref:1",
+          "name": "全镜",
+          "fromFrame": 1050,
+          "toFrame": 1200,
+          "keep": true,
+          "outputIn": 900,
+          "outputOut": 1050
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [
+        "veg_ref.04",
+        "veg_ref.08",
+        "veg_ref.13"
+      ],
+      "fields": [
+        {
+          "id": "veg_ref.04",
+          "label": "标题",
+          "locator": "head:82:1",
+          "parts": [
+            "veg_ref:1"
+          ],
+          "original": "这四张图各看一处",
+          "value": "输入四张参考图"
+        },
+        {
+          "id": "veg_ref.03",
+          "label": "右上说明",
+          "locator": "head:81:1",
+          "parts": [
+            "veg_ref:1"
+          ],
+          "original": "松树、灌木、蕨和莎草，各找一张照片",
+          "value": "松树、灌木、蕨和莎草，各找一张照片"
+        },
+        {
+          "id": "veg_ref.06",
+          "label": "松树 · 图注",
+          "locator": "veg_ref:143:1",
+          "parts": [
+            "veg_ref:1"
+          ],
+          "original": "松枝分成好几层",
+          "value": "松枝分成好几层"
+        },
+        {
+          "id": "veg_ref.08",
+          "label": "灌木 · 图注",
+          "locator": "veg_ref:143:2",
+          "parts": [
+            "veg_ref:1"
+          ],
+          "original": "好几根枝条从底下长出来",
+          "value": "树枝和叶片连接自然"
+        },
+        {
+          "id": "veg_ref.10",
+          "label": "蕨丛 · 图注",
+          "locator": "veg_ref:143:3",
+          "parts": [
+            "veg_ref:1"
+          ],
+          "original": "小叶片从两边散开",
+          "value": "小叶片从两边散开"
+        },
+        {
+          "id": "veg_ref.12",
+          "label": "莎草 · 图注",
+          "locator": "veg_ref:143:4",
+          "parts": [
+            "veg_ref:1"
+          ],
+          "original": "叶尖往下垂",
+          "value": "叶尖往下垂"
+        },
+        {
+          "id": "veg_ref.13",
+          "label": "下方说明",
+          "locator": "veg_ref:144:1",
+          "parts": [
+            "veg_ref:1"
+          ],
+          "original": "这些照片用来看枝叶怎么长。场景里的树和草，还是用模型做的。",
+          "value": "这些照片用来告诉AI植被具体是什么品种，外观有什么特征。"
+        },
+        {
+          "id": "veg_ref.05",
+          "label": "松树 · 名称",
+          "locator": "veg_ref:142:1",
+          "parts": [
+            "veg_ref:1"
+          ],
+          "original": "松树",
+          "value": "松树"
+        },
+        {
+          "id": "veg_ref.07",
+          "label": "灌木 · 名称",
+          "locator": "veg_ref:142:2",
+          "parts": [
+            "veg_ref:1"
+          ],
+          "original": "灌木",
+          "value": "灌木"
+        },
+        {
+          "id": "veg_ref.09",
+          "label": "蕨丛 · 名称",
+          "locator": "veg_ref:142:3",
+          "parts": [
+            "veg_ref:1"
+          ],
+          "original": "蕨丛",
+          "value": "蕨丛"
+        },
+        {
+          "id": "veg_ref.11",
+          "label": "莎草 · 名称",
+          "locator": "veg_ref:142:4",
+          "parts": [
+            "veg_ref:1"
+          ],
+          "original": "莎草",
+          "value": "莎草"
+        },
+        {
+          "id": "veg_ref.01",
+          "label": "章节序号",
+          "locator": "head:80:1",
+          "parts": [
+            "veg_ref:1"
+          ],
+          "original": "01.02",
+          "value": "01.02"
+        },
+        {
+          "id": "veg_ref.02",
+          "label": "章节名",
+          "locator": "head:80:2",
+          "parts": [
+            "veg_ref:1"
+          ],
+          "original": "路边的树和草",
+          "value": "路边的树和草"
+        },
+        {
+          "id": "veg_ref.14",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "veg_ref:1"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "veg_ref.15",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "veg_ref:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "veg_ref.16",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "veg_ref:1"
+          ],
+          "original": "松树、灌木、蕨和莎草",
+          "value": "松树、灌木、蕨和莎草"
+        }
+      ]
+    },
+    {
+      "id": "veg_specimen",
+      "originalIndex": 7,
+      "position": 7,
+      "name": "单株模型对照",
+      "chapter": "把模型和照片摆在一起，先看轮廓",
+      "fromFrame": 1200,
+      "toFrame": 1380,
+      "keep": true,
+      "decision": "keep",
+      "outputIn": 1050,
+      "outputOut": 1230,
+      "parts": [
+        {
+          "id": "veg_specimen:1",
+          "name": "全镜",
+          "fromFrame": 1200,
+          "toFrame": 1380,
+          "keep": true,
+          "outputIn": 1050,
+          "outputOut": 1230
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [
+        "veg_specimen.04"
+      ],
+      "fields": [
+        {
+          "id": "veg_specimen.04",
+          "label": "标题",
+          "locator": "head:82:1",
+          "parts": [
+            "veg_specimen:1"
+          ],
+          "original": "把模型和照片摆在一起，先看轮廓",
+          "value": "图片和真实建模对比"
+        },
+        {
+          "id": "veg_specimen.03",
+          "label": "右上说明",
+          "locator": "head:81:1",
+          "parts": [
+            "veg_specimen:1"
+          ],
+          "original": "同一种植物，两个模型用同样的角度和灯光",
+          "value": "同一种植物，两个模型用同样的角度和灯光"
+        },
+        {
+          "id": "veg_specimen.09",
+          "label": "松树 · 图注",
+          "locator": "veg_spec:157:1",
+          "parts": [
+            "veg_specimen:1"
+          ],
+          "original": "枝条一层层错开",
+          "value": "枝条一层层错开"
+        },
+        {
+          "id": "veg_specimen.11",
+          "label": "灌木 · 图注",
+          "locator": "veg_spec:157:2",
+          "parts": [
+            "veg_specimen:1"
+          ],
+          "original": "几根主枝撑开树丛",
+          "value": "几根主枝撑开树丛"
+        },
+        {
+          "id": "veg_specimen.13",
+          "label": "蕨丛 · 图注",
+          "locator": "veg_spec:157:3",
+          "parts": [
+            "veg_specimen:1"
+          ],
+          "original": "小叶片沿主轴展开",
+          "value": "小叶片沿主轴展开"
+        },
+        {
+          "id": "veg_specimen.15",
+          "label": "莎草 · 图注",
+          "locator": "veg_spec:157:4",
+          "parts": [
+            "veg_specimen:1"
+          ],
+          "original": "长叶自然垂下来",
+          "value": "长叶自然垂下来"
+        },
+        {
+          "id": "veg_specimen.05",
+          "label": "第 1 排",
+          "locator": "veg_spec:153:1",
+          "parts": [
+            "veg_specimen:1"
+          ],
+          "original": "照片",
+          "value": "照片"
+        },
+        {
+          "id": "veg_specimen.06",
+          "label": "松树 · 名称",
+          "locator": "veg_spec:154:1",
+          "parts": [
+            "veg_specimen:1"
+          ],
+          "original": "松树",
+          "value": "松树"
+        },
+        {
+          "id": "veg_specimen.07",
+          "label": "第 2 排",
+          "locator": "veg_spec:153:2",
+          "parts": [
+            "veg_specimen:1"
+          ],
+          "original": "Y27",
+          "value": "Y27"
+        },
+        {
+          "id": "veg_specimen.08",
+          "label": "第 3 排",
+          "locator": "veg_spec:153:3",
+          "parts": [
+            "veg_specimen:1"
+          ],
+          "original": "V28",
+          "value": "V28"
+        },
+        {
+          "id": "veg_specimen.10",
+          "label": "灌木 · 名称",
+          "locator": "veg_spec:154:2",
+          "parts": [
+            "veg_specimen:1"
+          ],
+          "original": "灌木",
+          "value": "灌木"
+        },
+        {
+          "id": "veg_specimen.12",
+          "label": "蕨丛 · 名称",
+          "locator": "veg_spec:154:3",
+          "parts": [
+            "veg_specimen:1"
+          ],
+          "original": "蕨丛",
+          "value": "蕨丛"
+        },
+        {
+          "id": "veg_specimen.14",
+          "label": "莎草 · 名称",
+          "locator": "veg_spec:154:4",
+          "parts": [
+            "veg_specimen:1"
+          ],
+          "original": "莎草",
+          "value": "莎草"
+        },
+        {
+          "id": "veg_specimen.01",
+          "label": "章节序号",
+          "locator": "head:80:1",
+          "parts": [
+            "veg_specimen:1"
+          ],
+          "original": "01.03",
+          "value": "01.03"
+        },
+        {
+          "id": "veg_specimen.02",
+          "label": "章节名",
+          "locator": "head:80:2",
+          "parts": [
+            "veg_specimen:1"
+          ],
+          "original": "路边的树和草",
+          "value": "路边的树和草"
+        },
+        {
+          "id": "veg_specimen.16",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "veg_specimen:1"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "veg_specimen.17",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "veg_specimen:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "veg_specimen.18",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "veg_specimen:1"
+          ],
+          "original": "照片 / Y27 / V28",
+          "value": "照片 / Y27 / V28"
+        }
+      ]
+    },
+    {
+      "id": "veg_scene",
+      "originalIndex": 8,
+      "position": 8,
+      "name": "蕨叶与弯道松林",
+      "chapter": "放回路边，先看那丛蕨，再看弯道两旁的树",
+      "fromFrame": 1380,
+      "toFrame": 1560,
+      "keep": true,
+      "decision": "keep",
+      "outputIn": 1230,
+      "outputOut": 1410,
+      "parts": [
+        {
+          "id": "veg_scene:1",
+          "name": "路肩 · 蕨叶",
+          "fromFrame": 1380,
+          "toFrame": 1470,
+          "keep": true,
+          "outputIn": 1230,
+          "outputOut": 1320
+        },
+        {
+          "id": "veg_scene:2",
+          "name": "弯道 · 松林",
+          "fromFrame": 1470,
+          "toFrame": 1560,
+          "keep": true,
+          "outputIn": 1320,
+          "outputOut": 1410
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [
+        "veg_scene.04"
+      ],
+      "fields": [
+        {
+          "id": "veg_scene.04",
+          "label": "标题",
+          "locator": "head:82:1",
+          "parts": [
+            "veg_scene:1",
+            "veg_scene:2"
+          ],
+          "original": "放回路边，先看那丛蕨，再看弯道两旁的树",
+          "value": "回到场景内看前后变化"
+        },
+        {
+          "id": "veg_scene.03",
+          "label": "右上说明",
+          "locator": "head:81:1",
+          "parts": [
+            "veg_scene:1",
+            "veg_scene:2"
+          ],
+          "original": "同一机位   /   金线左边 Y27，右边 V28",
+          "value": "同一机位   /   金线左边 Y27，右边 V28"
+        },
+        {
+          "id": "veg_scene.08",
+          "label": "本段图注",
+          "locator": "forest:166:2",
+          "parts": [
+            "veg_scene:1"
+          ],
+          "original": "看路肩上那丛蕨。",
+          "value": "看路肩上那丛蕨。"
+        },
+        {
+          "id": "veg_scene.09",
+          "label": "左栏说明",
+          "locator": "forest:167:1",
+          "parts": [
+            "veg_scene:1",
+            "veg_scene:2"
+          ],
+          "original": "这次新做或换掉了",
+          "value": "这次新做或换掉了"
+        },
+        {
+          "id": "veg_scene.11",
+          "label": "耗时说明",
+          "locator": "forest:168:1",
+          "parts": [
+            "veg_scene:1",
+            "veg_scene:2"
+          ],
+          "original": "代价是渲染也慢了。",
+          "value": "代价是渲染也慢了。"
+        },
+        {
+          "id": "veg_scene.13",
+          "label": "测试条件",
+          "locator": "forest:169:1",
+          "parts": [
+            "veg_scene:1",
+            "veg_scene:2"
+          ],
+          "original": "同一台 RTX 5080，单帧耗时中位数",
+          "value": "同一台 RTX 5080，单帧耗时中位数"
+        },
+        {
+          "id": "veg_scene.18",
+          "label": "本段图注",
+          "locator": "forest:166:2",
+          "parts": [
+            "veg_scene:2"
+          ],
+          "original": "再看弯道两旁的树。",
+          "value": "再看弯道两旁的树。"
+        },
+        {
+          "id": "veg_scene.05",
+          "label": "左图版本",
+          "locator": "forest:164:1",
+          "parts": [
+            "veg_scene:1",
+            "veg_scene:2"
+          ],
+          "original": "Y27",
+          "value": "Y27"
+        },
+        {
+          "id": "veg_scene.06",
+          "label": "右图版本",
+          "locator": "forest:165:1",
+          "parts": [
+            "veg_scene:1",
+            "veg_scene:2"
+          ],
+          "original": "V28",
+          "value": "V28"
+        },
+        {
+          "id": "veg_scene.07",
+          "label": "片中帧号",
+          "locator": "forest:166:1",
+          "parts": [
+            "veg_scene:1"
+          ],
+          "original": "F055",
+          "value": "F055"
+        },
+        {
+          "id": "veg_scene.10",
+          "label": "模型数量",
+          "locator": "forest:167:2",
+          "parts": [
+            "veg_scene:1",
+            "veg_scene:2"
+          ],
+          "original": "97 套植物模型",
+          "value": "97 套植物模型"
+        },
+        {
+          "id": "veg_scene.12",
+          "label": "渲染时间",
+          "locator": "forest:168:2",
+          "parts": [
+            "veg_scene:1",
+            "veg_scene:2"
+          ],
+          "original": "6.96 秒 → 18.79 秒",
+          "value": "6.96 秒 → 18.79 秒"
+        },
+        {
+          "id": "veg_scene.17",
+          "label": "片中帧号",
+          "locator": "forest:166:1",
+          "parts": [
+            "veg_scene:2"
+          ],
+          "original": "F375",
+          "value": "F375"
+        },
+        {
+          "id": "veg_scene.01",
+          "label": "章节序号",
+          "locator": "head:80:1",
+          "parts": [
+            "veg_scene:1",
+            "veg_scene:2"
+          ],
+          "original": "01.04",
+          "value": "01.04"
+        },
+        {
+          "id": "veg_scene.02",
+          "label": "章节名",
+          "locator": "head:80:2",
+          "parts": [
+            "veg_scene:1",
+            "veg_scene:2"
+          ],
+          "original": "路边的树和草",
+          "value": "路边的树和草"
+        },
+        {
+          "id": "veg_scene.14",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "veg_scene:1",
+            "veg_scene:2"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "veg_scene.15",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "veg_scene:1",
+            "veg_scene:2"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "veg_scene.16",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "veg_scene:1",
+            "veg_scene:2"
+          ],
+          "original": "Y27 / V28",
+          "value": "Y27 / V28"
+        }
+      ]
+    },
+    {
+      "id": "dim2",
+      "originalIndex": 9,
+      "position": 9,
+      "name": "雨后的路面",
+      "chapter": "路上哪儿有水？",
+      "fromFrame": 1560,
+      "toFrame": 1650,
+      "keep": true,
+      "decision": "keep",
+      "outputIn": 1410,
+      "outputOut": 1500,
+      "parts": [
+        {
+          "id": "dim2:1",
+          "name": "全镜",
+          "fromFrame": 1560,
+          "toFrame": 1650,
+          "keep": true,
+          "outputIn": 1410,
+          "outputOut": 1500
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [
+        "dim2.04"
+      ],
+      "fields": [
+        {
+          "id": "dim2.04",
+          "label": "标题",
+          "locator": "chapter:116:1",
+          "parts": [
+            "dim2:1"
+          ],
+          "original": "路上哪儿有水？",
+          "value": "雨天的路面应该是什么样子的？"
+        },
+        {
+          "id": "dim2.03",
+          "label": "章节名",
+          "locator": "chapter:115:2",
+          "parts": [
+            "dim2:1"
+          ],
+          "original": "雨后的路面",
+          "value": "雨后的路面"
+        },
+        {
+          "id": "dim2.05",
+          "label": "说明 1",
+          "locator": "chapter:119:1",
+          "parts": [
+            "dim2:1"
+          ],
+          "original": "第一版里，整条路都在反光。",
+          "value": "第一版里，整条路都在反光。"
+        },
+        {
+          "id": "dim2.06",
+          "label": "说明 2",
+          "locator": "chapter:119:2",
+          "parts": [
+            "dim2:1"
+          ],
+          "original": "得把水坑和旁边的沥青分开调。",
+          "value": "得把水坑和旁边的沥青分开调。"
+        },
+        {
+          "id": "dim2.11",
+          "label": "上图标签",
+          "locator": "chapter:125:1",
+          "parts": [
+            "dim2:1"
+          ],
+          "original": "K73  /  整条路都亮了",
+          "value": "K73  /  整条路都亮了"
+        },
+        {
+          "id": "dim2.12",
+          "label": "下图标签",
+          "locator": "chapter:125:2",
+          "parts": [
+            "dim2:1"
+          ],
+          "original": "V39  /  水坑里映着天",
+          "value": "V39  /  水坑里映着天"
+        },
+        {
+          "id": "dim2.01",
+          "label": "页眉",
+          "locator": "chapter:114:1",
+          "parts": [
+            "dim2:1"
+          ],
+          "original": "SS06   /   LARCH PASS",
+          "value": "SS06   /   LARCH PASS"
+        },
+        {
+          "id": "dim2.02",
+          "label": "章节序号",
+          "locator": "chapter:115:1",
+          "parts": [
+            "dim2:1"
+          ],
+          "original": "02",
+          "value": "02"
+        },
+        {
+          "id": "dim2.07",
+          "label": "导航 1",
+          "locator": "chapter:120:1",
+          "parts": [
+            "dim2:1"
+          ],
+          "original": "01   植被",
+          "value": "01   植被"
+        },
+        {
+          "id": "dim2.08",
+          "label": "导航 2",
+          "locator": "chapter:120:2",
+          "parts": [
+            "dim2:1"
+          ],
+          "original": "02   路面",
+          "value": "02   路面"
+        },
+        {
+          "id": "dim2.09",
+          "label": "导航 3",
+          "locator": "chapter:120:3",
+          "parts": [
+            "dim2:1"
+          ],
+          "original": "03   水滴",
+          "value": "03   水滴"
+        },
+        {
+          "id": "dim2.10",
+          "label": "导航 4",
+          "locator": "chapter:120:4",
+          "parts": [
+            "dim2:1"
+          ],
+          "original": "04   车手",
+          "value": "04   车手"
+        },
+        {
+          "id": "dim2.13",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "dim2:1"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "dim2.14",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "dim2:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "dim2.15",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "dim2:1"
+          ],
+          "original": "K73 / V39",
+          "value": "K73 / V39"
+        }
+      ]
+    },
+    {
+      "id": "road_ref",
+      "originalIndex": 10,
+      "position": 10,
+      "name": "雨后实拍",
+      "chapter": "雨停了，路还是暗的",
+      "fromFrame": 1650,
+      "toFrame": 1800,
+      "keep": true,
+      "decision": "keep",
+      "outputIn": 1500,
+      "outputOut": 1650,
+      "parts": [
+        {
+          "id": "road_ref:1",
+          "name": "全镜",
+          "fromFrame": 1650,
+          "toFrame": 1800,
+          "keep": true,
+          "outputIn": 1500,
+          "outputOut": 1650
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [
+        "road_ref.04"
+      ],
+      "fields": [
+        {
+          "id": "road_ref.04",
+          "label": "标题",
+          "locator": "head:82:1",
+          "parts": [
+            "road_ref:1"
+          ],
+          "original": "雨停了，路还是暗的",
+          "value": "图片输入做参考"
+        },
+        {
+          "id": "road_ref.03",
+          "label": "右上说明",
+          "locator": "head:81:1",
+          "parts": [
+            "road_ref:1"
+          ],
+          "original": "雨后实拍  /  Pexels",
+          "value": "雨后实拍  /  Pexels"
+        },
+        {
+          "id": "road_ref.05",
+          "label": "左上 · 图注",
+          "locator": "road_photos:177:1",
+          "parts": [
+            "road_ref:1"
+          ],
+          "original": "远处亮，脚下暗",
+          "value": "远处亮，脚下暗"
+        },
+        {
+          "id": "road_ref.07",
+          "label": "右上 · 图注",
+          "locator": "road_photos:177:2",
+          "parts": [
+            "road_ref:1"
+          ],
+          "original": "近处看得清沥青颗粒",
+          "value": "近处看得清沥青颗粒"
+        },
+        {
+          "id": "road_ref.09",
+          "label": "左下 · 图注",
+          "locator": "road_photos:177:3",
+          "parts": [
+            "road_ref:1"
+          ],
+          "original": "积水反光，旁边还是暗的",
+          "value": "积水反光，旁边还是暗的"
+        },
+        {
+          "id": "road_ref.11",
+          "label": "右下 · 图注",
+          "locator": "road_photos:177:4",
+          "parts": [
+            "road_ref:1"
+          ],
+          "original": "有雾，路也没有亮成一片",
+          "value": "有雾，路也没有亮成一片"
+        },
+        {
+          "id": "road_ref.06",
+          "label": "左上 · 署名",
+          "locator": "road_photos:179:1",
+          "parts": [
+            "road_ref:1"
+          ],
+          "original": "摄影  Roman Odintsov",
+          "value": "摄影  Roman Odintsov"
+        },
+        {
+          "id": "road_ref.08",
+          "label": "右上 · 署名",
+          "locator": "road_photos:179:2",
+          "parts": [
+            "road_ref:1"
+          ],
+          "original": "摄影  Isabel Wright",
+          "value": "摄影  Isabel Wright"
+        },
+        {
+          "id": "road_ref.10",
+          "label": "左下 · 署名",
+          "locator": "road_photos:179:3",
+          "parts": [
+            "road_ref:1"
+          ],
+          "original": "Pexels #33233592",
+          "value": "Pexels #33233592"
+        },
+        {
+          "id": "road_ref.12",
+          "label": "右下 · 署名",
+          "locator": "road_photos:179:4",
+          "parts": [
+            "road_ref:1"
+          ],
+          "original": "摄影  Asia i Seweryn",
+          "value": "摄影  Asia i Seweryn"
+        },
+        {
+          "id": "road_ref.01",
+          "label": "章节序号",
+          "locator": "head:80:1",
+          "parts": [
+            "road_ref:1"
+          ],
+          "original": "02.01",
+          "value": "02.01"
+        },
+        {
+          "id": "road_ref.02",
+          "label": "章节名",
+          "locator": "head:80:2",
+          "parts": [
+            "road_ref:1"
+          ],
+          "original": "雨后的路面",
+          "value": "雨后的路面"
+        },
+        {
+          "id": "road_ref.13",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "road_ref:1"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "road_ref.14",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "road_ref:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "road_ref.15",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "road_ref:1"
+          ],
+          "original": "雨后实拍 · Pexels",
+          "value": "雨后实拍 · Pexels"
+        }
+      ]
+    },
+    {
+      "id": "road_stages",
+      "originalIndex": 11,
+      "position": 11,
+      "name": "四版湿路 · F174",
+      "chapter": "第一版里，路白得看不出哪儿有水",
+      "fromFrame": 1800,
+      "toFrame": 1980,
+      "keep": true,
+      "decision": "keep",
+      "outputIn": 1650,
+      "outputOut": 1830,
+      "parts": [
+        {
+          "id": "road_stages:1",
+          "name": "全镜",
+          "fromFrame": 1800,
+          "toFrame": 1980,
+          "keep": true,
+          "outputIn": 1650,
+          "outputOut": 1830
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [
+        "road_stages.04"
+      ],
+      "fields": [
+        {
+          "id": "road_stages.04",
+          "label": "标题",
+          "locator": "head:82:1",
+          "parts": [
+            "road_stages:1"
+          ],
+          "original": "第一版里，路白得看不出哪儿有水",
+          "value": "迭代过程对比"
+        },
+        {
+          "id": "road_stages.03",
+          "label": "右上说明",
+          "locator": "head:81:1",
+          "parts": [
+            "road_stages:1"
+          ],
+          "original": "F174  /  先把车和车灯藏起来，只看路面",
+          "value": "F174  /  先把车和车灯藏起来，只看路面"
+        },
+        {
+          "id": "road_stages.06",
+          "label": "K73 · 第 1 行",
+          "locator": "early:194:1",
+          "parts": [
+            "road_stages:1"
+          ],
+          "original": "整条路都发白",
+          "value": "整条路都发白"
+        },
+        {
+          "id": "road_stages.07",
+          "label": "K73 · 第 2 行",
+          "locator": "early:194:2",
+          "parts": [
+            "road_stages:1"
+          ],
+          "original": "分不清哪儿有水",
+          "value": "分不清哪儿有水"
+        },
+        {
+          "id": "road_stages.09",
+          "label": "V28 · 第 1 行",
+          "locator": "early:194:3",
+          "parts": [
+            "road_stages:1"
+          ],
+          "original": "补过的地方也亮",
+          "value": "补过的地方也亮"
+        },
+        {
+          "id": "road_stages.10",
+          "label": "V28 · 第 2 行",
+          "locator": "early:194:4",
+          "parts": [
+            "road_stages:1"
+          ],
+          "original": "反光盖住了沥青",
+          "value": "反光盖住了沥青"
+        },
+        {
+          "id": "road_stages.12",
+          "label": "V29 · 第 1 行",
+          "locator": "early:194:5",
+          "parts": [
+            "road_stages:1"
+          ],
+          "original": "能看清沥青了",
+          "value": "能看清沥青了"
+        },
+        {
+          "id": "road_stages.13",
+          "label": "V29 · 第 2 行",
+          "locator": "early:194:6",
+          "parts": [
+            "road_stages:1"
+          ],
+          "original": "车辙却亮成了两条线",
+          "value": "车辙却亮成了两条线"
+        },
+        {
+          "id": "road_stages.15",
+          "label": "V39 · 第 1 行",
+          "locator": "early:194:7",
+          "parts": [
+            "road_stages:1"
+          ],
+          "original": "水坑里映着天光",
+          "value": "水坑里映着天光"
+        },
+        {
+          "id": "road_stages.16",
+          "label": "V39 · 第 2 行",
+          "locator": "early:194:8",
+          "parts": [
+            "road_stages:1"
+          ],
+          "original": "旁边的补缝也看得见",
+          "value": "旁边的补缝也看得见"
+        },
+        {
+          "id": "road_stages.17",
+          "label": "下方说明",
+          "locator": "early:195:1",
+          "parts": [
+            "road_stages:1"
+          ],
+          "original": "四张都取第 174 帧。第一版的车走的路线稍有不同，机位也有差别。",
+          "value": "四张都取第 174 帧。第一版的车走的路线稍有不同，机位也有差别。"
+        },
+        {
+          "id": "road_stages.05",
+          "label": "K73 · 版本标签",
+          "locator": "early:192:1",
+          "parts": [
+            "road_stages:1"
+          ],
+          "original": "K73   第一版",
+          "value": "K73   第一版"
+        },
+        {
+          "id": "road_stages.08",
+          "label": "V28 · 版本标签",
+          "locator": "early:192:2",
+          "parts": [
+            "road_stages:1"
+          ],
+          "original": "V28",
+          "value": "V28"
+        },
+        {
+          "id": "road_stages.11",
+          "label": "V29 · 版本标签",
+          "locator": "early:192:3",
+          "parts": [
+            "road_stages:1"
+          ],
+          "original": "V29",
+          "value": "V29"
+        },
+        {
+          "id": "road_stages.14",
+          "label": "V39 · 版本标签",
+          "locator": "early:192:4",
+          "parts": [
+            "road_stages:1"
+          ],
+          "original": "V39   终版",
+          "value": "V39   终版"
+        },
+        {
+          "id": "road_stages.01",
+          "label": "章节序号",
+          "locator": "head:80:1",
+          "parts": [
+            "road_stages:1"
+          ],
+          "original": "02.02",
+          "value": "02.02"
+        },
+        {
+          "id": "road_stages.02",
+          "label": "章节名",
+          "locator": "head:80:2",
+          "parts": [
+            "road_stages:1"
+          ],
+          "original": "雨后的路面",
+          "value": "雨后的路面"
+        },
+        {
+          "id": "road_stages.18",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "road_stages:1"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "road_stages.19",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "road_stages:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "road_stages.20",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "road_stages:1"
+          ],
+          "original": "K73 / V28 / V29 / V39",
+          "value": "K73 / V28 / V29 / V39"
+        }
+      ]
+    },
+    {
+      "id": "mask",
+      "originalIndex": 12,
+      "position": 12,
+      "name": "车辙里的两条亮线",
+      "chapter": "那两条亮线是怎么来的？",
+      "fromFrame": 1980,
+      "toFrame": 2100,
+      "keep": false,
+      "decision": "cut",
+      "outputIn": null,
+      "outputOut": null,
+      "parts": [
+        {
+          "id": "mask:1",
+          "name": "全镜",
+          "fromFrame": 1980,
+          "toFrame": 2100,
+          "keep": false,
+          "outputIn": null,
+          "outputOut": null
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [
+        "mask.04"
+      ],
+      "fields": [
+        {
+          "id": "mask.04",
+          "label": "标题",
+          "locator": "head:82:1",
+          "parts": [
+            "mask:1"
+          ],
+          "original": "那两条亮线是怎么来的？",
+          "value": "车轮印"
+        },
+        {
+          "id": "mask.03",
+          "label": "右上说明",
+          "locator": "head:81:1",
+          "parts": [
+            "mask:1"
+          ],
+          "original": "F522  /  蓝色标出有水的地方，下面是实际反光",
+          "value": "F522  /  蓝色标出有水的地方，下面是实际反光"
+        },
+        {
+          "id": "mask.07",
+          "label": "左侧 · 图注",
+          "locator": "wetmask:205:1",
+          "parts": [
+            "mask:1"
+          ],
+          "original": "V31   水顺着车辙连成一片",
+          "value": "V31   水顺着车辙连成一片"
+        },
+        {
+          "id": "mask.11",
+          "label": "右侧 · 图注",
+          "locator": "wetmask:205:2",
+          "parts": [
+            "mask:1"
+          ],
+          "original": "V32   两边的水坑错开了",
+          "value": "V32   两边的水坑错开了"
+        },
+        {
+          "id": "mask.13",
+          "label": "下方说明",
+          "locator": "wetmask:207:1",
+          "parts": [
+            "mask:1"
+          ],
+          "original": "百分比只算黄框里的车辙，表示有多少地方积了水，不是水有多深。",
+          "value": "百分比只算黄框里的车辙，表示有多少地方积了水，不是水有多深。"
+        },
+        {
+          "id": "mask.05",
+          "label": "左侧 · 上图",
+          "locator": "wetmask:203:1",
+          "parts": [
+            "mask:1"
+          ],
+          "original": "积水位置",
+          "value": "积水位置"
+        },
+        {
+          "id": "mask.06",
+          "label": "左侧 · 下图",
+          "locator": "wetmask:203:2",
+          "parts": [
+            "mask:1"
+          ],
+          "original": "路面反光",
+          "value": "路面反光"
+        },
+        {
+          "id": "mask.08",
+          "label": "左侧 · 覆盖率",
+          "locator": "wetmask:206:1",
+          "parts": [
+            "mask:1"
+          ],
+          "original": "44.75%",
+          "value": "44.75%"
+        },
+        {
+          "id": "mask.09",
+          "label": "右侧 · 上图",
+          "locator": "wetmask:203:3",
+          "parts": [
+            "mask:1"
+          ],
+          "original": "积水位置",
+          "value": "积水位置"
+        },
+        {
+          "id": "mask.10",
+          "label": "右侧 · 下图",
+          "locator": "wetmask:203:4",
+          "parts": [
+            "mask:1"
+          ],
+          "original": "路面反光",
+          "value": "路面反光"
+        },
+        {
+          "id": "mask.12",
+          "label": "右侧 · 覆盖率",
+          "locator": "wetmask:206:2",
+          "parts": [
+            "mask:1"
+          ],
+          "original": "27.22%",
+          "value": "27.22%"
+        },
+        {
+          "id": "mask.01",
+          "label": "章节序号",
+          "locator": "head:80:1",
+          "parts": [
+            "mask:1"
+          ],
+          "original": "02.03",
+          "value": "02.03"
+        },
+        {
+          "id": "mask.02",
+          "label": "章节名",
+          "locator": "head:80:2",
+          "parts": [
+            "mask:1"
+          ],
+          "original": "雨后的路面",
+          "value": "雨后的路面"
+        },
+        {
+          "id": "mask.14",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "mask:1"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "mask.15",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "mask:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "mask.16",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "mask:1"
+          ],
+          "original": "V31 / V32 · F522",
+          "value": "V31 / V32 · F522"
+        }
+      ]
+    },
+    {
+      "id": "road_v39",
+      "originalIndex": 13,
+      "position": 13,
+      "name": "湿沥青和水坑",
+      "chapter": "同一段路，湿沥青和水坑得分开调",
+      "fromFrame": 2100,
+      "toFrame": 2250,
+      "keep": true,
+      "decision": "keep",
+      "outputIn": 1830,
+      "outputOut": 1980,
+      "parts": [
+        {
+          "id": "road_v39:1",
+          "name": "全镜",
+          "fromFrame": 2100,
+          "toFrame": 2250,
+          "keep": true,
+          "outputIn": 1830,
+          "outputOut": 1980
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [
+        "road_v39.04"
+      ],
+      "fields": [
+        {
+          "id": "road_v39.04",
+          "label": "标题",
+          "locator": "head:82:1",
+          "parts": [
+            "road_v39:1"
+          ],
+          "original": "同一段路，湿沥青和水坑得分开调",
+          "value": "路面迭代后效果"
+        },
+        {
+          "id": "road_v39.03",
+          "label": "右上说明",
+          "locator": "head:81:1",
+          "parts": [
+            "road_v39:1"
+          ],
+          "original": "V39  /  F174",
+          "value": "V39  /  F174"
+        },
+        {
+          "id": "road_v39.06",
+          "label": "小标题 1",
+          "locator": "sheen:214:2",
+          "parts": [
+            "road_v39:1"
+          ],
+          "original": "看近处",
+          "value": "看近处"
+        },
+        {
+          "id": "road_v39.07",
+          "label": "说明 1",
+          "locator": "sheen:215:1",
+          "parts": [
+            "road_v39:1"
+          ],
+          "original": "补过的路面还有一道缝。",
+          "value": "补过的路面还有一道缝。"
+        },
+        {
+          "id": "road_v39.09",
+          "label": "小标题 2",
+          "locator": "sheen:214:4",
+          "parts": [
+            "road_v39:1"
+          ],
+          "original": "看路中间",
+          "value": "看路中间"
+        },
+        {
+          "id": "road_v39.10",
+          "label": "说明 2",
+          "locator": "sheen:215:2",
+          "parts": [
+            "road_v39:1"
+          ],
+          "original": "薄薄一层水，泛一点光。",
+          "value": "薄薄一层水，泛一点光。"
+        },
+        {
+          "id": "road_v39.12",
+          "label": "小标题 3",
+          "locator": "sheen:214:6",
+          "parts": [
+            "road_v39:1"
+          ],
+          "original": "看右边",
+          "value": "看右边"
+        },
+        {
+          "id": "road_v39.13",
+          "label": "说明 3",
+          "locator": "sheen:215:3",
+          "parts": [
+            "road_v39:1"
+          ],
+          "original": "水深一点，能照出天空。",
+          "value": "水深一点，能照出天空。"
+        },
+        {
+          "id": "road_v39.01",
+          "label": "章节序号",
+          "locator": "head:80:1",
+          "parts": [
+            "road_v39:1"
+          ],
+          "original": "02.04",
+          "value": "02.04"
+        },
+        {
+          "id": "road_v39.02",
+          "label": "章节名",
+          "locator": "head:80:2",
+          "parts": [
+            "road_v39:1"
+          ],
+          "original": "雨后的路面",
+          "value": "雨后的路面"
+        },
+        {
+          "id": "road_v39.05",
+          "label": "序号 1",
+          "locator": "sheen:214:1",
+          "parts": [
+            "road_v39:1"
+          ],
+          "original": "01",
+          "value": "01"
+        },
+        {
+          "id": "road_v39.08",
+          "label": "序号 2",
+          "locator": "sheen:214:3",
+          "parts": [
+            "road_v39:1"
+          ],
+          "original": "02",
+          "value": "02"
+        },
+        {
+          "id": "road_v39.11",
+          "label": "序号 3",
+          "locator": "sheen:214:5",
+          "parts": [
+            "road_v39:1"
+          ],
+          "original": "03",
+          "value": "03"
+        },
+        {
+          "id": "road_v39.14",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "road_v39:1"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "road_v39.15",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "road_v39:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "road_v39.16",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "road_v39:1"
+          ],
+          "original": "V39 · F174",
+          "value": "V39 · F174"
+        }
+      ]
+    },
+    {
+      "id": "basin",
+      "originalIndex": 14,
+      "position": 14,
+      "name": "积水分布",
+      "chapter": "水往低处积，水坑自然有大有小",
+      "fromFrame": 2250,
+      "toFrame": 2460,
+      "keep": true,
+      "decision": "keep",
+      "outputIn": 1980,
+      "outputOut": 2190,
+      "parts": [
+        {
+          "id": "basin:1",
+          "name": "全镜",
+          "fromFrame": 2250,
+          "toFrame": 2460,
+          "keep": true,
+          "outputIn": 1980,
+          "outputOut": 2190
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [
+        "basin.04"
+      ],
+      "fields": [
+        {
+          "id": "basin.04",
+          "label": "标题",
+          "locator": "head:82:1",
+          "parts": [
+            "basin:1"
+          ],
+          "original": "水往低处积，水坑自然有大有小",
+          "value": "水坑的分布符合自然规律"
+        },
+        {
+          "id": "basin.03",
+          "label": "右上说明",
+          "locator": "head:81:1",
+          "parts": [
+            "basin:1"
+          ],
+          "original": "V39   /   从上往下看，蓝绿色的地方有水",
+          "value": "V39   /   从上往下看，蓝绿色的地方有水"
+        },
+        {
+          "id": "basin.06",
+          "label": "左栏指标",
+          "locator": "basins:236:1",
+          "parts": [
+            "basin:1"
+          ],
+          "original": "整段路的水膜覆盖率",
+          "value": "整段路的水膜覆盖率"
+        },
+        {
+          "id": "basin.08",
+          "label": "中栏指标",
+          "locator": "basins:236:3",
+          "parts": [
+            "basin:1"
+          ],
+          "original": "水坑宽度的中位数",
+          "value": "水坑宽度的中位数"
+        },
+        {
+          "id": "basin.10",
+          "label": "右栏指标",
+          "locator": "basins:236:5",
+          "parts": [
+            "basin:1"
+          ],
+          "original": "约九成水坑不超过这个宽度",
+          "value": "约九成水坑不超过这个宽度"
+        },
+        {
+          "id": "basin.12",
+          "label": "下方第 1 行",
+          "locator": "basins:237:1",
+          "parts": [
+            "basin:1"
+          ],
+          "original": "先找出路面上低的地方，再把水坑的大小和位置错开。这样就不会排成两行了。",
+          "value": "先找出路面上低的地方，再把水坑的大小和位置错开。这样就不会排成两行了。"
+        },
+        {
+          "id": "basin.13",
+          "label": "下方第 2 行",
+          "locator": "basins:238:1",
+          "parts": [
+            "basin:1"
+          ],
+          "original": "按水膜权重大于 0.10 统计覆盖率。量宽度时，只算面积达到 0.05 平方米的水坑。",
+          "value": "按水膜权重大于 0.10 统计覆盖率。量宽度时，只算面积达到 0.05 平方米的水坑。"
+        },
+        {
+          "id": "basin.05",
+          "label": "动态里程刻度",
+          "locator": "basins:233:all",
+          "parts": [
+            "basin:1"
+          ],
+          "original": "{米数}m",
+          "value": "{米数}m"
+        },
+        {
+          "id": "basin.07",
+          "label": "覆盖率",
+          "locator": "basins:236:2",
+          "parts": [
+            "basin:1"
+          ],
+          "original": "25.2%",
+          "value": "25.2%"
+        },
+        {
+          "id": "basin.09",
+          "label": "宽度中位数",
+          "locator": "basins:236:4",
+          "parts": [
+            "basin:1"
+          ],
+          "original": "0.58 m",
+          "value": "0.58 m"
+        },
+        {
+          "id": "basin.11",
+          "label": "宽度上界",
+          "locator": "basins:236:6",
+          "parts": [
+            "basin:1"
+          ],
+          "original": "1.71 m",
+          "value": "1.71 m"
+        },
+        {
+          "id": "basin.01",
+          "label": "章节序号",
+          "locator": "head:80:1",
+          "parts": [
+            "basin:1"
+          ],
+          "original": "02.05",
+          "value": "02.05"
+        },
+        {
+          "id": "basin.02",
+          "label": "章节名",
+          "locator": "head:80:2",
+          "parts": [
+            "basin:1"
+          ],
+          "original": "雨后的路面",
+          "value": "雨后的路面"
+        },
+        {
+          "id": "basin.14",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "basin:1"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "basin.15",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "basin:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "basin.16",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "basin:1"
+          ],
+          "original": "V39 · 积水分布",
+          "value": "V39 · 积水分布"
+        }
+      ]
+    },
+    {
+      "id": "reflect",
+      "originalIndex": 15,
+      "position": 15,
+      "name": "林间和坡顶的倒影",
+      "chapter": "同样的路面，进了林子，倒影就不一样了",
+      "fromFrame": 2460,
+      "toFrame": 2670,
+      "keep": false,
+      "decision": "cut",
+      "outputIn": null,
+      "outputOut": null,
+      "parts": [
+        {
+          "id": "reflect:1",
+          "name": "全镜",
+          "fromFrame": 2460,
+          "toFrame": 2670,
+          "keep": false,
+          "outputIn": null,
+          "outputOut": null
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [],
+      "fields": [
+        {
+          "id": "reflect.04",
+          "label": "标题",
+          "locator": "head:82:1",
+          "parts": [
+            "reflect:1"
+          ],
+          "original": "同样的路面，进了林子，倒影就不一样了",
+          "value": "同样的路面，进了林子，倒影就不一样了"
+        },
+        {
+          "id": "reflect.03",
+          "label": "右上说明",
+          "locator": "head:81:1",
+          "parts": [
+            "reflect:1"
+          ],
+          "original": "V39   /   两段路用的是同一套材质",
+          "value": "V39   /   两段路用的是同一套材质"
+        },
+        {
+          "id": "reflect.06",
+          "label": "弯道 · 图注",
+          "locator": "reflection:246:1",
+          "parts": [
+            "reflect:1"
+          ],
+          "original": "左边的水坑里，一根根树干都看得见。",
+          "value": "左边的水坑里，一根根树干都看得见。"
+        },
+        {
+          "id": "reflect.08",
+          "label": "坡顶 · 图注",
+          "locator": "reflection:246:2",
+          "parts": [
+            "reflect:1"
+          ],
+          "original": "树一少，水里映出来的就只剩一片天光。",
+          "value": "树一少，水里映出来的就只剩一片天光。"
+        },
+        {
+          "id": "reflect.09",
+          "label": "下方说明",
+          "locator": "reflection:247:1",
+          "parts": [
+            "reflect:1"
+          ],
+          "original": "水坑中心的粗糙度设成了 0.082，越靠近边缘，倒影就越模糊。",
+          "value": "水坑中心的粗糙度设成了 0.082，越靠近边缘，倒影就越模糊。"
+        },
+        {
+          "id": "reflect.05",
+          "label": "弯道 · 标签",
+          "locator": "reflection:245:1",
+          "parts": [
+            "reflect:1"
+          ],
+          "original": "林间弯道   /   F375",
+          "value": "林间弯道   /   F375"
+        },
+        {
+          "id": "reflect.07",
+          "label": "坡顶 · 标签",
+          "locator": "reflection:245:2",
+          "parts": [
+            "reflect:1"
+          ],
+          "original": "出林坡顶   /   F522",
+          "value": "出林坡顶   /   F522"
+        },
+        {
+          "id": "reflect.01",
+          "label": "章节序号",
+          "locator": "head:80:1",
+          "parts": [
+            "reflect:1"
+          ],
+          "original": "02.06",
+          "value": "02.06"
+        },
+        {
+          "id": "reflect.02",
+          "label": "章节名",
+          "locator": "head:80:2",
+          "parts": [
+            "reflect:1"
+          ],
+          "original": "雨后的路面",
+          "value": "雨后的路面"
+        },
+        {
+          "id": "reflect.10",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "reflect:1"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "reflect.11",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "reflect:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "reflect.12",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "reflect:1"
+          ],
+          "original": "V39 · F375 / F522",
+          "value": "V39 · F375 / F522"
+        }
+      ]
+    },
+    {
+      "id": "ride",
+      "originalIndex": 16,
+      "position": 16,
+      "name": "副驾视角看反光",
+      "chapter": "车开过去，倒影跟着变",
+      "fromFrame": 2670,
+      "toFrame": 2850,
+      "keep": false,
+      "decision": "cut",
+      "outputIn": null,
+      "outputOut": null,
+      "parts": [
+        {
+          "id": "ride:1",
+          "name": "弯道左边",
+          "fromFrame": 2670,
+          "toFrame": 2760,
+          "keep": false,
+          "outputIn": null,
+          "outputOut": null
+        },
+        {
+          "id": "ride:2",
+          "name": "出林坡顶",
+          "fromFrame": 2760,
+          "toFrame": 2850,
+          "keep": false,
+          "outputIn": null,
+          "outputOut": null
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [],
+      "fields": [
+        {
+          "id": "ride.04",
+          "label": "标题",
+          "locator": "head:82:1",
+          "parts": [
+            "ride:1",
+            "ride:2"
+          ],
+          "original": "车开过去，倒影跟着变",
+          "value": "车开过去，倒影跟着变"
+        },
+        {
+          "id": "ride.03",
+          "label": "右上说明",
+          "locator": "head:81:1",
+          "parts": [
+            "ride:1",
+            "ride:2"
+          ],
+          "original": "V39   /   正常车速",
+          "value": "V39   /   正常车速"
+        },
+        {
+          "id": "ride.06",
+          "label": "本段小标题",
+          "locator": "ride:253:2",
+          "parts": [
+            "ride:1"
+          ],
+          "original": "看弯道左边",
+          "value": "看弯道左边"
+        },
+        {
+          "id": "ride.07",
+          "label": "本段第 1 行",
+          "locator": "ride:254:1",
+          "parts": [
+            "ride:1"
+          ],
+          "original": "车头转过去，",
+          "value": "车头转过去，"
+        },
+        {
+          "id": "ride.08",
+          "label": "本段第 2 行",
+          "locator": "ride:255:1",
+          "parts": [
+            "ride:1"
+          ],
+          "original": "树影也跟着挪了。",
+          "value": "树影也跟着挪了。"
+        },
+        {
+          "id": "ride.13",
+          "label": "本段小标题",
+          "locator": "ride:253:2",
+          "parts": [
+            "ride:2"
+          ],
+          "original": "再看路中间",
+          "value": "再看路中间"
+        },
+        {
+          "id": "ride.14",
+          "label": "本段第 1 行",
+          "locator": "ride:254:1",
+          "parts": [
+            "ride:2"
+          ],
+          "original": "快出林子的时候，",
+          "value": "快出林子的时候，"
+        },
+        {
+          "id": "ride.15",
+          "label": "本段第 2 行",
+          "locator": "ride:255:1",
+          "parts": [
+            "ride:2"
+          ],
+          "original": "路中间会亮起来。",
+          "value": "路中间会亮起来。"
+        },
+        {
+          "id": "ride.05",
+          "label": "动态帧号",
+          "locator": "ride:253:1",
+          "parts": [
+            "ride:1",
+            "ride:2"
+          ],
+          "original": "F{帧号}",
+          "value": "F{帧号}"
+        },
+        {
+          "id": "ride.01",
+          "label": "章节序号",
+          "locator": "head:80:1",
+          "parts": [
+            "ride:1",
+            "ride:2"
+          ],
+          "original": "02.07",
+          "value": "02.07"
+        },
+        {
+          "id": "ride.02",
+          "label": "章节名",
+          "locator": "head:80:2",
+          "parts": [
+            "ride:1",
+            "ride:2"
+          ],
+          "original": "雨后的路面",
+          "value": "雨后的路面"
+        },
+        {
+          "id": "ride.09",
+          "label": "分段序号",
+          "locator": "ride:256:1",
+          "parts": [
+            "ride:1"
+          ],
+          "original": "01 / 02",
+          "value": "01 / 02"
+        },
+        {
+          "id": "ride.10",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "ride:1",
+            "ride:2"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "ride.11",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "ride:1",
+            "ride:2"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "ride.12",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "ride:1",
+            "ride:2"
+          ],
+          "original": "V39 · 原速回放",
+          "value": "V39 · 原速回放"
+        },
+        {
+          "id": "ride.16",
+          "label": "分段序号",
+          "locator": "ride:256:1",
+          "parts": [
+            "ride:2"
+          ],
+          "original": "02 / 02",
+          "value": "02 / 02"
+        }
+      ]
+    },
+    {
+      "id": "road_table",
+      "originalIndex": 17,
+      "position": 17,
+      "name": "五版路面亮度",
+      "chapter": "第一版的这帧里，差不多半条路都在反光",
+      "fromFrame": 2850,
+      "toFrame": 3060,
+      "keep": false,
+      "decision": "cut",
+      "outputIn": null,
+      "outputOut": null,
+      "parts": [
+        {
+          "id": "road_table:1",
+          "name": "全镜",
+          "fromFrame": 2850,
+          "toFrame": 3060,
+          "keep": false,
+          "outputIn": null,
+          "outputOut": null
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [],
+      "fields": [
+        {
+          "id": "road_table.04",
+          "label": "标题",
+          "locator": "head:82:1",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "第一版的这帧里，差不多半条路都在反光",
+          "value": "第一版的这帧里，差不多半条路都在反光"
+        },
+        {
+          "id": "road_table.03",
+          "label": "右上说明",
+          "locator": "head:81:1",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "F174  /  每张图都把车和车灯藏了起来",
+          "value": "F174  /  每张图都把车和车灯藏了起来"
+        },
+        {
+          "id": "road_table.06",
+          "label": "K73 · 图注",
+          "locator": "road_table:265:1",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "整条路发白",
+          "value": "整条路发白"
+        },
+        {
+          "id": "road_table.10",
+          "label": "V28 · 图注",
+          "locator": "road_table:265:2",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "补丁还很亮",
+          "value": "补丁还很亮"
+        },
+        {
+          "id": "road_table.14",
+          "label": "V29 · 图注",
+          "locator": "road_table:265:3",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "只剩两条亮线",
+          "value": "只剩两条亮线"
+        },
+        {
+          "id": "road_table.18",
+          "label": "V32 · 图注",
+          "locator": "road_table:265:4",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "水坑分开了",
+          "value": "水坑分开了"
+        },
+        {
+          "id": "road_table.22",
+          "label": "V39 · 图注",
+          "locator": "road_table:265:5",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "能看见倒影",
+          "value": "能看见倒影"
+        },
+        {
+          "id": "road_table.25",
+          "label": "下方第 1 行",
+          "locator": "road_table:268:1",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "V29 压得太暗了。到了 V39，水坑亮了，旁边的沥青还是暗的。",
+          "value": "V29 压得太暗了。到了 V39，水坑亮了，旁边的沥青还是暗的。"
+        },
+        {
+          "id": "road_table.26",
+          "label": "下方第 2 行",
+          "locator": "road_table:269:1",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "这里算的是亮度超过 180 的像素占可见路面的比例（满量程 255，含路肩）。它跟水坑面积是两回事。",
+          "value": "这里算的是亮度超过 180 的像素占可见路面的比例（满量程 255，含路肩）。它跟水坑面积是两回事。"
+        },
+        {
+          "id": "road_table.05",
+          "label": "K73 · 版本",
+          "locator": "road_table:263:1",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "K73",
+          "value": "K73"
+        },
+        {
+          "id": "road_table.07",
+          "label": "K73 · 亮度",
+          "locator": "road_table:266:1",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "中位亮度  172",
+          "value": "中位亮度  172"
+        },
+        {
+          "id": "road_table.08",
+          "label": "K73 · 亮面占比",
+          "locator": "road_table:266:2",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "45.4%",
+          "value": "45.4%"
+        },
+        {
+          "id": "road_table.09",
+          "label": "V28 · 版本",
+          "locator": "road_table:263:2",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "V28",
+          "value": "V28"
+        },
+        {
+          "id": "road_table.11",
+          "label": "V28 · 亮度",
+          "locator": "road_table:266:3",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "中位亮度  126",
+          "value": "中位亮度  126"
+        },
+        {
+          "id": "road_table.12",
+          "label": "V28 · 亮面占比",
+          "locator": "road_table:266:4",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "20.1%",
+          "value": "20.1%"
+        },
+        {
+          "id": "road_table.13",
+          "label": "V29 · 版本",
+          "locator": "road_table:263:3",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "V29",
+          "value": "V29"
+        },
+        {
+          "id": "road_table.15",
+          "label": "V29 · 亮度",
+          "locator": "road_table:266:5",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "中位亮度  73",
+          "value": "中位亮度  73"
+        },
+        {
+          "id": "road_table.16",
+          "label": "V29 · 亮面占比",
+          "locator": "road_table:266:6",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "0.2%",
+          "value": "0.2%"
+        },
+        {
+          "id": "road_table.17",
+          "label": "V32 · 版本",
+          "locator": "road_table:263:4",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "V32",
+          "value": "V32"
+        },
+        {
+          "id": "road_table.19",
+          "label": "V32 · 亮度",
+          "locator": "road_table:266:7",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "中位亮度  75",
+          "value": "中位亮度  75"
+        },
+        {
+          "id": "road_table.20",
+          "label": "V32 · 亮面占比",
+          "locator": "road_table:266:8",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "1.1%",
+          "value": "1.1%"
+        },
+        {
+          "id": "road_table.21",
+          "label": "V39 · 版本",
+          "locator": "road_table:263:5",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "V39  终版",
+          "value": "V39  终版"
+        },
+        {
+          "id": "road_table.23",
+          "label": "V39 · 亮度",
+          "locator": "road_table:266:9",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "中位亮度  113",
+          "value": "中位亮度  113"
+        },
+        {
+          "id": "road_table.24",
+          "label": "V39 · 亮面占比",
+          "locator": "road_table:266:10",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "13.7%",
+          "value": "13.7%"
+        },
+        {
+          "id": "road_table.01",
+          "label": "章节序号",
+          "locator": "head:80:1",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "02.08",
+          "value": "02.08"
+        },
+        {
+          "id": "road_table.02",
+          "label": "章节名",
+          "locator": "head:80:2",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "雨后的路面",
+          "value": "雨后的路面"
+        },
+        {
+          "id": "road_table.27",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "road_table.28",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "road_table.29",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "road_table:1"
+          ],
+          "original": "K73 到 V39 · F174",
+          "value": "K73 到 V39 · F174"
+        }
+      ]
+    },
+    {
+      "id": "audit",
+      "originalIndex": 18,
+      "position": 18,
+      "name": "和实拍放在一起看",
+      "chapter": "再看一眼实拍，水坑旁边是什么样？",
+      "fromFrame": 3060,
+      "toFrame": 3300,
+      "keep": false,
+      "decision": "cut",
+      "outputIn": null,
+      "outputOut": null,
+      "parts": [
+        {
+          "id": "audit:1",
+          "name": "全镜",
+          "fromFrame": 3060,
+          "toFrame": 3300,
+          "keep": false,
+          "outputIn": null,
+          "outputOut": null
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [],
+      "fields": [
+        {
+          "id": "audit.04",
+          "label": "标题",
+          "locator": "head:82:1",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "再看一眼实拍，水坑旁边是什么样？",
+          "value": "再看一眼实拍，水坑旁边是什么样？"
+        },
+        {
+          "id": "audit.03",
+          "label": "右上说明",
+          "locator": "head:81:1",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "照片来自 Pexels  /  右边三张都是 F174",
+          "value": "照片来自 Pexels  /  右边三张都是 F174"
+        },
+        {
+          "id": "audit.11",
+          "label": "沥青 · 实拍",
+          "locator": "compare_table:285:1",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "有明有暗",
+          "value": "有明有暗"
+        },
+        {
+          "id": "audit.12",
+          "label": "沥青 · K73",
+          "locator": "compare_table:285:2",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "一片灰白",
+          "value": "一片灰白"
+        },
+        {
+          "id": "audit.13",
+          "label": "沥青 · V32",
+          "locator": "compare_table:285:3",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "看着偏干",
+          "value": "看着偏干"
+        },
+        {
+          "id": "audit.14",
+          "label": "沥青 · V39",
+          "locator": "compare_table:285:4",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "能看出湿了",
+          "value": "能看出湿了"
+        },
+        {
+          "id": "audit.16",
+          "label": "反光 · 实拍",
+          "locator": "compare_table:285:5",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "看哪里照得到天",
+          "value": "看哪里照得到天"
+        },
+        {
+          "id": "audit.17",
+          "label": "反光 · K73",
+          "locator": "compare_table:285:6",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "从左亮到右",
+          "value": "从左亮到右"
+        },
+        {
+          "id": "audit.18",
+          "label": "反光 · V32",
+          "locator": "compare_table:285:7",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "集中在车辙上",
+          "value": "集中在车辙上"
+        },
+        {
+          "id": "audit.19",
+          "label": "反光 · V39",
+          "locator": "compare_table:285:8",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "水坑里映出了天",
+          "value": "水坑里映出了天"
+        },
+        {
+          "id": "audit.21",
+          "label": "水坑 · 实拍",
+          "locator": "compare_table:285:9",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "有大有小",
+          "value": "有大有小"
+        },
+        {
+          "id": "audit.22",
+          "label": "水坑 · K73",
+          "locator": "compare_table:285:10",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "边界看不清",
+          "value": "边界看不清"
+        },
+        {
+          "id": "audit.23",
+          "label": "水坑 · V32",
+          "locator": "compare_table:285:11",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "沿着车辙分布",
+          "value": "沿着车辙分布"
+        },
+        {
+          "id": "audit.24",
+          "label": "水坑 · V39",
+          "locator": "compare_table:285:12",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "顺着低处铺开",
+          "value": "顺着低处铺开"
+        },
+        {
+          "id": "audit.26",
+          "label": "路面细节 · 实拍",
+          "locator": "compare_table:285:13",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "看得见小石子",
+          "value": "看得见小石子"
+        },
+        {
+          "id": "audit.27",
+          "label": "路面细节 · K73",
+          "locator": "compare_table:285:14",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "反光盖住了纹理",
+          "value": "反光盖住了纹理"
+        },
+        {
+          "id": "audit.28",
+          "label": "路面细节 · V32",
+          "locator": "compare_table:285:15",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "能看到补缝",
+          "value": "能看到补缝"
+        },
+        {
+          "id": "audit.29",
+          "label": "路面细节 · V39",
+          "locator": "compare_table:285:16",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "水边还能看到颗粒",
+          "value": "水边还能看到颗粒"
+        },
+        {
+          "id": "audit.30",
+          "label": "下方说明",
+          "locator": "compare_table:287:1",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "只看最亮的那一块，很容易把整条路都调得太亮。",
+          "value": "只看最亮的那一块，很容易把整条路都调得太亮。"
+        },
+        {
+          "id": "audit.05",
+          "label": "左侧表头",
+          "locator": "compare_table:274:1",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "看哪里",
+          "value": "看哪里"
+        },
+        {
+          "id": "audit.06",
+          "label": "实拍 · 表头",
+          "locator": "compare_table:278:1",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "雨后实拍",
+          "value": "雨后实拍"
+        },
+        {
+          "id": "audit.07",
+          "label": "K73 · 表头",
+          "locator": "compare_table:278:2",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "K73  第一版",
+          "value": "K73  第一版"
+        },
+        {
+          "id": "audit.08",
+          "label": "V32 · 表头",
+          "locator": "compare_table:278:3",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "V32",
+          "value": "V32"
+        },
+        {
+          "id": "audit.09",
+          "label": "V39 · 表头",
+          "locator": "compare_table:278:4",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "V39  终版",
+          "value": "V39  终版"
+        },
+        {
+          "id": "audit.10",
+          "label": "沥青 · 行名",
+          "locator": "compare_table:284:1",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "沥青",
+          "value": "沥青"
+        },
+        {
+          "id": "audit.15",
+          "label": "反光 · 行名",
+          "locator": "compare_table:284:2",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "反光",
+          "value": "反光"
+        },
+        {
+          "id": "audit.20",
+          "label": "水坑 · 行名",
+          "locator": "compare_table:284:3",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "水坑",
+          "value": "水坑"
+        },
+        {
+          "id": "audit.25",
+          "label": "路面细节 · 行名",
+          "locator": "compare_table:284:4",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "路面细节",
+          "value": "路面细节"
+        },
+        {
+          "id": "audit.01",
+          "label": "章节序号",
+          "locator": "head:80:1",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "02.09",
+          "value": "02.09"
+        },
+        {
+          "id": "audit.02",
+          "label": "章节名",
+          "locator": "head:80:2",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "雨后的路面",
+          "value": "雨后的路面"
+        },
+        {
+          "id": "audit.31",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "audit.32",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "audit.33",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "audit:1"
+          ],
+          "original": "实拍 / K73 / V32 / V39",
+          "value": "实拍 / K73 / V32 / V39"
+        }
+      ]
+    },
+    {
+      "id": "clear",
+      "originalIndex": 19,
+      "position": 19,
+      "name": "雨天与晴天切换",
+      "chapter": "切到晴天，水坑应该消失",
+      "fromFrame": 3300,
+      "toFrame": 3450,
+      "keep": false,
+      "decision": "cut",
+      "outputIn": null,
+      "outputOut": null,
+      "parts": [
+        {
+          "id": "clear:1",
+          "name": "起步 F000",
+          "fromFrame": 3300,
+          "toFrame": 3350,
+          "keep": false,
+          "outputIn": null,
+          "outputOut": null
+        },
+        {
+          "id": "clear:2",
+          "name": "弯道 F241",
+          "fromFrame": 3350,
+          "toFrame": 3400,
+          "keep": false,
+          "outputIn": null,
+          "outputOut": null
+        },
+        {
+          "id": "clear:3",
+          "name": "林间 F435",
+          "fromFrame": 3400,
+          "toFrame": 3450,
+          "keep": false,
+          "outputIn": null,
+          "outputOut": null
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [],
+      "fields": [
+        {
+          "id": "clear.04",
+          "label": "标题",
+          "locator": "head:82:1",
+          "parts": [
+            "clear:1",
+            "clear:2",
+            "clear:3"
+          ],
+          "original": "切到晴天，水坑应该消失",
+          "value": "切到晴天，水坑应该消失"
+        },
+        {
+          "id": "clear.03",
+          "label": "右上说明",
+          "locator": "head:81:1",
+          "parts": [
+            "clear:1",
+            "clear:2",
+            "clear:3"
+          ],
+          "original": "V39   /   同一帧，只换天气",
+          "value": "V39   /   同一帧，只换天气"
+        },
+        {
+          "id": "clear.05",
+          "label": "第 1 张 · 图注",
+          "locator": "clear:295:1",
+          "parts": [
+            "clear:1",
+            "clear:2",
+            "clear:3"
+          ],
+          "original": "雨天",
+          "value": "雨天"
+        },
+        {
+          "id": "clear.07",
+          "label": "第 2 张 · 图注",
+          "locator": "clear:295:3",
+          "parts": [
+            "clear:1",
+            "clear:2",
+            "clear:3"
+          ],
+          "original": "晴天",
+          "value": "晴天"
+        },
+        {
+          "id": "clear.09",
+          "label": "第 3 张 · 图注",
+          "locator": "clear:295:5",
+          "parts": [
+            "clear:1",
+            "clear:2",
+            "clear:3"
+          ],
+          "original": "再切回雨天",
+          "value": "再切回雨天"
+        },
+        {
+          "id": "clear.11",
+          "label": "下方第 1 行",
+          "locator": "clear:297:1",
+          "parts": [
+            "clear:1",
+            "clear:2",
+            "clear:3"
+          ],
+          "original": "再切回雨天，水坑还在原来的位置，形状也没变。",
+          "value": "再切回雨天，水坑还在原来的位置，形状也没变。"
+        },
+        {
+          "id": "clear.12",
+          "label": "下方第 2 行",
+          "locator": "clear:298:1",
+          "parts": [
+            "clear:1",
+            "clear:2",
+            "clear:3"
+          ],
+          "original": "一共试了三处。左右两张图的平均亮度差都不到 0.021 个灰阶。",
+          "value": "一共试了三处。左右两张图的平均亮度差都不到 0.021 个灰阶。"
+        },
+        {
+          "id": "clear.06",
+          "label": "第 1 张 · 帧号",
+          "locator": "clear:295:2",
+          "parts": [
+            "clear:1"
+          ],
+          "original": "F000",
+          "value": "F000"
+        },
+        {
+          "id": "clear.08",
+          "label": "第 2 张 · 帧号",
+          "locator": "clear:295:4",
+          "parts": [
+            "clear:1"
+          ],
+          "original": "F000",
+          "value": "F000"
+        },
+        {
+          "id": "clear.10",
+          "label": "第 3 张 · 帧号",
+          "locator": "clear:295:6",
+          "parts": [
+            "clear:1"
+          ],
+          "original": "F000",
+          "value": "F000"
+        },
+        {
+          "id": "clear.16",
+          "label": "第 1 张 · 帧号",
+          "locator": "clear:295:2",
+          "parts": [
+            "clear:2"
+          ],
+          "original": "F241",
+          "value": "F241"
+        },
+        {
+          "id": "clear.17",
+          "label": "第 2 张 · 帧号",
+          "locator": "clear:295:4",
+          "parts": [
+            "clear:2"
+          ],
+          "original": "F241",
+          "value": "F241"
+        },
+        {
+          "id": "clear.18",
+          "label": "第 3 张 · 帧号",
+          "locator": "clear:295:6",
+          "parts": [
+            "clear:2"
+          ],
+          "original": "F241",
+          "value": "F241"
+        },
+        {
+          "id": "clear.19",
+          "label": "第 1 张 · 帧号",
+          "locator": "clear:295:2",
+          "parts": [
+            "clear:3"
+          ],
+          "original": "F435",
+          "value": "F435"
+        },
+        {
+          "id": "clear.20",
+          "label": "第 2 张 · 帧号",
+          "locator": "clear:295:4",
+          "parts": [
+            "clear:3"
+          ],
+          "original": "F435",
+          "value": "F435"
+        },
+        {
+          "id": "clear.21",
+          "label": "第 3 张 · 帧号",
+          "locator": "clear:295:6",
+          "parts": [
+            "clear:3"
+          ],
+          "original": "F435",
+          "value": "F435"
+        },
+        {
+          "id": "clear.01",
+          "label": "章节序号",
+          "locator": "head:80:1",
+          "parts": [
+            "clear:1",
+            "clear:2",
+            "clear:3"
+          ],
+          "original": "02.10",
+          "value": "02.10"
+        },
+        {
+          "id": "clear.02",
+          "label": "章节名",
+          "locator": "head:80:2",
+          "parts": [
+            "clear:1",
+            "clear:2",
+            "clear:3"
+          ],
+          "original": "雨后的路面",
+          "value": "雨后的路面"
+        },
+        {
+          "id": "clear.13",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "clear:1",
+            "clear:2",
+            "clear:3"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "clear.14",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "clear:1",
+            "clear:2",
+            "clear:3"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "clear.15",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "clear:1",
+            "clear:2",
+            "clear:3"
+          ],
+          "original": "V39 · 天气切换",
+          "value": "V39 · 天气切换"
+        }
+      ]
+    },
+    {
+      "id": "dim3",
+      "originalIndex": 20,
+      "position": 20,
+      "name": "挡风玻璃上的雨滴",
+      "chapter": "这些白点，其实是雨滴",
+      "fromFrame": 3450,
+      "toFrame": 3540,
+      "keep": true,
+      "decision": "keep",
+      "outputIn": 2190,
+      "outputOut": 2280,
+      "parts": [
+        {
+          "id": "dim3:1",
+          "name": "全镜",
+          "fromFrame": 3450,
+          "toFrame": 3540,
+          "keep": true,
+          "outputIn": 2190,
+          "outputOut": 2280
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [
+        "dim3.04"
+      ],
+      "fields": [
+        {
+          "id": "dim3.04",
+          "label": "标题",
+          "locator": "chapter:116:1",
+          "parts": [
+            "dim3:1"
+          ],
+          "original": "这些白点，其实是雨滴",
+          "value": "水滴效果优化"
+        },
+        {
+          "id": "dim3.03",
+          "label": "章节名",
+          "locator": "chapter:115:2",
+          "parts": [
+            "dim3:1"
+          ],
+          "original": "挡风玻璃",
+          "value": "挡风玻璃"
+        },
+        {
+          "id": "dim3.05",
+          "label": "说明 1",
+          "locator": "chapter:119:1",
+          "parts": [
+            "dim3:1"
+          ],
+          "original": "加了不少雨滴，还是不像水。",
+          "value": "加了不少雨滴，还是不像水。"
+        },
+        {
+          "id": "dim3.06",
+          "label": "说明 2",
+          "locator": "chapter:119:2",
+          "parts": [
+            "dim3:1"
+          ],
+          "original": "要让人隔着水珠看见外面的树。",
+          "value": "要让人隔着水珠看见外面的树。"
+        },
+        {
+          "id": "dim3.11",
+          "label": "上图标签",
+          "locator": "chapter:125:1",
+          "parts": [
+            "dim3:1"
+          ],
+          "original": "G41  /  一片白点",
+          "value": "G41  /  一片白点"
+        },
+        {
+          "id": "dim3.12",
+          "label": "下图标签",
+          "locator": "chapter:125:2",
+          "parts": [
+            "dim3:1"
+          ],
+          "original": "Y27  /  水珠能透光了",
+          "value": "Y27  /  水珠能透光了"
+        },
+        {
+          "id": "dim3.01",
+          "label": "页眉",
+          "locator": "chapter:114:1",
+          "parts": [
+            "dim3:1"
+          ],
+          "original": "SS06   /   LARCH PASS",
+          "value": "SS06   /   LARCH PASS"
+        },
+        {
+          "id": "dim3.02",
+          "label": "章节序号",
+          "locator": "chapter:115:1",
+          "parts": [
+            "dim3:1"
+          ],
+          "original": "03",
+          "value": "03"
+        },
+        {
+          "id": "dim3.07",
+          "label": "导航 1",
+          "locator": "chapter:120:1",
+          "parts": [
+            "dim3:1"
+          ],
+          "original": "01   植被",
+          "value": "01   植被"
+        },
+        {
+          "id": "dim3.08",
+          "label": "导航 2",
+          "locator": "chapter:120:2",
+          "parts": [
+            "dim3:1"
+          ],
+          "original": "02   路面",
+          "value": "02   路面"
+        },
+        {
+          "id": "dim3.09",
+          "label": "导航 3",
+          "locator": "chapter:120:3",
+          "parts": [
+            "dim3:1"
+          ],
+          "original": "03   水滴",
+          "value": "03   水滴"
+        },
+        {
+          "id": "dim3.10",
+          "label": "导航 4",
+          "locator": "chapter:120:4",
+          "parts": [
+            "dim3:1"
+          ],
+          "original": "04   车手",
+          "value": "04   车手"
+        },
+        {
+          "id": "dim3.13",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "dim3:1"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "dim3.14",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "dim3:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "dim3.15",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "dim3:1"
+          ],
+          "original": "G41 / Y27",
+          "value": "G41 / Y27"
+        }
+      ]
+    },
+    {
+      "id": "glass_stages",
+      "originalIndex": 21,
+      "position": 21,
+      "name": "前挡的五版水珠",
+      "chapter": "雨滴加多了，白点也更显眼了",
+      "fromFrame": 3540,
+      "toFrame": 3720,
+      "keep": true,
+      "decision": "keep",
+      "outputIn": 2280,
+      "outputOut": 2460,
+      "parts": [
+        {
+          "id": "glass_stages:1",
+          "name": "全镜",
+          "fromFrame": 3540,
+          "toFrame": 3720,
+          "keep": true,
+          "outputIn": 2280,
+          "outputOut": 2460
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [
+        "glass_stages.04"
+      ],
+      "fields": [
+        {
+          "id": "glass_stages.04",
+          "label": "标题",
+          "locator": "head:82:1",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "雨滴加多了，白点也更显眼了",
+          "value": "水滴材质迭代"
+        },
+        {
+          "id": "glass_stages.03",
+          "label": "右上说明",
+          "locator": "head:81:1",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "F435   /   看挡风玻璃上沿",
+          "value": "F435   /   看挡风玻璃上沿"
+        },
+        {
+          "id": "glass_stages.06",
+          "label": "K73 · 图注",
+          "locator": "glass_versions:309:1",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "看着像白点",
+          "value": "看着像白点"
+        },
+        {
+          "id": "glass_stages.09",
+          "label": "R82 · 图注",
+          "locator": "glass_versions:309:3",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "又加了一层雨滴",
+          "value": "又加了一层雨滴"
+        },
+        {
+          "id": "glass_stages.12",
+          "label": "G41 · 图注",
+          "locator": "glass_versions:309:5",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "水痕也跟着发白",
+          "value": "水痕也跟着发白"
+        },
+        {
+          "id": "glass_stages.15",
+          "label": "Y27 · 图注",
+          "locator": "glass_versions:309:7",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "让水珠折射背景",
+          "value": "让水珠折射背景"
+        },
+        {
+          "id": "glass_stages.18",
+          "label": "V39 · 图注",
+          "locator": "glass_versions:309:9",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "透过雨滴能看到树",
+          "value": "透过雨滴能看到树"
+        },
+        {
+          "id": "glass_stages.20",
+          "label": "下方第 1 行",
+          "locator": "glass_versions:310:1",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "后来只让水珠折射。透过水珠看出去，树干会有一点变形。",
+          "value": "后来只让水珠折射。透过水珠看出去，树干会有一点变形。"
+        },
+        {
+          "id": "glass_stages.21",
+          "label": "下方第 2 行",
+          "locator": "glass_versions:311:1",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "上面的百分比，是这块玻璃上比周围 9 × 9 像素均值亮 56 以上的像素占比。",
+          "value": "上面的百分比，是这块玻璃上比周围 9 × 9 像素均值亮 56 以上的像素占比。"
+        },
+        {
+          "id": "glass_stages.05",
+          "label": "K73 · 版本",
+          "locator": "glass_versions:308:1",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "K73",
+          "value": "K73"
+        },
+        {
+          "id": "glass_stages.07",
+          "label": "K73 · 亮点",
+          "locator": "glass_versions:309:2",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "亮点 1.48%",
+          "value": "亮点 1.48%"
+        },
+        {
+          "id": "glass_stages.08",
+          "label": "R82 · 版本",
+          "locator": "glass_versions:308:2",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "R82",
+          "value": "R82"
+        },
+        {
+          "id": "glass_stages.10",
+          "label": "R82 · 亮点",
+          "locator": "glass_versions:309:4",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "亮点 1.14%",
+          "value": "亮点 1.14%"
+        },
+        {
+          "id": "glass_stages.11",
+          "label": "G41 · 版本",
+          "locator": "glass_versions:308:3",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "G41",
+          "value": "G41"
+        },
+        {
+          "id": "glass_stages.13",
+          "label": "G41 · 亮点",
+          "locator": "glass_versions:309:6",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "亮点 2.85%",
+          "value": "亮点 2.85%"
+        },
+        {
+          "id": "glass_stages.14",
+          "label": "Y27 · 版本",
+          "locator": "glass_versions:308:4",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "Y27",
+          "value": "Y27"
+        },
+        {
+          "id": "glass_stages.16",
+          "label": "Y27 · 亮点",
+          "locator": "glass_versions:309:8",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "亮点 0.01%",
+          "value": "亮点 0.01%"
+        },
+        {
+          "id": "glass_stages.17",
+          "label": "V39 · 版本",
+          "locator": "glass_versions:308:5",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "V39  终版",
+          "value": "V39  终版"
+        },
+        {
+          "id": "glass_stages.19",
+          "label": "V39 · 亮点",
+          "locator": "glass_versions:309:10",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "亮点 0.21%",
+          "value": "亮点 0.21%"
+        },
+        {
+          "id": "glass_stages.01",
+          "label": "章节序号",
+          "locator": "head:80:1",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "03.01",
+          "value": "03.01"
+        },
+        {
+          "id": "glass_stages.02",
+          "label": "章节名",
+          "locator": "head:80:2",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "挡风玻璃",
+          "value": "挡风玻璃"
+        },
+        {
+          "id": "glass_stages.22",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "glass_stages.23",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "glass_stages.24",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "glass_stages:1"
+          ],
+          "original": "K73 到 V39 · F435",
+          "value": "K73 到 V39 · F435"
+        }
+      ]
+    },
+    {
+      "id": "defect",
+      "originalIndex": 22,
+      "position": 22,
+      "name": "窗沿的白斑",
+      "chapter": "窗沿又白了一大片",
+      "fromFrame": 3720,
+      "toFrame": 3840,
+      "keep": false,
+      "decision": "cut",
+      "outputIn": null,
+      "outputOut": null,
+      "parts": [
+        {
+          "id": "defect:1",
+          "name": "全镜",
+          "fromFrame": 3720,
+          "toFrame": 3840,
+          "keep": false,
+          "outputIn": null,
+          "outputOut": null
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [],
+      "fields": [
+        {
+          "id": "defect.04",
+          "label": "标题",
+          "locator": "head:82:1",
+          "parts": [
+            "defect:1"
+          ],
+          "original": "窗沿又白了一大片",
+          "value": "窗沿又白了一大片"
+        },
+        {
+          "id": "defect.03",
+          "label": "右上说明",
+          "locator": "head:81:1",
+          "parts": [
+            "defect:1"
+          ],
+          "original": "F435   /   挡风玻璃上沿",
+          "value": "F435   /   挡风玻璃上沿"
+        },
+        {
+          "id": "defect.06",
+          "label": "左图说明",
+          "locator": "defect:318:1",
+          "parts": [
+            "defect:1"
+          ],
+          "original": "上沿多了一大块白斑。",
+          "value": "上沿多了一大块白斑。"
+        },
+        {
+          "id": "defect.08",
+          "label": "右图说明",
+          "locator": "defect:318:2",
+          "parts": [
+            "defect:1"
+          ],
+          "original": "连续看了三帧，白斑都没再出现。",
+          "value": "连续看了三帧，白斑都没再出现。"
+        },
+        {
+          "id": "defect.09",
+          "label": "下方第 1 行",
+          "locator": "defect:319:1",
+          "parts": [
+            "defect:1"
+          ],
+          "original": "玻璃本身改成直透，水珠照常折射。补光灯也不再出现在透过玻璃的光路里。",
+          "value": "玻璃本身改成直透，水珠照常折射。补光灯也不再出现在透过玻璃的光路里。"
+        },
+        {
+          "id": "defect.10",
+          "label": "下方第 2 行",
+          "locator": "defect:320:1",
+          "parts": [
+            "defect:1"
+          ],
+          "original": "这两处是一起改的，没法单凭这组画面断定是哪一处起了作用。",
+          "value": "这两处是一起改的，没法单凭这组画面断定是哪一处起了作用。"
+        },
+        {
+          "id": "defect.05",
+          "label": "左图标签",
+          "locator": "defect:317:1",
+          "parts": [
+            "defect:1"
+          ],
+          "original": "第一次试渲",
+          "value": "第一次试渲"
+        },
+        {
+          "id": "defect.07",
+          "label": "右图标签",
+          "locator": "defect:317:2",
+          "parts": [
+            "defect:1"
+          ],
+          "original": "改完再测",
+          "value": "改完再测"
+        },
+        {
+          "id": "defect.01",
+          "label": "章节序号",
+          "locator": "head:80:1",
+          "parts": [
+            "defect:1"
+          ],
+          "original": "03.02",
+          "value": "03.02"
+        },
+        {
+          "id": "defect.02",
+          "label": "章节名",
+          "locator": "head:80:2",
+          "parts": [
+            "defect:1"
+          ],
+          "original": "挡风玻璃",
+          "value": "挡风玻璃"
+        },
+        {
+          "id": "defect.11",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "defect:1"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "defect.12",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "defect:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "defect.13",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "defect:1"
+          ],
+          "original": "Bank / Silver · F435",
+          "value": "Bank / Silver · F435"
+        }
+      ]
+    },
+    {
+      "id": "drop",
+      "originalIndex": 23,
+      "position": 23,
+      "name": "雨刷扫过一颗水珠",
+      "chapter": "看这颗水珠",
+      "fromFrame": 3840,
+      "toFrame": 3960,
+      "keep": true,
+      "decision": "keep",
+      "outputIn": 2460,
+      "outputOut": 2580,
+      "parts": [
+        {
+          "id": "drop:1",
+          "name": "落下之前",
+          "fromFrame": 3840,
+          "toFrame": 3855,
+          "keep": true,
+          "outputIn": 2460,
+          "outputOut": 2475
+        },
+        {
+          "id": "drop:2",
+          "name": "水珠滑动",
+          "fromFrame": 3855,
+          "toFrame": 3939,
+          "keep": true,
+          "outputIn": 2475,
+          "outputOut": 2559
+        },
+        {
+          "id": "drop:3",
+          "name": "刮片扫过",
+          "fromFrame": 3939,
+          "toFrame": 3960,
+          "keep": true,
+          "outputIn": 2559,
+          "outputOut": 2580
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [
+        "drop.03"
+      ],
+      "fields": [
+        {
+          "id": "drop.03",
+          "label": "标题",
+          "locator": "drop:324:1",
+          "parts": [
+            "drop:1",
+            "drop:2",
+            "drop:3"
+          ],
+          "original": "看这颗水珠",
+          "value": "水滴流体模拟"
+        },
+        {
+          "id": "drop.05",
+          "label": "右上说明",
+          "locator": "drop:325:1",
+          "parts": [
+            "drop:1",
+            "drop:2",
+            "drop:3"
+          ],
+          "original": "挡风玻璃正视图   /   水滴放大显示",
+          "value": "挡风玻璃正视图   /   水滴放大显示"
+        },
+        {
+          "id": "drop.09",
+          "label": "落下说明",
+          "locator": "drop:328:2",
+          "parts": [
+            "drop:1",
+            "drop:2",
+            "drop:3"
+          ],
+          "original": "打在玻璃上",
+          "value": "打在玻璃上"
+        },
+        {
+          "id": "drop.11",
+          "label": "刮除说明",
+          "locator": "drop:328:4",
+          "parts": [
+            "drop:1",
+            "drop:2",
+            "drop:3"
+          ],
+          "original": "被雨刷刮掉",
+          "value": "被雨刷刮掉"
+        },
+        {
+          "id": "drop.12",
+          "label": "声音说明",
+          "locator": "drop:329:1",
+          "parts": [
+            "drop:1",
+            "drop:2",
+            "drop:3"
+          ],
+          "original": "那声轻响和水珠用的是同一个落点记录。",
+          "value": "那声轻响和水珠用的是同一个落点记录。"
+        },
+        {
+          "id": "drop.13",
+          "label": "本段状态",
+          "locator": "drop:330:1",
+          "parts": [
+            "drop:1"
+          ],
+          "original": "落下之前",
+          "value": "落下之前"
+        },
+        {
+          "id": "drop.17",
+          "label": "本段状态",
+          "locator": "drop:330:1",
+          "parts": [
+            "drop:2"
+          ],
+          "original": "顺着玻璃往下滑",
+          "value": "顺着玻璃往下滑"
+        },
+        {
+          "id": "drop.18",
+          "label": "本段状态",
+          "locator": "drop:330:1",
+          "parts": [
+            "drop:3"
+          ],
+          "original": "刮干净了",
+          "value": "刮干净了"
+        },
+        {
+          "id": "drop.04",
+          "label": "跟踪标签",
+          "locator": "curtain:114:1",
+          "parts": [
+            "drop:1",
+            "drop:2"
+          ],
+          "original": "#8834",
+          "value": "#8834"
+        },
+        {
+          "id": "drop.06",
+          "label": "动态帧号",
+          "locator": "drop:325:2",
+          "parts": [
+            "drop:1",
+            "drop:2",
+            "drop:3"
+          ],
+          "original": "F{帧号}",
+          "value": "F{帧号}"
+        },
+        {
+          "id": "drop.07",
+          "label": "水滴编号",
+          "locator": "drop:326:1",
+          "parts": [
+            "drop:1",
+            "drop:2",
+            "drop:3"
+          ],
+          "original": "#8834",
+          "value": "#8834"
+        },
+        {
+          "id": "drop.08",
+          "label": "落下帧号",
+          "locator": "drop:328:1",
+          "parts": [
+            "drop:1",
+            "drop:2",
+            "drop:3"
+          ],
+          "original": "F153",
+          "value": "F153"
+        },
+        {
+          "id": "drop.10",
+          "label": "刮除帧号",
+          "locator": "drop:328:3",
+          "parts": [
+            "drop:1",
+            "drop:2",
+            "drop:3"
+          ],
+          "original": "F181",
+          "value": "F181"
+        },
+        {
+          "id": "drop.01",
+          "label": "章节序号",
+          "locator": "drop:323:1",
+          "parts": [
+            "drop:1",
+            "drop:2",
+            "drop:3"
+          ],
+          "original": "03.03",
+          "value": "03.03"
+        },
+        {
+          "id": "drop.02",
+          "label": "章节名",
+          "locator": "drop:323:2",
+          "parts": [
+            "drop:1",
+            "drop:2",
+            "drop:3"
+          ],
+          "original": "挡风玻璃",
+          "value": "挡风玻璃"
+        },
+        {
+          "id": "drop.14",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "drop:1",
+            "drop:2",
+            "drop:3"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "drop.15",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "drop:1",
+            "drop:2",
+            "drop:3"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "drop.16",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "drop:1",
+            "drop:2",
+            "drop:3"
+          ],
+          "original": "V39 · 放慢到 1/3 速度",
+          "value": "V39 · 放慢到 1/3 速度"
+        }
+      ]
+    },
+    {
+      "id": "dim4",
+      "originalIndex": 24,
+      "position": 24,
+      "name": "车手的赛车服",
+      "chapter": "一打方向，袖子就穿进肩膀",
+      "fromFrame": 3960,
+      "toFrame": 4050,
+      "keep": true,
+      "decision": "keep",
+      "outputIn": 2580,
+      "outputOut": 2670,
+      "parts": [
+        {
+          "id": "dim4:1",
+          "name": "全镜",
+          "fromFrame": 3960,
+          "toFrame": 4050,
+          "keep": true,
+          "outputIn": 2580,
+          "outputOut": 2670
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [
+        "dim4.04"
+      ],
+      "fields": [
+        {
+          "id": "dim4.04",
+          "label": "标题",
+          "locator": "chapter:116:1",
+          "parts": [
+            "dim4:1"
+          ],
+          "original": "一打方向，袖子就穿进肩膀",
+          "value": "四肢模型分离，建模不规范"
+        },
+        {
+          "id": "dim4.03",
+          "label": "章节名",
+          "locator": "chapter:115:2",
+          "parts": [
+            "dim4:1"
+          ],
+          "original": "车手的赛车服",
+          "value": "车手的赛车服"
+        },
+        {
+          "id": "dim4.05",
+          "label": "说明 1",
+          "locator": "chapter:119:1",
+          "parts": [
+            "dim4:1"
+          ],
+          "original": "原来的袖子和肩膀是分开做的。",
+          "value": "原来的袖子和肩膀是分开做的。"
+        },
+        {
+          "id": "dim4.06",
+          "label": "说明 2",
+          "locator": "chapter:119:2",
+          "parts": [
+            "dim4:1"
+          ],
+          "original": "后来把两块网格缝到了一起。",
+          "value": "后来把两块网格缝到了一起。"
+        },
+        {
+          "id": "dim4.11",
+          "label": "上图标签",
+          "locator": "chapter:125:1",
+          "parts": [
+            "dim4:1"
+          ],
+          "original": "V32  /  分开做",
+          "value": "V32  /  分开做"
+        },
+        {
+          "id": "dim4.12",
+          "label": "下图标签",
+          "locator": "chapter:125:2",
+          "parts": [
+            "dim4:1"
+          ],
+          "original": "V33  /  缝在一起",
+          "value": "V33  /  缝在一起"
+        },
+        {
+          "id": "dim4.01",
+          "label": "页眉",
+          "locator": "chapter:114:1",
+          "parts": [
+            "dim4:1"
+          ],
+          "original": "SS06   /   LARCH PASS",
+          "value": "SS06   /   LARCH PASS"
+        },
+        {
+          "id": "dim4.02",
+          "label": "章节序号",
+          "locator": "chapter:115:1",
+          "parts": [
+            "dim4:1"
+          ],
+          "original": "04",
+          "value": "04"
+        },
+        {
+          "id": "dim4.07",
+          "label": "导航 1",
+          "locator": "chapter:120:1",
+          "parts": [
+            "dim4:1"
+          ],
+          "original": "01   植被",
+          "value": "01   植被"
+        },
+        {
+          "id": "dim4.08",
+          "label": "导航 2",
+          "locator": "chapter:120:2",
+          "parts": [
+            "dim4:1"
+          ],
+          "original": "02   路面",
+          "value": "02   路面"
+        },
+        {
+          "id": "dim4.09",
+          "label": "导航 3",
+          "locator": "chapter:120:3",
+          "parts": [
+            "dim4:1"
+          ],
+          "original": "03   水滴",
+          "value": "03   水滴"
+        },
+        {
+          "id": "dim4.10",
+          "label": "导航 4",
+          "locator": "chapter:120:4",
+          "parts": [
+            "dim4:1"
+          ],
+          "original": "04   车手",
+          "value": "04   车手"
+        },
+        {
+          "id": "dim4.13",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "dim4:1"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "dim4.14",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "dim4:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "dim4.15",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "dim4:1"
+          ],
+          "original": "V32 / V33",
+          "value": "V32 / V33"
+        }
+      ]
+    },
+    {
+      "id": "suit_split",
+      "originalIndex": 25,
+      "position": 25,
+      "name": "肩膀和袖子穿插",
+      "chapter": "把车舱藏起来，就能看见袖子穿进了肩膀",
+      "fromFrame": 4050,
+      "toFrame": 4200,
+      "keep": true,
+      "decision": "keep",
+      "outputIn": 2670,
+      "outputOut": 2820,
+      "parts": [
+        {
+          "id": "suit_split:1",
+          "name": "全镜",
+          "fromFrame": 4050,
+          "toFrame": 4200,
+          "keep": true,
+          "outputIn": 2670,
+          "outputOut": 2820
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [
+        "suit_split.04"
+      ],
+      "fields": [
+        {
+          "id": "suit_split.04",
+          "label": "标题",
+          "locator": "head:82:1",
+          "parts": [
+            "suit_split:1"
+          ],
+          "original": "把车舱藏起来，就能看见袖子穿进了肩膀",
+          "value": "袖子穿进了肩膀"
+        },
+        {
+          "id": "suit_split.03",
+          "label": "右上说明",
+          "locator": "head:81:1",
+          "parts": [
+            "suit_split:1"
+          ],
+          "original": "V32   /   F127 右手抬高时",
+          "value": "V32   /   F127 右手抬高时"
+        },
+        {
+          "id": "suit_split.06",
+          "label": "小标题",
+          "locator": "suit_split:342:1",
+          "parts": [
+            "suit_split:1"
+          ],
+          "original": "一件衣服拆成了 9 块",
+          "value": "一件衣服拆成了 9 块"
+        },
+        {
+          "id": "suit_split.07",
+          "label": "说明 1",
+          "locator": "suit_split:342:2",
+          "parts": [
+            "suit_split:1"
+          ],
+          "original": "肩膀和袖子分开做，",
+          "value": "肩膀和袖子分开做，"
+        },
+        {
+          "id": "suit_split.08",
+          "label": "说明 2",
+          "locator": "suit_split:342:3",
+          "parts": [
+            "suit_split:1"
+          ],
+          "original": "胳膊一动，接缝就露出来了。",
+          "value": "胳膊一动，接缝就露出来了。"
+        },
+        {
+          "id": "suit_split.10",
+          "label": "图表说明",
+          "locator": "suit_split:343:2",
+          "parts": [
+            "suit_split:1"
+          ],
+          "original": "这里数的是互相穿插的面。",
+          "value": "这里数的是互相穿插的面。"
+        },
+        {
+          "id": "suit_split.11",
+          "label": "下方说明",
+          "locator": "suit_split:345:1",
+          "parts": [
+            "suit_split:1"
+          ],
+          "original": "600 帧里，每一帧都查到了穿插。",
+          "value": "600 帧里，每一帧都查到了穿插。"
+        },
+        {
+          "id": "suit_split.05",
+          "label": "图内标签",
+          "locator": "suit_split:341:1",
+          "parts": [
+            "suit_split:1"
+          ],
+          "original": "肩膀和袖子接在这里",
+          "value": "肩膀和袖子接在这里"
+        },
+        {
+          "id": "suit_split.09",
+          "label": "每帧相交数",
+          "locator": "suit_split:343:1",
+          "parts": [
+            "suit_split:1"
+          ],
+          "original": "938–1,023 对 / 帧",
+          "value": "938–1,023 对 / 帧"
+        },
+        {
+          "id": "suit_split.01",
+          "label": "章节序号",
+          "locator": "head:80:1",
+          "parts": [
+            "suit_split:1"
+          ],
+          "original": "04.01",
+          "value": "04.01"
+        },
+        {
+          "id": "suit_split.02",
+          "label": "章节名",
+          "locator": "head:80:2",
+          "parts": [
+            "suit_split:1"
+          ],
+          "original": "车手的赛车服",
+          "value": "车手的赛车服"
+        },
+        {
+          "id": "suit_split.12",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "suit_split:1"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "suit_split.13",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "suit_split:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "suit_split.14",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "suit_split:1"
+          ],
+          "original": "V32 · 右臂抬高",
+          "value": "V32 · 右臂抬高"
+        }
+      ]
+    },
+    {
+      "id": "suit_fix",
+      "originalIndex": 26,
+      "position": 26,
+      "name": "赛车服连体",
+      "chapter": "把肩膀和袖子缝起来，抬手再试",
+      "fromFrame": 4200,
+      "toFrame": 4350,
+      "keep": true,
+      "decision": "keep",
+      "outputIn": 2820,
+      "outputOut": 2970,
+      "parts": [
+        {
+          "id": "suit_fix:1",
+          "name": "全镜",
+          "fromFrame": 4200,
+          "toFrame": 4350,
+          "keep": true,
+          "outputIn": 2820,
+          "outputOut": 2970
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [
+        "suit_fix.04"
+      ],
+      "fields": [
+        {
+          "id": "suit_fix.04",
+          "label": "标题",
+          "locator": "head:82:1",
+          "parts": [
+            "suit_fix:1"
+          ],
+          "original": "把肩膀和袖子缝起来，抬手再试",
+          "value": "合并模型，由骨骼驱动动画，避免穿模"
+        },
+        {
+          "id": "suit_fix.03",
+          "label": "右上说明",
+          "locator": "head:81:1",
+          "parts": [
+            "suit_fix:1"
+          ],
+          "original": "上排抬右手，下排抬左手",
+          "value": "上排抬右手，下排抬左手"
+        },
+        {
+          "id": "suit_fix.06",
+          "label": "第 1 列图注",
+          "locator": "suit_fix:354:2",
+          "parts": [
+            "suit_fix:1"
+          ],
+          "original": "袖子穿进了肩头",
+          "value": "袖子穿进了肩头"
+        },
+        {
+          "id": "suit_fix.08",
+          "label": "第 2 列图注",
+          "locator": "suit_fix:354:4",
+          "parts": [
+            "suit_fix:1"
+          ],
+          "original": "肩头却凹进去了一块",
+          "value": "肩头却凹进去了一块"
+        },
+        {
+          "id": "suit_fix.10",
+          "label": "第 3 列图注",
+          "locator": "suit_fix:354:6",
+          "parts": [
+            "suit_fix:1"
+          ],
+          "original": "600 帧都没查到自交",
+          "value": "600 帧都没查到自交"
+        },
+        {
+          "id": "suit_fix.11",
+          "label": "下方说明",
+          "locator": "suit_fix:355:1",
+          "parts": [
+            "suit_fix:1"
+          ],
+          "original": "分开做时，查两块网格有没有互相穿插。缝在一起以后，就查同一张网格有没有折进去。",
+          "value": "分开做时，查两块网格有没有互相穿插。缝在一起以后，就查同一张网格有没有折进去。"
+        },
+        {
+          "id": "suit_fix.05",
+          "label": "第 1 列标签",
+          "locator": "suit_fix:354:1",
+          "parts": [
+            "suit_fix:1"
+          ],
+          "original": "V32   分开做",
+          "value": "V32   分开做"
+        },
+        {
+          "id": "suit_fix.07",
+          "label": "第 2 列标签",
+          "locator": "suit_fix:354:3",
+          "parts": [
+            "suit_fix:1"
+          ],
+          "original": "试做   缝成一件",
+          "value": "试做   缝成一件"
+        },
+        {
+          "id": "suit_fix.09",
+          "label": "第 3 列标签",
+          "locator": "suit_fix:354:5",
+          "parts": [
+            "suit_fix:1"
+          ],
+          "original": "V33   修了肩形",
+          "value": "V33   修了肩形"
+        },
+        {
+          "id": "suit_fix.01",
+          "label": "章节序号",
+          "locator": "head:80:1",
+          "parts": [
+            "suit_fix:1"
+          ],
+          "original": "04.02",
+          "value": "04.02"
+        },
+        {
+          "id": "suit_fix.02",
+          "label": "章节名",
+          "locator": "head:80:2",
+          "parts": [
+            "suit_fix:1"
+          ],
+          "original": "车手的赛车服",
+          "value": "车手的赛车服"
+        },
+        {
+          "id": "suit_fix.12",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "suit_fix:1"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "suit_fix.13",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "suit_fix:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "suit_fix.14",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "suit_fix:1"
+          ],
+          "original": "V32 / V33 试做 / V33",
+          "value": "V32 / V33 试做 / V33"
+        }
+      ]
+    },
+    {
+      "id": "suit",
+      "originalIndex": 27,
+      "position": 27,
+      "name": "抬手时的肩线",
+      "chapter": "袖子接上了，肩头却凹了",
+      "fromFrame": 4350,
+      "toFrame": 4470,
+      "keep": true,
+      "decision": "keep",
+      "outputIn": 2970,
+      "outputOut": 3090,
+      "parts": [
+        {
+          "id": "suit:1",
+          "name": "全镜",
+          "fromFrame": 4350,
+          "toFrame": 4470,
+          "keep": true,
+          "outputIn": 2970,
+          "outputOut": 3090
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [],
+      "fields": [
+        {
+          "id": "suit.03",
+          "label": "标题",
+          "locator": "panel:121:1",
+          "parts": [
+            "suit:1"
+          ],
+          "original": "袖子接上了，肩头却凹了",
+          "value": "袖子接上了，肩头却凹了"
+        },
+        {
+          "id": "suit.04",
+          "label": "左栏第 1 行",
+          "locator": "panel:124:1",
+          "parts": [
+            "suit:1"
+          ],
+          "original": "手肘抬得越高，",
+          "value": "手肘抬得越高，"
+        },
+        {
+          "id": "suit.05",
+          "label": "左栏第 2 行",
+          "locator": "panel:124:2",
+          "parts": [
+            "suit:1"
+          ],
+          "original": "肩头就得往外补得越多。",
+          "value": "肩头就得往外补得越多。"
+        },
+        {
+          "id": "suit.07",
+          "label": "数据说明",
+          "locator": "panel:128:1",
+          "parts": [
+            "suit:1"
+          ],
+          "original": "右肩凹下去的深度",
+          "value": "右肩凹下去的深度"
+        },
+        {
+          "id": "suit.08",
+          "label": "动作说明",
+          "locator": "panel:129:1",
+          "parts": [
+            "suit:1"
+          ],
+          "original": "F127，抬右手的动作没改",
+          "value": "F127，抬右手的动作没改"
+        },
+        {
+          "id": "suit.09",
+          "label": "右上说明",
+          "locator": "sleeve:359:1",
+          "parts": [
+            "suit:1"
+          ],
+          "original": "看肩膀最上面那条线",
+          "value": "看肩膀最上面那条线"
+        },
+        {
+          "id": "suit.13",
+          "label": "上图说明",
+          "locator": "sleeve:365:2",
+          "parts": [
+            "suit:1"
+          ],
+          "original": "手一抬，肩头就塌了。",
+          "value": "手一抬，肩头就塌了。"
+        },
+        {
+          "id": "suit.16",
+          "label": "下图说明",
+          "locator": "sleeve:365:4",
+          "parts": [
+            "suit:1"
+          ],
+          "original": "现在肩线顺多了。",
+          "value": "现在肩线顺多了。"
+        },
+        {
+          "id": "suit.06",
+          "label": "下陷量",
+          "locator": "panel:126:1",
+          "parts": [
+            "suit:1"
+          ],
+          "original": "21.19 → 5.15 mm",
+          "value": "21.19 → 5.15 mm"
+        },
+        {
+          "id": "suit.10",
+          "label": "右上帧号",
+          "locator": "sleeve:359:2",
+          "parts": [
+            "suit:1"
+          ],
+          "original": "F127",
+          "value": "F127"
+        },
+        {
+          "id": "suit.11",
+          "label": "上图标签",
+          "locator": "sleeve:362:1",
+          "parts": [
+            "suit:1"
+          ],
+          "original": "刚接好袖子",
+          "value": "刚接好袖子"
+        },
+        {
+          "id": "suit.12",
+          "label": "上图数据",
+          "locator": "sleeve:365:1",
+          "parts": [
+            "suit:1"
+          ],
+          "original": "21.19 mm",
+          "value": "21.19 mm"
+        },
+        {
+          "id": "suit.14",
+          "label": "下图标签",
+          "locator": "sleeve:362:2",
+          "parts": [
+            "suit:1"
+          ],
+          "original": "补过肩形",
+          "value": "补过肩形"
+        },
+        {
+          "id": "suit.15",
+          "label": "下图数据",
+          "locator": "sleeve:365:3",
+          "parts": [
+            "suit:1"
+          ],
+          "original": "5.15 mm",
+          "value": "5.15 mm"
+        },
+        {
+          "id": "suit.01",
+          "label": "章节序号",
+          "locator": "panel:120:1",
+          "parts": [
+            "suit:1"
+          ],
+          "original": "04.03",
+          "value": "04.03"
+        },
+        {
+          "id": "suit.02",
+          "label": "章节名",
+          "locator": "panel:120:2",
+          "parts": [
+            "suit:1"
+          ],
+          "original": "车手的赛车服",
+          "value": "车手的赛车服"
+        },
+        {
+          "id": "suit.17",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "suit:1"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "suit.18",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "suit:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "suit.19",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "suit:1"
+          ],
+          "original": "V33 · 修形前后",
+          "value": "V33 · 修形前后"
+        }
+      ]
+    },
+    {
+      "id": "suit_cab",
+      "originalIndex": 28,
+      "position": 28,
+      "name": "车内肩部对照",
+      "chapter": "回到车里，差别其实很小",
+      "fromFrame": 4470,
+      "toFrame": 4590,
+      "keep": true,
+      "decision": "keep",
+      "outputIn": 3090,
+      "outputOut": 3210,
+      "parts": [
+        {
+          "id": "suit_cab:1",
+          "name": "全镜",
+          "fromFrame": 4470,
+          "toFrame": 4590,
+          "keep": true,
+          "outputIn": 3090,
+          "outputOut": 3210
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [
+        "suit_cab.04"
+      ],
+      "fields": [
+        {
+          "id": "suit_cab.04",
+          "label": "标题",
+          "locator": "head:82:1",
+          "parts": [
+            "suit_cab:1"
+          ],
+          "original": "回到车里，差别其实很小",
+          "value": "回到车里，角色更真实"
+        },
+        {
+          "id": "suit_cab.03",
+          "label": "右上说明",
+          "locator": "head:81:1",
+          "parts": [
+            "suit_cab:1"
+          ],
+          "original": "F127   /   方向盘和双手的位置没动",
+          "value": "F127   /   方向盘和双手的位置没动"
+        },
+        {
+          "id": "suit_cab.06",
+          "label": "左图说明",
+          "locator": "suit_cab:372:1",
+          "parts": [
+            "suit_cab:1"
+          ],
+          "original": "肩膀和袖子各动各的。",
+          "value": "肩膀和袖子各动各的。"
+        },
+        {
+          "id": "suit_cab.08",
+          "label": "右图说明",
+          "locator": "suit_cab:372:2",
+          "parts": [
+            "suit_cab:1"
+          ],
+          "original": "从肩膀到袖子，连成了一条线。",
+          "value": "从肩膀到袖子，连成了一条线。"
+        },
+        {
+          "id": "suit_cab.09",
+          "label": "下方说明",
+          "locator": "suit_cab:373:1",
+          "parts": [
+            "suit_cab:1"
+          ],
+          "original": "把画面停在车手抬臂的这一帧，就容易看出区别了。",
+          "value": "把画面停在车手抬臂的这一帧，就容易看出区别了。"
+        },
+        {
+          "id": "suit_cab.05",
+          "label": "左图版本",
+          "locator": "suit_cab:371:1",
+          "parts": [
+            "suit_cab:1"
+          ],
+          "original": "V32",
+          "value": "V32"
+        },
+        {
+          "id": "suit_cab.07",
+          "label": "右图版本",
+          "locator": "suit_cab:371:2",
+          "parts": [
+            "suit_cab:1"
+          ],
+          "original": "V33",
+          "value": "V33"
+        },
+        {
+          "id": "suit_cab.01",
+          "label": "章节序号",
+          "locator": "head:80:1",
+          "parts": [
+            "suit_cab:1"
+          ],
+          "original": "04.04",
+          "value": "04.04"
+        },
+        {
+          "id": "suit_cab.02",
+          "label": "章节名",
+          "locator": "head:80:2",
+          "parts": [
+            "suit_cab:1"
+          ],
+          "original": "车手的赛车服",
+          "value": "车手的赛车服"
+        },
+        {
+          "id": "suit_cab.10",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "suit_cab:1"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "suit_cab.11",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "suit_cab:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "suit_cab.12",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "suit_cab:1"
+          ],
+          "original": "V32 / V33 · F127",
+          "value": "V32 / V33 · F127"
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "originalIndex": 29,
+      "position": 29,
+      "name": "回看四个细节",
+      "chapter": "最后再跑一趟，留意这几个地方",
+      "fromFrame": 4590,
+      "toFrame": 4800,
+      "keep": true,
+      "decision": "keep",
+      "outputIn": 3210,
+      "outputOut": 3420,
+      "parts": [
+        {
+          "id": "summary:1",
+          "name": "全镜",
+          "fromFrame": 4590,
+          "toFrame": 4800,
+          "keep": true,
+          "outputIn": 3210,
+          "outputOut": 3420
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [],
+      "fields": [
+        {
+          "id": "summary.04",
+          "label": "标题",
+          "locator": "head:82:1",
+          "parts": [
+            "summary:1"
+          ],
+          "original": "最后再跑一趟，留意这几个地方",
+          "value": "最后再跑一趟，留意这几个地方"
+        },
+        {
+          "id": "summary.03",
+          "label": "右上说明",
+          "locator": "head:81:1",
+          "parts": [
+            "summary:1"
+          ],
+          "original": "接下来是 V39 的完整镜头",
+          "value": "接下来是 V39 的完整镜头"
+        },
+        {
+          "id": "summary.05",
+          "label": "第 1 项 · 标题",
+          "locator": "recap:381:1",
+          "parts": [
+            "summary:1"
+          ],
+          "original": "过弯时",
+          "value": "过弯时"
+        },
+        {
+          "id": "summary.06",
+          "label": "第 1 项 · 说明",
+          "locator": "recap:381:2",
+          "parts": [
+            "summary:1"
+          ],
+          "original": "路边那丛草，叶尖是往下垂的。",
+          "value": "路边那丛草，叶尖是往下垂的。"
+        },
+        {
+          "id": "summary.07",
+          "label": "第 2 项 · 标题",
+          "locator": "recap:381:3",
+          "parts": [
+            "summary:1"
+          ],
+          "original": "进林子",
+          "value": "进林子"
+        },
+        {
+          "id": "summary.08",
+          "label": "第 2 项 · 说明",
+          "locator": "recap:381:4",
+          "parts": [
+            "summary:1"
+          ],
+          "original": "看左边那摊水，树影会随着车头转过去。",
+          "value": "看左边那摊水，树影会随着车头转过去。"
+        },
+        {
+          "id": "summary.09",
+          "label": "第 3 项 · 标题",
+          "locator": "recap:381:5",
+          "parts": [
+            "summary:1"
+          ],
+          "original": "雨刷扫过",
+          "value": "雨刷扫过"
+        },
+        {
+          "id": "summary.10",
+          "label": "第 3 项 · 说明",
+          "locator": "recap:381:6",
+          "parts": [
+            "summary:1"
+          ],
+          "original": "刚刮干净的地方，又会落上新水珠。",
+          "value": "刚刮干净的地方，又会落上新水珠。"
+        },
+        {
+          "id": "summary.11",
+          "label": "第 4 项 · 标题",
+          "locator": "recap:381:7",
+          "parts": [
+            "summary:1"
+          ],
+          "original": "打方向时",
+          "value": "打方向时"
+        },
+        {
+          "id": "summary.12",
+          "label": "第 4 项 · 说明",
+          "locator": "recap:381:8",
+          "parts": [
+            "summary:1"
+          ],
+          "original": "车手抬起胳膊，肩膀跟袖子一起动。",
+          "value": "车手抬起胳膊，肩膀跟袖子一起动。"
+        },
+        {
+          "id": "summary.13",
+          "label": "结束语",
+          "locator": "recap:383:1",
+          "parts": [
+            "summary:1"
+          ],
+          "original": "这次只留车里的声音。",
+          "value": "这次只留车里的声音。"
+        },
+        {
+          "id": "summary.01",
+          "label": "章节序号",
+          "locator": "head:80:1",
+          "parts": [
+            "summary:1"
+          ],
+          "original": "SOP",
+          "value": "SOP"
+        },
+        {
+          "id": "summary.02",
+          "label": "章节名",
+          "locator": "head:80:2",
+          "parts": [
+            "summary:1"
+          ],
+          "original": "回到副驾",
+          "value": "回到副驾"
+        },
+        {
+          "id": "summary.14",
+          "label": "左下编号",
+          "locator": "stitch:70:1",
+          "parts": [
+            "summary:1"
+          ],
+          "original": "SS06",
+          "value": "SS06"
+        },
+        {
+          "id": "summary.15",
+          "label": "左下片名",
+          "locator": "stitch:70:2",
+          "parts": [
+            "summary:1"
+          ],
+          "original": "Larch Pass",
+          "value": "Larch Pass"
+        },
+        {
+          "id": "summary.16",
+          "label": "右下来源",
+          "locator": "stitch:76:1",
+          "parts": [
+            "summary:1"
+          ],
+          "original": "V39",
+          "value": "V39"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "originalIndex": 30,
+      "position": 30,
+      "name": "V39 原声行车",
+      "chapter": "V39 · 20 秒完整行车",
+      "fromFrame": 4800,
+      "toFrame": 5400,
+      "keep": true,
+      "decision": "keep",
+      "outputIn": 3420,
+      "outputOut": 4020,
+      "parts": [
+        {
+          "id": "end:1",
+          "name": "全镜",
+          "fromFrame": 4800,
+          "toFrame": 5400,
+          "keep": true,
+          "outputIn": 3420,
+          "outputOut": 4020
+        }
+      ],
+      "note": "",
+      "extraSubtitle": "",
+      "changedFields": [],
+      "fields": []
+    }
+  ]
+}
