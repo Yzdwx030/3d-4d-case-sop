@@ -1,0 +1,18 @@
+---
+layout: null
+---
+{
+  "schema": "case-sop/skills-1",
+  "reader": [{% for asset in site.static_files %}{% if asset.path == '/assets/skills/package.js' %}{{ asset.name | jsonify }}{% endif %}{% endfor %}],
+  "files": [
+    {%- assign has_file = false -%}
+    {%- for asset in site.static_files -%}
+      {%- assign expected = '/skills/' | append: asset.name -%}
+      {%- assign prefix = asset.name | slice: 0, 4 -%}
+      {%- if asset.path == expected and asset.extname == '.zip' and prefix == 'sop-' -%}
+        {%- if has_file -%},{%- endif -%}{{ asset.name | jsonify }}
+        {%- assign has_file = true -%}
+      {%- endif -%}
+    {%- endfor -%}
+  ]
+}
