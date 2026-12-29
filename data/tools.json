@@ -2814,5 +2814,181 @@
   "role": "代码规范检查和成片检验",
   "cat": "测试",
   "refs": "1,4"
+ },
+ {
+  "id": "nobody-tool-1",
+  "key": "sop2:nobody",
+  "tool": "Claude Opus 5.6（Claude Code）",
+  "role": "写全部代码，包括测量肖像、生成数字表的脚本，以及渲染、物理、头发、加载和翻译",
+  "cat": "AI 模型",
+  "refs": "1,2,4"
+ },
+ {
+  "id": "nobody-tool-2",
+  "key": "sop2:nobody",
+  "tool": "Gemini（生成肖像）",
+  "role": "生成同一个虚构男人四个年龄的肖像，只用于测量，不进页面",
+  "cat": "AI 生图",
+  "refs": "1"
+ },
+ {
+  "id": "nobody-tool-3",
+  "key": "sop2:nobody",
+  "tool": "WebGPU / WGSL 计算着色器",
+  "role": "皮肤光照、毛孔、软组织求解、头发、水、光线追踪反弹全部在 GPU 上算",
+  "cat": "引擎/框架",
+  "refs": "1,4"
+ },
+ {
+  "id": "nobody-tool-4",
+  "key": "sop2:nobody",
+  "tool": "TypeScript + Vite",
+  "role": "页面逻辑、worker 调度，最后打包成单个 HTML",
+  "cat": "编程语言",
+  "refs": "1"
+ },
+ {
+  "id": "nobody-tool-5",
+  "key": "sop2:nobody",
+  "tool": "Web Audio",
+  "role": "在浏览器里合成声音，默认关闭",
+  "cat": "音频",
+  "refs": "1"
+ },
+ {
+  "id": "nighttrain-tool-1",
+  "key": "sop2:nighttrain",
+  "tool": "Claude Opus 5.6（Claude Code）",
+  "role": "写全部代码：轨迹物理、场景建模、材质、渲染、相机后期和声音",
+  "cat": "AI 模型",
+  "refs": "1,4"
+ },
+ {
+  "id": "nighttrain-tool-2",
+  "key": "sop2:nighttrain",
+  "tool": "Blender 5.3 Cycles",
+  "role": "搭港口和列车并逐帧路径追踪渲染",
+  "cat": "三维软件",
+  "refs": "1"
+ },
+ {
+  "id": "nighttrain-tool-3",
+  "key": "sop2:nighttrain",
+  "tool": "Python（numpy/scipy/PIL）",
+  "role": "飞行轨迹与姿态计算、相机后期、声音合成",
+  "cat": "编程语言",
+  "refs": "1,3"
+ },
+ {
+  "id": "nighttrain-tool-4",
+  "key": "sop2:nighttrain",
+  "tool": "Modal 云显卡",
+  "role": "10 张显卡并行渲染整片，约 15 分钟 7 美元",
+  "cat": "渲染",
+  "refs": "1"
+ },
+ {
+  "id": "nighttrain-tool-5",
+  "key": "sop2:nighttrain",
+  "tool": "ElevenLabs",
+  "role": "生成原始音效，再由 sound.py 按路径编排",
+  "cat": "音频",
+  "refs": "1"
+ },
+ {
+  "id": "nighttrain-tool-6",
+  "key": "sop2:nighttrain",
+  "tool": "ffmpeg",
+  "role": "合成视频和音轨、响度标准化",
+  "cat": "后期/音视频",
+  "refs": "1"
+ },
+ {
+  "id": "image2mecha-tool-1",
+  "key": "sop2:image2mecha",
+  "tool": "Claude Opus 5.6（Claude Code）",
+  "role": "读原画、写部件形状代码和骨架表、根据检查结果修改",
+  "cat": "AI 模型",
+  "refs": "1,3,4"
+ },
+ {
+  "id": "image2mecha-tool-2",
+  "key": "sop2:image2mecha",
+  "tool": "Codex 画图工具 / OpenAI 图像 API",
+  "role": "按部位生成四面图，补原画看不到的背面和深度",
+  "cat": "AI 生图",
+  "refs": "1,4"
+ },
+ {
+  "id": "image2mecha-tool-3",
+  "key": "sop2:image2mecha",
+  "tool": "flow.py 工具链",
+  "role": "测量、拟合、叠图、检查、骨骼、动画、导出的全部工序，按依赖只重跑变化部分",
+  "cat": "自建工具",
+  "refs": "1,2"
+ },
+ {
+  "id": "image2mecha-tool-4",
+  "key": "sop2:image2mecha",
+  "tool": "OpenCV",
+  "role": "切出机体、轮廓距离变换、GrabCut 抠图",
+  "cat": "数据",
+  "refs": "1,4"
+ },
+ {
+  "id": "image2mecha-tool-5",
+  "key": "sop2:image2mecha",
+  "tool": "Blender 5.3",
+  "role": "部件建模、骨骼与 IK、可直接出视频",
+  "cat": "三维软件",
+  "refs": "1"
+ },
+ {
+  "id": "image2mecha-tool-6",
+  "key": "sop2:image2mecha",
+  "tool": "Unreal Engine 5.8",
+  "role": "实时播放与正式渲染，涂装磨损在着色器里计算",
+  "cat": "引擎/框架",
+  "refs": "1"
+ },
+ {
+  "id": "imagetoworld-tool-1",
+  "key": "sop2:imagetoworld",
+  "tool": "Claude Opus 5.6",
+  "role": "读图、推相机、写全部 three.js 代码、截图对比修正、补画外、写测试和笔记",
+  "cat": "AI 模型",
+  "refs": "1,2"
+ },
+ {
+  "id": "imagetoworld-tool-2",
+  "key": "sop2:imagetoworld",
+  "tool": "Midjourney（作者原图）",
+  "role": "作者事先生成的每个世界的参考图，是风格和构图的锚点",
+  "cat": "AI 生图",
+  "refs": "1"
+ },
+ {
+  "id": "imagetoworld-tool-3",
+  "key": "sop2:imagetoworld",
+  "tool": "three.js + 自写着色器",
+  "role": "浏览器里的世界渲染；颜色多从原图读取，阴影按推断太阳方向计算",
+  "cat": "引擎/框架",
+  "refs": "1,2"
+ },
+ {
+  "id": "imagetoworld-tool-4",
+  "key": "sop2:imagetoworld",
+  "tool": "项目可复用模块与截图对照工具",
+  "role": "颜色、形状、噪声、描边、树、相机等模块，以及把世界和原图并排的工具",
+  "cat": "自建工具",
+  "refs": "2"
+ },
+ {
+  "id": "imagetoworld-tool-5",
+  "key": "sop2:imagetoworld",
+  "tool": "lint 与测试",
+  "role": "每个世界的规格测试和 GPU 耗时测量",
+  "cat": "测试",
+  "refs": "2"
  }
 ]
