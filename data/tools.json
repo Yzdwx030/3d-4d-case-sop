@@ -3286,5 +3286,477 @@
   "role": "三平台 CI、815 个测试、跨线程字节一致与性能预算检查",
   "cat": "测试",
   "refs": "2,4"
+ },
+ {
+  "id": "lastchance-tool-1",
+  "key": "sop2:lastchance",
+  "tool": "Claude Code（Opus 5.6）",
+  "role": "拆解方法、写分镜和全部代码、做检查与修复、派子代理、按会话写开发记录",
+  "cat": "AI 模型",
+  "refs": "1,2"
+ },
+ {
+  "id": "lastchance-tool-2",
+  "key": "sop2:lastchance",
+  "tool": "Blender 5.3.1（bpy）+ Cycles",
+  "role": "全部场景、人体材质、体育场和人群的渲染",
+  "cat": "三维软件",
+  "refs": "1,2"
+ },
+ {
+  "id": "lastchance-tool-3",
+  "key": "sop2:lastchance",
+  "tool": "MakeHuman（CC0）",
+  "role": "主角、五名对手和裁判的身体与脸型基础",
+  "cat": "素材",
+  "refs": "1,3"
+ },
+ {
+  "id": "lastchance-tool-4",
+  "key": "sop2:lastchance",
+  "tool": "AthleticsPose 动捕数据",
+  "role": "投掷、跨栏、摆臂等动作的拟合与测试基准",
+  "cat": "数据",
+  "refs": "1,2,3"
+ },
+ {
+  "id": "lastchance-tool-5",
+  "key": "sop2:lastchance",
+  "tool": "姿态检测器 ×2 与检查脚本",
+  "role": "从世界级运动员照片取关节角，量关节、接触、重力、互穿",
+  "cat": "测试",
+  "refs": "2,3"
+ },
+ {
+  "id": "lastchance-tool-6",
+  "key": "sop2:lastchance",
+  "tool": "自写 C++/CUDA 渲染器",
+  "role": "第一版 100 米测试片，后被 Cycles 取代",
+  "cat": "渲染",
+  "refs": "1,2"
+ },
+ {
+  "id": "lastchance-tool-7",
+  "key": "sop2:lastchance",
+  "tool": "ffmpeg",
+  "role": "接触表、预览和成片编码",
+  "cat": "视频",
+  "refs": "1,2"
+ },
+ {
+  "id": "ara-tool-1",
+  "key": "sop2:ara",
+  "tool": "Claude Opus 5.6（xhigh）",
+  "role": "写全部 Maya 建模/贴图脚本、UE 组装脚本与 C++ 游戏代码、音频合成，排查问题",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "ara-tool-2",
+  "key": "sop2:ara",
+  "tool": "Maya 2027",
+  "role": "脚本建模沉船、城市、生物、植物、道具和程序贴图",
+  "cat": "三维软件",
+  "refs": "1,2"
+ },
+ {
+  "id": "ara-tool-3",
+  "key": "sop2:ara",
+  "tool": "Unreal Engine 5.8",
+  "role": "海域组装、材质、Nanite、玩法逻辑与 macOS 打包",
+  "cat": "游戏引擎",
+  "refs": "1,2"
+ },
+ {
+  "id": "ara-tool-4",
+  "key": "sop2:ara",
+  "tool": "Python 音频合成（audio/synth.py）",
+  "role": "所有音效与音乐",
+  "cat": "音频",
+  "refs": "1,2"
+ },
+ {
+  "id": "ara-tool-5",
+  "key": "sop2:ara",
+  "tool": "自动驾驶与输入测试（-DSAuto/-DSKeys）",
+  "role": "通关、帧率和键鼠输入验收",
+  "cat": "测试",
+  "refs": "1"
+ },
+ {
+  "id": "cablecar-tool-1",
+  "key": "sop2:cablecar",
+  "tool": "GPT-6.3 Astra（Codex，medium）",
+  "role": "主测对象：从零写 Blender 场景代码并自检第 229 帧",
+  "cat": "AI 模型",
+  "refs": "1,3"
+ },
+ {
+  "id": "cablecar-tool-2",
+  "key": "sop2:cablecar",
+  "tool": "GLM-5.3（OpenCode + Fireworks）",
+  "role": "对照组；另以 GLM-5.3 Flash 做 LoRA 微调实验",
+  "cat": "AI 模型",
+  "refs": "1,3,4"
+ },
+ {
+  "id": "cablecar-tool-3",
+  "key": "sop2:cablecar",
+  "tool": "Blender 5.3.1 Cycles",
+  "role": "建模与渲染，统一 256 采样、AgX、物理天空",
+  "cat": "三维软件",
+  "refs": "1,2"
+ },
+ {
+  "id": "cablecar-tool-4",
+  "key": "sop2:cablecar",
+  "tool": "RunnerHut 远程 GPU",
+  "role": "补渲 407 帧，六个任务共 $1.16",
+  "cat": "渲染",
+  "refs": "1"
+ },
+ {
+  "id": "cablecar-tool-5",
+  "key": "sop2:cablecar",
+  "tool": "审计脚本（results/*.json、verify.py）",
+  "role": "逐帧核相机与缆车位置，校验提示、覆盖和视频流",
+  "cat": "测试",
+  "refs": "1"
+ },
+ {
+  "id": "cablecar-tool-6",
+  "key": "sop2:cablecar",
+  "tool": "Fireworks 微调",
+  "role": "GLM-5.3 Flash 的三轮 LoRA",
+  "cat": "训练",
+  "refs": "4"
+ },
+ {
+  "id": "yingxian-tool-1",
+  "key": "sop2:yingxian",
+  "tool": "GPT-6.3 Astra（Codex CLI，xhigh）",
+  "role": "6 个会话写几何内核、场景、运镜、网页、配乐、调色和全部校验脚本",
+  "cat": "AI 模型",
+  "refs": "1,2"
+ },
+ {
+  "id": "yingxian-tool-2",
+  "key": "sop2:yingxian",
+  "tool": "Python 几何内核（src/geometry_kernel）",
+  "role": "毫米级参数化斗拱、榫卯、柱网、屋面与 GLB 导出",
+  "cat": "编程语言",
+  "refs": "1"
+ },
+ {
+  "id": "yingxian-tool-3",
+  "key": "sop2:yingxian",
+  "tool": "Blender 5.2.2 Cycles OptiX",
+  "role": "2,594 万三角形实例化场景与 73 秒纪录片渲染",
+  "cat": "三维软件",
+  "refs": "1"
+ },
+ {
+  "id": "yingxian-tool-4",
+  "key": "sop2:yingxian",
+  "tool": "Three.js",
+  "role": "网页展馆：走飞、三态切换、斗拱爆炸、地震演示",
+  "cat": "Web 引擎",
+  "refs": "1,3"
+ },
+ {
+  "id": "yingxian-tool-5",
+  "key": "sop2:yingxian",
+  "tool": "Poly Haven CC0 材质",
+  "role": "木、石、瓦等表面材质",
+  "cat": "素材",
+  "refs": "1,3"
+ },
+ {
+  "id": "yingxian-tool-6",
+  "key": "sop2:yingxian",
+  "tool": "C++17 调色 + Python 物理建模音频",
+  "role": "按镜头调色、光晕颗粒；古琴箫钟与拟音合成、混音",
+  "cat": "后期",
+  "refs": "1"
+ },
+ {
+  "id": "varshavskaya-tool-1",
+  "key": "sop2:varshavskaya",
+  "tool": "GPT-6.3 Astra（Codex）",
+  "role": "抽帧分析、相机反解、Blender 建场景、网页引擎、VR、配音流程",
+  "cat": "AI 模型",
+  "refs": "1,2,3"
+ },
+ {
+  "id": "varshavskaya-tool-2",
+  "key": "sop2:varshavskaya",
+  "tool": "Blender",
+  "role": "脚本建场景、贴图、灯光与光照烘焙",
+  "cat": "三维软件",
+  "refs": "1,3"
+ },
+ {
+  "id": "varshavskaya-tool-3",
+  "key": "sop2:varshavskaya",
+  "tool": "OpenStreetMap",
+  "role": "地块与建筑轮廓校准平面",
+  "cat": "数据",
+  "refs": "1,2"
+ },
+ {
+  "id": "varshavskaya-tool-4",
+  "key": "sop2:varshavskaya",
+  "tool": "自写 WebGL 2 引擎 + WASM CPU 版",
+  "role": "网页漫步、反射、雪与风；无显卡回退",
+  "cat": "Web 引擎",
+  "refs": "3"
+ },
+ {
+  "id": "varshavskaya-tool-5",
+  "key": "sop2:varshavskaya",
+  "tool": "WebXR",
+  "role": "PS VR2 等头显入口",
+  "cat": "交互",
+  "refs": "1,3"
+ },
+ {
+  "id": "varshavskaya-tool-6",
+  "key": "sop2:varshavskaya",
+  "tool": "Codex Sound 插件",
+  "role": "录制 СберКот 391 句台词",
+  "cat": "音频",
+  "refs": "3"
+ },
+ {
+  "id": "tsukimi-tool-1",
+  "key": "sop2:tsukimi",
+  "tool": "GPT-6.3 Astra（ultra，4 条线程）",
+  "role": "判断朝向、拟合脸型、写制服/四肢/头发脚本、总装、自查与导出检查",
+  "cat": "AI 模型",
+  "refs": "2,3"
+ },
+ {
+  "id": "tsukimi-tool-2",
+  "key": "sop2:tsukimi",
+  "tool": "Blender 5.2.3 LTS",
+  "role": "建模、发丝、灯光相机与渲染",
+  "cat": "三维软件",
+  "refs": "1,4"
+ },
+ {
+  "id": "tsukimi-tool-3",
+  "key": "sop2:tsukimi",
+  "tool": "Human Base Meshes 1.4.1（CC0）",
+  "role": "头部与双手底模",
+  "cat": "素材",
+  "refs": "4"
+ },
+ {
+  "id": "tsukimi-tool-4",
+  "key": "sop2:tsukimi",
+  "tool": "GPT Image",
+  "role": "按头部裁图补两张斜视参考，只作辅助",
+  "cat": "AI 模型",
+  "refs": "2,4"
+ },
+ {
+  "id": "tsukimi-tool-5",
+  "key": "sop2:tsukimi",
+  "tool": "WebGL 离线查看器",
+  "role": "旋转缩放、侧面、参考对照、灰模与截面",
+  "cat": "Web 工具",
+  "refs": "1,4"
+ },
+ {
+  "id": "tsukimi-tool-6",
+  "key": "sop2:tsukimi",
+  "tool": "verify.py / glbcheck.py",
+  "role": "校验文件哈希、事件日志、GLB 几何与顶点色",
+  "cat": "测试",
+  "refs": "3,4"
+ },
+ {
+  "id": "earthatom-tool-1",
+  "key": "sop2:earthatom",
+  "tool": "Claude Opus 5.6（Claude Code）",
+  "role": "写相机曲线、卫星处理、全部场景、合成与标签代码",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "earthatom-tool-2",
+  "key": "sop2:earthatom",
+  "tool": "Sentinel-2 cloudless 卫星图",
+  "role": "地球到湖面的真实影像与湖岸线",
+  "cat": "数据",
+  "refs": "1"
+ },
+ {
+  "id": "earthatom-tool-3",
+  "key": "sop2:earthatom",
+  "tool": "Blender Cycles",
+  "role": "湖岛、叶片、细胞、膜四个场景渲染",
+  "cat": "三维软件",
+  "refs": "1"
+ },
+ {
+  "id": "earthatom-tool-4",
+  "key": "sop2:earthatom",
+  "tool": "NumPy",
+  "role": "镁原子电子云",
+  "cat": "编程语言",
+  "refs": "1"
+ },
+ {
+  "id": "earthatom-tool-5",
+  "key": "sop2:earthatom",
+  "tool": "Remotion",
+  "role": "希腊语标签与实时比例尺叠加",
+  "cat": "视频",
+  "refs": "1"
+ },
+ {
+  "id": "earthatom-tool-6",
+  "key": "sop2:earthatom",
+  "tool": "ffmpeg",
+  "role": "帧序列合成为成片",
+  "cat": "视频",
+  "refs": "1,2"
+ },
+ {
+  "id": "purecode-tool-1",
+  "key": "sop2:purecode",
+  "tool": "Claude Opus 5.6",
+  "role": "全自主写 GLSL 延迟三渲二管线和全部镜头模块，约 34 小时",
+  "cat": "AI 模型",
+  "refs": "1,2"
+ },
+ {
+  "id": "purecode-tool-2",
+  "key": "sop2:purecode",
+  "tool": "GPT-6.3 Astra",
+  "role": "默认模式 C++ Cairo 版（41 分钟）与持久模式自写光栅库 + 拟音版（约 23 小时）",
+  "cat": "AI 模型",
+  "refs": "1,3"
+ },
+ {
+  "id": "purecode-tool-3",
+  "key": "sop2:purecode",
+  "tool": "Blender 无头 gpu 模块 + GLSL",
+  "role": "Opus 版的自定义渲染管线",
+  "cat": "渲染",
+  "refs": "2"
+ },
+ {
+  "id": "purecode-tool-4",
+  "key": "sop2:purecode",
+  "tool": "C++（Cairo / 自写 ink.cpp）",
+  "role": "Astra 两版的 2.5D 与赛璐璐光栅化",
+  "cat": "渲染",
+  "refs": "1,3"
+ },
+ {
+  "id": "purecode-tool-5",
+  "key": "sop2:purecode",
+  "tool": "Python + NumPy + OpenCV",
+  "role": "镜头编排、插值、抽帧分析与校验",
+  "cat": "编程语言",
+  "refs": "1,3"
+ },
+ {
+  "id": "purecode-tool-6",
+  "key": "sop2:purecode",
+  "tool": "ffmpeg",
+  "role": "编码、混音与时间戳校验",
+  "cat": "视频",
+  "refs": "1,3"
+ },
+ {
+  "id": "weightless-tool-1",
+  "key": "sop2:weightless",
+  "tool": "GPT-6.3 Astra（Codex）",
+  "role": "研究资料、写画面与移动、写双耳渲染器、为每个声音写提示并听后重录",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "weightless-tool-2",
+  "key": "sop2:weightless",
+  "tool": "OpenAI 音频模型（Sound）",
+  "role": "按 Astra 的提示生成高保真立体声音效",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "weightless-tool-3",
+  "key": "sop2:weightless",
+  "tool": "WebGPU",
+  "role": "空间站画面",
+  "cat": "Web 引擎",
+  "refs": "1"
+ },
+ {
+  "id": "weightless-tool-4",
+  "key": "sop2:weightless",
+  "tool": "Web Audio API + AudioWorklet + WebAssembly",
+  "role": "自写双耳渲染、声音传播与反射实时计算",
+  "cat": "音频",
+  "refs": "1"
+ },
+ {
+  "id": "weightless-tool-5",
+  "key": "sop2:weightless",
+  "tool": "实测 HRTF 数据",
+  "role": "模拟声音到达两耳的方向与距离差",
+  "cat": "数据",
+  "refs": "1"
+ },
+ {
+  "id": "monsoon-tool-1",
+  "key": "sop2:monsoon",
+  "tool": "Codex（GPT-6.3 Astra）",
+  "role": "写全部游戏代码、生成器、物理、故事系统、录屏审计和测试",
+  "cat": "AI 模型",
+  "refs": "1,2,5"
+ },
+ {
+  "id": "monsoon-tool-2",
+  "key": "sop2:monsoon",
+  "tool": "Three.js / WebGL 2",
+  "role": "渲染、倒影相机、阴影与后期",
+  "cat": "Web 引擎",
+  "refs": "1,3"
+ },
+ {
+  "id": "monsoon-tool-3",
+  "key": "sop2:monsoon",
+  "tool": "Tripo + Blender",
+  "role": "主角、小船、鲸鱼从参考图重建并减面导出 GLB",
+  "cat": "三维软件",
+  "refs": "1,5"
+ },
+ {
+  "id": "monsoon-tool-4",
+  "key": "sop2:monsoon",
+  "tool": "生成参考图",
+  "role": "角色设定和植被、店面、天空美术",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "monsoon-tool-5",
+  "key": "sop2:monsoon",
+  "tool": "OpenAI Sound + Web Audio",
+  "role": "原创器乐、环境与落水声；实时提示音",
+  "cat": "音频",
+  "refs": "1,5"
+ },
+ {
+  "id": "monsoon-tool-6",
+  "key": "sop2:monsoon",
+  "tool": "录屏与逐帧审计工具",
+  "role": "自动输入录屏、逐帧统计与接触表",
+  "cat": "测试",
+  "refs": "1,4"
  }
 ]

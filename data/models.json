@@ -54,5 +54,13 @@
   "note": "本库首次出现于《symplect3d 蛞蝓特写》（2026-12-29），作者让它负责整体统筹、规划和用户视角的体验评审，不直接写代码或出画面；暂无它主导的 3D 案例",
   "status": "关注中",
   "day": "2026-12-30"
+ },
+ {
+  "id": "FJXMbHBMteGl7SS0TPgaZ8",
+  "name": "GLM-5.3",
+  "vendor": "智谱 AI（Z.ai）",
+  "note": "本库首次出现于《Cable Car Bench》（2026-12-29/30），作为 GPT-6.3 Astra 的对照组，经 OpenCode + Fireworks 调用从零写 Blender 场景；同仓库另用 GLM-5.3 Flash 做 LoRA 微调实验；暂无它主导的案例",
+  "status": "关注中",
+  "day": "2026-12-31"
  }
 ]
