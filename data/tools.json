@@ -3758,5 +3758,381 @@
   "role": "自动输入录屏、逐帧统计与接触表",
   "cat": "测试",
   "refs": "1,4"
+ },
+ {
+  "id": "saintvaire-tool-1",
+  "key": "sop2:saintvaire",
+  "tool": "GPT-6.3 Astra（Codex）",
+  "role": "做 Astra 版：雕版图纸 + 共享尺寸校验、烘焙石纹的大石块、629 栋房子、地面假反射；作者多数步骤偏好这一版",
+  "cat": "AI 模型",
+  "refs": "1,2,3"
+ },
+ {
+  "id": "saintvaire-tool-2",
+  "key": "sop2:saintvaire",
+  "tool": "Claude Opus 5.6（Claude Code）",
+  "role": "做 Opus 版：正交相机从模型拍图纸、14,811 块砖的重量感、镜像渲染的真实地面反射",
+  "cat": "AI 模型",
+  "refs": "1,2,3"
+ },
+ {
+  "id": "saintvaire-tool-3",
+  "key": "sop2:saintvaire",
+  "tool": "Three.js + GLSL",
+  "role": "两版的渲染、线框光、揭示遮罩、彩窗投光着色器",
+  "cat": "引擎/框架",
+  "refs": "2,3"
+ },
+ {
+  "id": "saintvaire-tool-4",
+  "key": "sop2:saintvaire",
+  "tool": "MengTo/Skills 技能库",
+  "role": "精修阶段供代理自选的材质、天空、光线、转场等技能",
+  "cat": "项目文档",
+  "refs": "1,2"
+ },
+ {
+  "id": "saintvaire-tool-5",
+  "key": "sop2:saintvaire",
+  "tool": "冻结副本 / 快照",
+  "role": "首版和每轮精修前存档，出问题可回退（Opus 9 个冻结版、Astra 289 个快照）",
+  "cat": "测试",
+  "refs": "2"
+ },
+ {
+  "id": "toiletflush-tool-1",
+  "key": "sop2:toiletflush",
+  "tool": "Claude Opus 5.6（Claude Code，xhigh）",
+  "role": "写求解器、全部镜头、材质、相机、声音与合成脚本；2 次会话 + 35 个子代理",
+  "cat": "AI 模型",
+  "refs": "1,2"
+ },
+ {
+  "id": "toiletflush-tool-2",
+  "key": "sop2:toiletflush",
+  "tool": "自写 C++ 水流求解器",
+  "role": "各段水的模拟：漩涡、管流、自由落体水团断裂",
+  "cat": "自建工具",
+  "refs": "1,3"
+ },
+ {
+  "id": "toiletflush-tool-3",
+  "key": "sop2:toiletflush",
+  "tool": "Blender 5.1 Cycles（Metal）",
+  "role": "场景搭建与逐帧渲染 EXR + 深度",
+  "cat": "三维软件",
+  "refs": "1,3"
+ },
+ {
+  "id": "toiletflush-tool-4",
+  "key": "sop2:toiletflush",
+  "tool": "OpenImageIO / Pillow",
+  "role": "读写 EXR、拼接触表",
+  "cat": "后期/音视频",
+  "refs": "3"
+ },
+ {
+  "id": "toiletflush-tool-5",
+  "key": "sop2:toiletflush",
+  "tool": "ffmpeg",
+  "role": "帧序列与声音合成最终 MP4",
+  "cat": "视频",
+  "refs": "1"
+ },
+ {
+  "id": "toiletflush-tool-6",
+  "key": "sop2:toiletflush",
+  "tool": "uv + Python 3.12",
+  "role": "模拟调度和依赖环境",
+  "cat": "编程语言",
+  "refs": "1"
+ },
+ {
+  "id": "waterslide-tool-1",
+  "key": "sop2:waterslide",
+  "tool": "Claude Opus 5.6（Claude Code）",
+  "role": "按技能流程写全部几何、着色器、骑手、声音和性能调整，约 12 小时",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "waterslide-tool-2",
+  "key": "sop2:waterslide",
+  "tool": "world-taste 技能",
+  "role": "美术方向数值、参考照片收集、逐系统截图对比和验收规则",
+  "cat": "项目文档",
+  "refs": "1,2"
+ },
+ {
+  "id": "waterslide-tool-3",
+  "key": "sop2:waterslide",
+  "tool": "原生 WebGPU + WGSL",
+  "role": "活水、塑料壳、丛林海天和相机后期着色",
+  "cat": "引擎/框架",
+  "refs": "1"
+ },
+ {
+  "id": "waterslide-tool-4",
+  "key": "sop2:waterslide",
+  "tool": "评审代理",
+  "role": "每轮对照真实滑水道先指出最差的地方",
+  "cat": "测试",
+  "refs": "1"
+ },
+ {
+  "id": "waterslide-tool-5",
+  "key": "sop2:waterslide",
+  "tool": "Vite / pnpm",
+  "role": "开发服务器与打包成单文件 index.html",
+  "cat": "引擎/框架",
+  "refs": "1"
+ },
+ {
+  "id": "darkfantasy-tool-1",
+  "key": "sop2:darkfantasy",
+  "tool": "Claude Opus 5.6（Claude Code）",
+  "role": "规划、全部代码、无窗口驱动 Blender 与 UE、写生图提示、MetaHuman 脚本、夜间多代理并行",
+  "cat": "AI 模型",
+  "refs": "1,2"
+ },
+ {
+  "id": "darkfantasy-tool-2",
+  "key": "sop2:darkfantasy",
+  "tool": "Unreal Engine 5.8 + MetaHuman",
+  "role": "游戏本体、灰盒、角色与打光",
+  "cat": "引擎/框架",
+  "refs": "1,2"
+ },
+ {
+  "id": "darkfantasy-tool-3",
+  "key": "sop2:darkfantasy",
+  "tool": "Blender",
+  "role": "逐个地点建真场景后导入 UE",
+  "cat": "三维软件",
+  "refs": "1,2"
+ },
+ {
+  "id": "darkfantasy-tool-4",
+  "key": "sop2:darkfantasy",
+  "tool": "Higgsfield（Nano Banana 3、Tripo H3.1、配音配乐）",
+  "role": "概念图、角色设定图、约 47 个图生三维模型、配音和音乐；赞助方",
+  "cat": "AI 生图",
+  "refs": "1,2,3"
+ },
+ {
+  "id": "darkfantasy-tool-5",
+  "key": "sop2:darkfantasy",
+  "tool": "Kimodo（NVIDIA 开源）",
+  "role": "文本生成动作，300 多个里挑好的",
+  "cat": "AI 3D 工具",
+  "refs": "1,2"
+ },
+ {
+  "id": "darkfantasy-tool-6",
+  "key": "sop2:darkfantasy",
+  "tool": "GPT-6.3 Astra（ChatGPT/Codex）",
+  "role": "逐帧审战斗视频、检查配音、用 CC0 录音做音效",
+  "cat": "测试",
+  "refs": "1,2"
+ },
+ {
+  "id": "darkfantasy-tool-7",
+  "key": "sop2:darkfantasy",
+  "tool": "Poly Haven / Megascans",
+  "role": "树、草、石头、地面和苔藓扫描",
+  "cat": "素材",
+  "refs": "1,2"
+ },
+ {
+  "id": "darkfantasy-tool-8",
+  "key": "sop2:darkfantasy",
+  "tool": "starter（CLAUDE.md、check_flow.py）",
+  "role": "约束多代理的规则与剧情路径检查",
+  "cat": "项目文档",
+  "refs": "4"
+ },
+ {
+  "id": "ladeira-tool-1",
+  "key": "sop2:ladeira",
+  "tool": "Claude Opus 5.6（Claude Code 2.1.356）",
+  "role": "建三栋房子、街道、路灯、围墙和焦糖狗",
+  "cat": "AI 模型",
+  "refs": "1,3"
+ },
+ {
+  "id": "ladeira-tool-2",
+  "key": "sop2:ladeira",
+  "tool": "GPT-6.3 Astra（Codex CLI 0.179.0）",
+  "role": "建摩托、外卖骑手、外卖箱和披萨盒",
+  "cat": "AI 模型",
+  "refs": "1,3"
+ },
+ {
+  "id": "ladeira-tool-3",
+  "key": "sop2:ladeira",
+  "tool": "Blender 5.3.1（bpy 后台）",
+  "role": "脚本建模、预览渲染、GLB 导出与重新导入核对",
+  "cat": "三维软件",
+  "refs": "1,3"
+ },
+ {
+  "id": "ladeira-tool-4",
+  "key": "sop2:ladeira",
+  "tool": "合同 CONTRATO.md + paleta.json",
+  "role": "统一尺寸、朝向、原点、三角面、配色和挂点",
+  "cat": "项目文档",
+  "refs": "2"
+ },
+ {
+  "id": "ladeira-tool-5",
+  "key": "sop2:ladeira",
+  "tool": "EL4CTEO/blender-skills",
+  "role": "代理可调用的 Blender 技能（仓库未复制，MIT）",
+  "cat": "项目文档",
+  "refs": "1,3"
+ },
+ {
+  "id": "ladeira-tool-6",
+  "key": "sop2:ladeira",
+  "tool": "glTF / GLB",
+  "role": "零件交付格式，可用于 Blender、three.js、Unity、Godot",
+  "cat": "数据",
+  "refs": "1,2"
+ },
+ {
+  "id": "loire-tool-1",
+  "key": "sop2:loire",
+  "tool": "Gemini Helium（gemini-helium-xhigh）",
+  "role": "写 V1 游戏和 V2 全部渲染重建、自动通关脚本与报告",
+  "cat": "AI 模型",
+  "refs": "1,2,3"
+ },
+ {
+  "id": "loire-tool-2",
+  "key": "sop2:loire",
+  "tool": "Antigravity 1.6.4（经 Clave）",
+  "role": "调用 Gemini Helium 的代理环境",
+  "cat": "AI 编程环境",
+  "refs": "3"
+ },
+ {
+  "id": "loire-tool-3",
+  "key": "sop2:loire",
+  "tool": "Three.js + TypeScript + Vite",
+  "role": "游戏渲染、后期链和打包",
+  "cat": "引擎/框架",
+  "refs": "1,2"
+ },
+ {
+  "id": "loire-tool-4",
+  "key": "sop2:loire",
+  "tool": "Web Audio API",
+  "role": "程序合成全部声音和分层音乐（V2 未改）",
+  "cat": "音频",
+  "refs": "2,4"
+ },
+ {
+  "id": "loire-tool-5",
+  "key": "sop2:loire",
+  "tool": "playthrough.mjs 自动通关",
+  "role": "真实键盘输入跑完整流程并记录帧率、调用数、错误",
+  "cat": "测试",
+  "refs": "2"
+ },
+ {
+  "id": "loire-tool-6",
+  "key": "sop2:loire",
+  "tool": "Claude Opus 5.6 / GPT-6.3 Astra",
+  "role": "同题对照组（同仓库只放 Helium 的交付，另两版在 opus-vs-astra 仓库）",
+  "cat": "AI 模型",
+  "refs": "1,3"
+ },
+ {
+  "id": "primal-tool-1",
+  "key": "sop2:primal",
+  "tool": "GPT-6.3 Astra（Codex）",
+  "role": "迭代写模拟、动画、渲染、打包和测试，并行代理做比赛版",
+  "cat": "AI 模型",
+  "refs": "1,2,3"
+ },
+ {
+  "id": "primal-tool-2",
+  "key": "sop2:primal",
+  "tool": "Python + NumPy（Pyodide 0.29.3）",
+  "role": "游戏模拟在浏览器内运行",
+  "cat": "编程语言",
+  "refs": "1,3"
+ },
+ {
+  "id": "primal-tool-3",
+  "key": "sop2:primal",
+  "tool": "WebGL 2 着色器",
+  "role": "地形植被、湿润高光、云光和水反射",
+  "cat": "渲染",
+  "refs": "1"
+ },
+ {
+  "id": "primal-tool-4",
+  "key": "sop2:primal",
+  "tool": "WebAssembly（speed.c）",
+  "role": "植被可见性和动物变换加速",
+  "cat": "编程语言",
+  "refs": "1"
+ },
+ {
+  "id": "primal-tool-5",
+  "key": "sop2:primal",
+  "tool": "Node 浏览器回归测试",
+  "role": "开场、姿态、接触、网络恢复、难度等回归",
+  "cat": "测试",
+  "refs": "1,3"
+ },
+ {
+  "id": "primal-tool-6",
+  "key": "sop2:primal",
+  "tool": "LasquetiSpice 霸王龙（CC BY 4.0）",
+  "role": "改造后的霸王龙模型与贴图",
+  "cat": "素材",
+  "refs": "3"
+ },
+ {
+  "id": "corgi-tool-1",
+  "key": "sop2:corgi",
+  "tool": "GPT-6.3 Astra（ChatGPT Codex）",
+  "role": "规划并实现全部建模、毛发、动作、玩法、测试和打包",
+  "cat": "AI 模型",
+  "refs": "1,2,3"
+ },
+ {
+  "id": "corgi-tool-2",
+  "key": "sop2:corgi",
+  "tool": "Three.js + TypeScript",
+  "role": "程序化柯基、草地、蝴蝶花粉与渲染",
+  "cat": "引擎/框架",
+  "refs": "2,3"
+ },
+ {
+  "id": "corgi-tool-3",
+  "key": "sop2:corgi",
+  "tool": "内置 imagegen / 声音生成",
+  "role": "背景草地全景和草地环境声（柯基本身不用）",
+  "cat": "AI 生图",
+  "refs": "2"
+ },
+ {
+  "id": "corgi-tool-4",
+  "key": "sop2:corgi",
+  "tool": "tests/ + npm run check",
+  "role": "行为、几何、构图和触控目标检查",
+  "cat": "测试",
+  "refs": "2,3"
+ },
+ {
+  "id": "corgi-tool-5",
+  "key": "sop2:corgi",
+  "tool": "build.mjs + GitHub Pages",
+  "role": "打成离线单文件并自动部署",
+  "cat": "引擎/框架",
+  "refs": "3"
  }
 ]

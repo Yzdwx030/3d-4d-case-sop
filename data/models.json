@@ -62,5 +62,13 @@
   "note": "本库首次出现于《Cable Car Bench》（2026-12-29/30），作为 GPT-6.3 Astra 的对照组，经 OpenCode + Fireworks 调用从零写 Blender 场景；同仓库另用 GLM-5.3 Flash 做 LoRA 微调实验；暂无它主导的案例",
   "status": "关注中",
   "day": "2026-12-31"
+ },
+ {
+  "id": "36s55Ly7YkJL0HklsxYiky",
+  "name": "Gemini Helium",
+  "vendor": "Google（Gemini 系列）",
+  "note": "本库首次出现于《La Loire sans bruit V2》（Ligerian Labs，2026-12-31）：型号写作 gemini-helium-xhigh，经 Antigravity 1.6.4（Clave）调用，与 Claude Opus 5.6、GPT-6.3 Astra 做同题五项对比；作者测得同题 API 总费用约 17 美元，低于另两家",
+  "status": "已收录",
+  "day": "2027-01-01"
  }
 ]
