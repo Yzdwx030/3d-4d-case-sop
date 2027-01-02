@@ -70,5 +70,13 @@
   "note": "本库首次出现于《La Loire sans bruit V2》（Ligerian Labs，2026-12-31）：型号写作 gemini-helium-xhigh，经 Antigravity 1.6.4（Clave）调用，与 Claude Opus 5.6、GPT-6.3 Astra 做同题五项对比；作者测得同题 API 总费用约 17 美元，低于另两家",
   "status": "已收录",
   "day": "2027-01-01"
+ },
+ {
+  "id": "bPHJOVzlzA7b3ZniGHfkYi",
+  "name": "Muse-Glimmer 1.5",
+  "vendor": "Meta",
+  "note": "本库首次出现于 Small Model, Long Job（dontcryme，2027-01-02）：本地跑 30B IQ3_XXS 量化版，接手 qwen4 起稿的 Blender+three.js 住宅，负责修复、执行、测试和记录",
+  "status": "已收录",
+  "day": "2027-01-02"
  }
 ]

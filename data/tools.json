@@ -4134,5 +4134,317 @@
   "role": "打成离线单文件并自动部署",
   "cat": "引擎/框架",
   "refs": "3"
+ },
+ {
+  "id": "honey-tool-1",
+  "key": "sop2:honey",
+  "tool": "Claude Code（Opus 5.6）",
+  "role": "按画稿建模、着色器、动作修复、敌人建模（多个并行会话）",
+  "cat": "AI 模型",
+  "refs": "2"
+ },
+ {
+  "id": "honey-tool-2",
+  "key": "sop2:honey",
+  "tool": "Codex",
+  "role": "参与开发，作者未细分具体负责的部分",
+  "cat": "AI 编程环境",
+  "refs": "2"
+ },
+ {
+  "id": "honey-tool-3",
+  "key": "sop2:honey",
+  "tool": "Three.js",
+  "role": "角色、场景和游戏的运行时渲染",
+  "cat": "引擎/框架",
+  "refs": "1,2"
+ },
+ {
+  "id": "honey-tool-4",
+  "key": "sop2:honey",
+  "tool": "NixieFX",
+  "role": "把影片里的连招拆成 1/9/10/20 个发射器的四个技能特效",
+  "cat": "后期/音视频",
+  "refs": "1,2"
+ },
+ {
+  "id": "honey-tool-5",
+  "key": "sop2:honey",
+  "tool": "toyxyz RGB MoCap + NVIDIA GEM-X",
+  "role": "从真人视频提取动作并重定向到 Honey",
+  "cat": "数据",
+  "refs": "2"
+ },
+ {
+  "id": "honey-tool-6",
+  "key": "sop2:honey",
+  "tool": "Nano Banana",
+  "role": "出两排敌人概念稿，批准后给建模会话",
+  "cat": "AI 生图",
+  "refs": "2"
+ },
+ {
+  "id": "amaterasu-tool-1",
+  "key": "sop2:amaterasu",
+  "tool": "GPT-6.3 Astra",
+  "role": "从原始提示做出整片，后期 24 小时 Goal 模式自查自修",
+  "cat": "AI 模型",
+  "refs": "1,2"
+ },
+ {
+  "id": "amaterasu-tool-2",
+  "key": "sop2:amaterasu",
+  "tool": "Codex",
+  "role": "与 Astra 一起开发网站和电影（作者未细分）",
+  "cat": "AI 编程环境",
+  "refs": "1"
+ },
+ {
+  "id": "amaterasu-tool-3",
+  "key": "sop2:amaterasu",
+  "tool": "Three.js + WebGL 2",
+  "role": "浏览器实时渲染电影、反射、变化光照和地形，支持接管镜头",
+  "cat": "引擎/框架",
+  "refs": "1,2"
+ },
+ {
+  "id": "amaterasu-tool-4",
+  "key": "sop2:amaterasu",
+  "tool": "ChatGPT Sound",
+  "role": "旁白、配乐与音效，声音时钟驱动字幕和镜头时间轴",
+  "cat": "音频",
+  "refs": "1"
+ },
+ {
+  "id": "amaterasu-tool-5",
+  "key": "sop2:amaterasu",
+  "tool": "GSHHG / ETOPO1 / Blue Marble",
+  "role": "日本海岸线、地形起伏与地表影像",
+  "cat": "数据",
+  "refs": "1"
+ },
+ {
+  "id": "smallmodel-tool-1",
+  "key": "sop2:smallmodel",
+  "tool": "Muse-Glimmer 1.5 30B（本地量化）",
+  "role": "第二幕主力修复与扩建；第三幕执行 Opus 的计划、跑测试、写日志，自修 Blender 4.0.2 兼容问题",
+  "cat": "AI 模型",
+  "refs": "1,2"
+ },
+ {
+  "id": "smallmodel-tool-2",
+  "key": "sop2:smallmodel",
+  "tool": "qwen4 35B A3B（本地）",
+  "role": "第一幕：第一版房子和第一人称查看器",
+  "cat": "AI 模型",
+  "refs": "1,2"
+ },
+ {
+  "id": "smallmodel-tool-3",
+  "key": "sop2:smallmodel",
+  "tool": "Claude Opus 5.6",
+  "role": "第三幕：审查、诊断看着假的原因、分步计划、改进代码（一条回复来自 Sonnet 5.6）",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "smallmodel-tool-4",
+  "key": "sop2:smallmodel",
+  "tool": "Blender 4.0.2",
+  "role": "分步脚本建房、材质、CPU 烘焙光照、导出 GLB",
+  "cat": "三维软件",
+  "refs": "1,4"
+ },
+ {
+  "id": "smallmodel-tool-5",
+  "key": "sop2:smallmodel",
+  "tool": "three.js r188",
+  "role": "浏览器第一人称漫游、碰撞、玻璃反射、飞鸟动画",
+  "cat": "引擎/框架",
+  "refs": "1,4"
+ },
+ {
+  "id": "smallmodel-tool-6",
+  "key": "sop2:smallmodel",
+  "tool": "Playwright 回归测试",
+  "role": "楼梯、碰撞、环绕视角自动测试（作者强调它不能代替看画面）",
+  "cat": "测试",
+  "refs": "3,4"
+ },
+ {
+  "id": "rbcaptain-tool-1",
+  "key": "sop2:rbcaptain",
+  "tool": "Claude Opus 5.6（Claude 桌面版 Code 标签）",
+  "role": "写 Blender Python、运行 Blender、看渲染结果并按描述修改",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "rbcaptain-tool-2",
+  "key": "sop2:rbcaptain",
+  "tool": "ChatGPT",
+  "role": "画头部四视图和六个表情设定图",
+  "cat": "AI 生图",
+  "refs": "1,2"
+ },
+ {
+  "id": "rbcaptain-tool-3",
+  "key": "sop2:rbcaptain",
+  "tool": "Blender",
+  "role": "拉形、投影贴图、独立部件、形态键动画、Cycles/Eevee 渲染",
+  "cat": "三维软件",
+  "refs": "1,2"
+ },
+ {
+  "id": "rbcaptain-tool-4",
+  "key": "sop2:rbcaptain",
+  "tool": "MakeHuman 基础头（CC0）",
+  "role": "拓扑干净的起始头模",
+  "cat": "素材",
+  "refs": "1"
+ },
+ {
+  "id": "agenticchar-tool-1",
+  "key": "sop2:agenticchar",
+  "tool": "GPT-6.3 Astra",
+  "role": "完成整个实验项目（作者原话），未细分具体步骤",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "agenticchar-tool-2",
+  "key": "sop2:agenticchar",
+  "tool": "Python 工具链（character / tools）",
+  "role": "画稿登记、头部拟合、头发描边与构造、拆层导出",
+  "cat": "自建工具",
+  "refs": "1,2,3"
+ },
+ {
+  "id": "agenticchar-tool-3",
+  "key": "sop2:agenticchar",
+  "tool": "three.js 查看器 + 自定义着色器",
+  "role": "在线查看、卡通着色、面部 SDF、Face Spring 交互",
+  "cat": "引擎/框架",
+  "refs": "1"
+ },
+ {
+  "id": "agenticchar-tool-4",
+  "key": "sop2:agenticchar",
+  "tool": "Playwright + unittest",
+  "role": "几何、导出、查看器数据与多姿势检查脚本",
+  "cat": "测试",
+  "refs": "1,3"
+ },
+ {
+  "id": "agenticchar-tool-5",
+  "key": "sop2:agenticchar",
+  "tool": "glTF 2.0（GLB）",
+  "role": "带骨骼、表情键、分层的标准交付格式",
+  "cat": "数据",
+  "refs": "1"
+ },
+ {
+  "id": "deathstar-tool-1",
+  "key": "sop2:deathstar",
+  "tool": "Claude Opus 5.6（Claude Code）",
+  "role": "从零写气体模拟、渲染器、外壳破裂、曝光处理和租机脚本",
+  "cat": "AI 模型",
+  "refs": "1,2"
+ },
+ {
+  "id": "deathstar-tool-2",
+  "key": "sop2:deathstar",
+  "tool": "C++ + CUDA",
+  "role": "GPU 上的气体模拟与光线渲染",
+  "cat": "编程语言",
+  "refs": "1,2"
+ },
+ {
+  "id": "deathstar-tool-3",
+  "key": "sop2:deathstar",
+  "tool": "Runpod 租用 GPU",
+  "role": "RTX PRO 6000 出 4K、RTX 4090 出 1080p 终渲",
+  "cat": "渲染",
+  "refs": "1"
+ },
+ {
+  "id": "deathstar-tool-4",
+  "key": "sop2:deathstar",
+  "tool": "run.sh + settings.txt",
+  "role": "预览/终渲/续跑与可调物理参数",
+  "cat": "自建工具",
+  "refs": "1,3"
+ },
+ {
+  "id": "deathstar-tool-5",
+  "key": "sop2:deathstar",
+  "tool": "ffmpeg",
+  "role": "把帧编码成影片",
+  "cat": "后期/音视频",
+  "refs": "1"
+ },
+ {
+  "id": "pyocean-tool-1",
+  "key": "sop2:pyocean",
+  "tool": "Claude Opus 5.6（Claude Code）",
+  "role": "写全部 Python 运动、群游、声音代码与 GLSL 着色器和渲染引擎",
+  "cat": "AI 模型",
+  "refs": "1"
+ },
+ {
+  "id": "pyocean-tool-2",
+  "key": "sop2:pyocean",
+  "tool": "Python（numpy/scipy/PyAV）",
+  "role": "动物运动、鱼群模拟、焦散、声音与视频编码",
+  "cat": "编程语言",
+  "refs": "1,2"
+ },
+ {
+  "id": "pyocean-tool-3",
+  "key": "sop2:pyocean",
+  "tool": "Three.js（GLSL）",
+  "role": "在无头 Chrome 中逐帧绘制每个像素",
+  "cat": "引擎/框架",
+  "refs": "1,2,3"
+ },
+ {
+  "id": "pyocean-tool-4",
+  "key": "sop2:pyocean",
+  "tool": "无头 Chrome",
+  "role": "作为离线逐帧渲染器回传原始像素",
+  "cat": "渲染",
+  "refs": "1,2"
+ },
+ {
+  "id": "realbench-tool-1",
+  "key": "sop2:realbench",
+  "tool": "GPT-6.3 Astra（high）",
+  "role": "按八种方案生成写实雨巷单文件场景",
+  "cat": "AI 模型",
+  "refs": "1,2"
+ },
+ {
+  "id": "realbench-tool-2",
+  "key": "sop2:realbench",
+  "tool": "开源 3D 技能与社区提示（8 组）",
+  "role": "作为被比较的变量：realistic、threejs-cinematic、cinematic-3d、open-3d-skills、Threejs-Awesome-Graphics、PBR MATERIALS 等",
+  "cat": "项目文档",
+  "refs": "1,2"
+ },
+ {
+  "id": "realbench-tool-3",
+  "key": "sop2:realbench",
+  "tool": "Three.js",
+  "role": "各组场景的运行时渲染",
+  "cat": "引擎/框架",
+  "refs": "1,3"
+ },
+ {
+  "id": "realbench-tool-4",
+  "key": "sop2:realbench",
+  "tool": "Playwright + Chrome",
+  "role": "串行采集加载、帧率、内存、报错与交互",
+  "cat": "测试",
+  "refs": "2"
  }
 ]
